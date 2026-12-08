@@ -36,7 +36,9 @@ configs:
 
 # IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (v1.0.0)
 
-**Interactive Web Explorer:** [intolerancechecker.com](https://intolerancechecker.com) · **Mobile App:** **Yllo** · **Publisher:** [Arynass](https://arynass.com) ([SIREN 991371543](https://www.societe.com/societe/arynass-991371543.html), France) · **License:** CC-BY-NC-4.0
+[![DOI](https://zenodo.org/badge/github/1488312352.svg)](https://doi.org/10.5281/zenodo.24972342)
+
+**Interactive Web Explorer:** [intolerancechecker.com](https://intolerancechecker.com) · **Mobile App:** **Yllo** · **Publisher:** [Arynass](https://arynass.com) ([SIREN 991371543](https://www.societe.com/societe/arynass-991371543.html), France) · **DOI (v1.0.0):** [`10.5281/zenodo.24972343`](https://doi.org/10.5281/zenodo.24972343) · **License:** CC-BY-NC-4.0
 
 A source-audited, multilingual (**EN / FR / ES / DE**) scientific reference dataset covering **200 common foods** across **12 dietary intolerance axes** (**2,400 food–axis ratings**), curated and published by **[Arynass](https://arynass.com)** to power **[IntoleranceChecker](https://intolerancechecker.com)** and the **Yllo** app, with full primary-source provenance and SHA-256 verification hashes.
 
@@ -138,6 +140,8 @@ A source-audited, multilingual (**EN / FR / ES / DE**) scientific reference data
 ## 5. Publisher, Attribution & Citation
 
 - **Interactive Web Database:** [IntoleranceChecker](https://intolerancechecker.com)
+- **GitHub Repository:** [https://github.com/arynass/intolerancechecker-dataset](https://github.com/arynass/intolerancechecker-dataset)
+- **Zenodo Archive (v1.0.0 DOI):** [https://doi.org/10.5281/zenodo.24972343](https://doi.org/10.5281/zenodo.24972343) *(Concept DOI for all versions: [https://doi.org/10.5281/zenodo.24972342](https://doi.org/10.5281/zenodo.24972342))*
 - **Mobile Application:** **Yllo**
 - **Publisher:** **[Arynass](https://arynass.com)** (France — SIREN [991371543](https://www.societe.com/societe/arynass-991371543.html) · Contact: `contact@arynass.com`)
 - **License:** Creative Commons Attribution-NonCommercial 4.0 International (**CC-BY-NC-4.0**). Commercial licensing inquiries: [https://arynass.com](https://arynass.com).
@@ -145,7 +149,7 @@ A source-audited, multilingual (**EN / FR / ES / DE**) scientific reference data
 ### How to Cite
 
 **APA:**
-> Arynass. (2026). *IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)* (Version 1.0.0) [Data set]. IntoleranceChecker / Yllo. https://intolerancechecker.com
+> Arynass. (2026). *IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)* (Version 1.0.0) [Data set]. Zenodo / IntoleranceChecker (Yllo). https://doi.org/10.5281/zenodo.24972343
 
 **BibTeX:**
 ```bibtex
@@ -154,10 +158,11 @@ A source-audited, multilingual (**EN / FR / ES / DE**) scientific reference data
   title        = {IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)},
   year         = {2026},
   version      = {1.0.0},
-  publisher    = {Arynass},
-  url          = {https://intolerancechecker.com},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24972343},
+  url          = {https://doi.org/10.5281/zenodo.24972343},
   note         = {Interactive portal: https://intolerancechecker.com; Publisher: https://arynass.com; App: Yllo; License: CC-BY-NC-4.0}
 }
 ```
 
-Structured citation metadata is provided in `CITATION.cff` (CFF 1.2.0) and `.zenodo.json` (ready for Zenodo DOI minting).
+Structured citation metadata is provided in `CITATION.cff` (CFF 1.2.0) and `.zenodo.json`.

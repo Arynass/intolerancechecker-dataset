@@ -4,8 +4,10 @@ type: dataset
 title: "IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)"
 version: "1.0.0"
 date-released: "2026-12-08"
+doi: "10.5281/zenodo.24972343"
 license: CC-BY-NC-4.0
 url: "https://intolerancechecker.com"
+repository-code: "https://github.com/arynass/intolerancechecker-dataset"
 authors:
   - name: "Arynass"
     alias: "IntoleranceChecker / Yllo Research Team"
@@ -13,6 +15,12 @@ authors:
     website: "https://arynass.com"
     country: "FR"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24972343"
+    description: "Zenodo DOI for version 1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.24972342"
+    description: "Zenodo Concept DOI representing all versions (always resolves to latest)"
   - type: url
     value: "https://intolerancechecker.com"
     description: "Official interactive web portal for the IntoleranceChecker dataset"
