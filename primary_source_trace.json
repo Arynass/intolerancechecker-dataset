@@ -1,0 +1,1313 @@
+{
+  "_comment": "Machine-readable scientific provenance manifest for v555 primary-source audit of the 200 public foods (2026-12-07). Every entry traces the downloaded primary file SHA-256, official identifier/URL, reading depth, verbatim source phrase or table row, DB discrepancy/level change, and uncatalogued foods discovered.",
+  "audit_date": "2026-12-07",
+  "primary_files": [
+    {
+      "id": "Malakar2017",
+      "citation": "Malakar S., Gibson P.R., Barrett J.S. & Muir J.G. (2017). Naturally occurring dietary salicylates: A closer look at common Australian foods. Journal of Food Composition and Analysis 57, 31-39.",
+      "identifier": "DOI 10.1016/j.jfca.2016.12.008",
+      "url": "https://fedup.com.au/images/stories/Malakarsalicylate2017.pdf",
+      "depth": "full-text",
+      "fetched_date": "2026-12-07",
+      "local_archive": "Malakar2017.pdf",
+      "bytes": 785885,
+      "sha256": "785e7c2a9d6541b039c32c526917989f3b810b5bcd1236d0015bf7909bed11cc"
+    },
+    {
+      "id": "Nemeth2014",
+      "citation": "Nemeth C., Andersson A.A.M., Andersson R., Mangelsen E., Sun C. & Åman P. (2014). Relationship of Grain Fructan Content to Degree of Polymerisation in Different Barleys. Food and Nutrition Sciences 5(6), 581-589.",
+      "identifier": "DOI 10.4236/fns.2014.56068",
+      "url": "https://content.scirp.org/pdf/fns_2014031309412825.pdf",
+      "depth": "full-text",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v3/Nemeth2014_barley_fructans.pdf",
+      "bytes": 963601,
+      "sha256": "897aaa48467af440b837dc76930d5bd96a3b161bb83f8ad66dc5b181dd8567f0"
+    },
+    {
+      "id": "FedewaRao2014",
+      "citation": "Fedewa A. & Rao S.S.C. (2014). Dietary fructose intolerance, fructan intolerance and FODMAPs. Alimentary Pharmacology & Therapeutics 39(5), 489-502.",
+      "identifier": "PMCID PMC3934501",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC3934501&retmode=xml",
+      "depth": "full-text",
+      "fetched_date": "2026-12-07",
+      "local_archive": "PMC3934501.xml",
+      "bytes": 81508,
+      "sha256": "f6e24a894b2f3f71e71b9040be23545905fbdde7501ce22ccc20a64f49d91eff"
+    },
+    {
+      "id": "Makinen2016",
+      "citation": "Mäkinen K. (2016). Gastrointestinal Disturbances Associated with the Consumption of Sugar Alcohols with Special Consideration of Xylitol. International Journal of Dentistry 2016, 5967907.",
+      "identifier": "PMCID PMC5093271",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC5093271&retmode=xml",
+      "depth": "full-text",
+      "fetched_date": "2026-12-07",
+      "local_archive": "PMC5093271.xml",
+      "bytes": 184355,
+      "sha256": "e9dad0d9cec630a0db27ceb2dd9f301a68cad401bf6725249addd4d4e9f8591c"
+    },
+    {
+      "id": "EFSA2020Nickel",
+      "citation": "EFSA Panel on Contaminants in the Food Chain (CONTAM) (2020). Update of the risk assessment of nickel in food and drinking water. EFSA Journal 18(11), e06268.",
+      "identifier": "PMID 33193868 / PMCID PMC7643711 / DOI 10.2903/j.efsa.2020.6268",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC7643711&retmode=xml",
+      "depth": "full-text",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v4/PMC7643711.xml",
+      "bytes": 825900,
+      "sha256": "9f83fcefca7779dbb0c1c21f6a1834ac22b90d6cce8ac862323480bb3384515f"
+    },
+    {
+      "id": "Esposito2019",
+      "citation": "Esposito F., Montuori P., Schettino M., Velotto S. et al. (2019). Level of Biogenic Amines in Red and White Wines, Dietary Exposure, and Histamine-Mediated Symptoms upon Wine Ingestion. Molecules 24(19), 3629.",
+      "identifier": "PMID 31597389 / PMCID PMC6804232 / DOI 10.3390/molecules24193629",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC6804232&retmode=xml",
+      "depth": "full-text",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v4/PMC6804232.xml",
+      "bytes": 114217,
+      "sha256": "fdffd9020cecb13e157c285cd22adac0d05a5bb48d967a836f3ac4f09af38197"
+    },
+    {
+      "id": "SanchezPerez2018",
+      "citation": "Sánchez-Pérez S., Comas-Basté O., Rabell-González J., Veciana-Nogués M.T. et al. (2018). Biogenic Amines in Plant-Origin Foods: Are They Frequently Underestimated in Low-Histamine Diets? Foods 7(12), 205.",
+      "identifier": "PMID 30558197 / PMCID PMC6306728 / DOI 10.3390/foods7120205",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC6306728&retmode=xml",
+      "depth": "full-text",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v4/PMC6306728.xml",
+      "bytes": 283771,
+      "sha256": "3ca495852a702856832f89d297aabc00e2847986ffd0a773726d7b56ae48f192"
+    },
+    {
+      "id": "Tsiasioti2022",
+      "citation": "Tsiasioti A. & Tzanavaras P.D. (2022). Simple and Reliable Determination of the Histamine Content of Selected Greek Vegetables and Related Products in the Frame of 'Low Histamine Diet'. Foods 11(20), 3234.",
+      "identifier": "PMID 37430983 / PMCID PMC9601828 / DOI 10.3390/foods11203234",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC9601828&retmode=xml",
+      "depth": "full-text",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v4/PMC9601828.xml",
+      "bytes": 60648,
+      "sha256": "2857cdfbb77eaf6ec4034ea861ab0e64c92bdb4ebe974072aeb9aac2dd9ec6b5"
+    },
+    {
+      "id": "Sun2025",
+      "citation": "Sun X., He X., Wang D., Zhang M. et al. (2025). Investigation of Biogenic Amines and Quality in Jerky, Bacon, and Sausage: Chinese Traditional Meat Product. Foods 14(11), 1842.",
+      "identifier": "PMID 40509371 / PMCID PMC12154260 / DOI 10.3390/foods14111842",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC12154260&retmode=xml",
+      "depth": "full-text",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v4/PMC12154260.xml",
+      "bytes": 137117,
+      "sha256": "7bad9022f4af42acf369d37a9779ed6e02647516e82509d9c7cac551ce2c68d2"
+    },
+    {
+      "id": "Hassan2024",
+      "citation": "Hassan A.A.A., Jin Y.H. & Mah J.H. (2024). Effects of Lactic Acid Bacteria on Reducing the Formation of Biogenic Amines and Improving the Formation of Antioxidant Compounds in Traditional African Sourdough Flatbread Fermentation. Antioxidants 13(7), 844.",
+      "identifier": "PMID 39061912 / PMCID PMC11274339 / DOI 10.3390/antiox13070844",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC11274339&retmode=xml",
+      "depth": "full-text",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v4/PMC11274339.xml",
+      "bytes": 162670,
+      "sha256": "4b7a5e8e249ec4e67224214e5cbe17938673511538a929b761070f81e632fda8"
+    },
+    {
+      "id": "USDA_FDC_Batch",
+      "citation": "USDA FoodData Central SR Legacy API batch (FDC 168153 kiwi, 170000 onion, 167575 vanilla ice cream, 168810 strawberry ice cream, 169640 honey, 170851 ricotta, 173418 cream cheese, 171265 whole milk, 171278 goat milk, 171275 sweetened condensed milk, 171284 plain whole-milk yogurt, 174852 regular cola, 173190 red wine).",
+      "identifier": "USDA FDC API v1 /foods",
+      "url": "https://api.nal.usda.gov/fdc/v1/foods",
+      "depth": "dataset",
+      "fetched_date": "2026-12-07",
+      "local_archive": "usda_fdc_batch.json",
+      "bytes": 396465,
+      "sha256": "9b05920ab74a2b9728372a2e3a5ab684ac8e6e22b118d6b526cee55ec4fdad0a"
+    },
+    {
+      "id": "USDA_FDC_Agave",
+      "citation": "USDA FoodData Central SR Legacy Search: Sweetener, syrup, agave (FDC 170277).",
+      "identifier": "USDA FDC 170277",
+      "url": "https://api.nal.usda.gov/fdc/v1/foods/search?query=Sweetener,%20syrup,%20agave",
+      "depth": "dataset",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v2/usda_agave.json",
+      "bytes": 81412,
+      "sha256": "7c0bb76f156c0554ac1204dfcbc6d003d787bb3f7dbb6438a0e06e6ad5aa5a6c"
+    },
+    {
+      "id": "USDA_FDC_Blackberry",
+      "citation": "USDA FoodData Central SR Legacy (FDC 173946) & Foundation (FDC 2727581): Blackberries, raw.",
+      "identifier": "USDA FDC 173946, 2727581",
+      "url": "https://api.nal.usda.gov/fdc/v1/foods/search?query=Blackberries,%20raw",
+      "depth": "dataset",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v2/usda_blackberry.json",
+      "bytes": 70190,
+      "sha256": "bf5e61ff9b4b1fde4d64cf37ca60e159468e1aeba7c15cf1435b35e6c98d1078"
+    },
+    {
+      "id": "PubMed_Batch1",
+      "citation": "NCBI PubMed XML batch 1: Lee (2015) PMID 25053101; Jung et al. (2011) PMID 21317261; Kalač (2013) PMID 23172575; Yao et al. (2014) PMID 23909813; Biesiekierski et al. (2011) PMID 21332832; Kęszycka et al. (2017) PMID 29182277; Wood et al. (2011) PMID 21351247.",
+      "identifier": "NCBI E-utilities PubMed XML",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed",
+      "depth": "abstract",
+      "fetched_date": "2026-12-07",
+      "local_archive": "pubmed_batch.xml",
+      "bytes": 153253,
+      "sha256": "e5784e890caafc8a770a768400045f88b8bc7869ece4c1b20fd970ddef95fde4"
+    },
+    {
+      "id": "PubMed_Batch2_v2",
+      "citation": "NCBI PubMed XML batch 2: Ispiryan et al. (2021) PMID 33189480; Ispiryan et al. (2021) PMID 34710210; Ispiryan et al. (2022) PMID 35122383; Einolghozati et al. (2023) PMID 35727404.",
+      "identifier": "NCBI E-utilities PubMed XML",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed",
+      "depth": "abstract",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v2/pubmed_verified.xml",
+      "bytes": 222174,
+      "sha256": "1d4a3d2f1cdb361c58ea14644b9204234133c7c4301abe8b0fbc70e36877e075"
+    },
+    {
+      "id": "PubMed_Batch3_v3",
+      "citation": "NCBI PubMed XML batch 3 (56 PMIDs): Owen et al. (2000) PMID 10908812; Barrangou et al. (2002) PMID 12039745; Jiang et al. (2020) PMID 32337733; Matsuo (1996) PMID 8829521; Ma et al. (2025) PMID 41046892; Maniaci et al. (2026) PMID 42285475; Swain et al. (1985) PMID 4019987; Siener et al. (2006) PMID 16608223; Muir et al. (2007) PMID 17625872; Tuck et al. (2018) PMID 29473657; Varney et al. (2017) PMID 28244665.",
+      "identifier": "NCBI E-utilities PubMed XML",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed",
+      "depth": "abstract",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v3/pubmed_v3.xml",
+      "bytes": 917200,
+      "sha256": "69afca882f40d45bda58b7149b1a79fd22eb66c2805e6715e3dc28150591ecc9"
+    },
+    {
+      "id": "PubMed_Batch4_v4",
+      "citation": "NCBI PubMed XML batch 4 (38 PMIDs): Muir et al. (2009) PMID 19123815; EFSA CONTAM (2020) PMID 33193868; Esposito et al. (2019) PMID 31597389; Chai & Liebman (2005) PMID 15826055.",
+      "identifier": "NCBI E-utilities PubMed XML",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed",
+      "depth": "abstract",
+      "fetched_date": "2026-12-07",
+      "local_archive": "v4/pubmed_v4.xml",
+      "bytes": 919876,
+      "sha256": "49bf5d032a63824bfbadc38e48f10e2c3354fedae8078c644557fd81b1374842"
+    }
+  ],
+  "discrepancies_and_level_changes": [
+    {
+      "food_id": 480,
+      "food": "cocoa powder",
+      "axis": "Salicylate",
+      "type": "LEVEL_CHANGE",
+      "before": "NONE (no note)",
+      "after": "HIGH (4-language note + level_reviews.json corrected)",
+      "source": "Malakar et al. (2017), Table 1d (p. 35) & Table 2c (p. 38)",
+      "verbatim_quote": "Table 1d: 'Drinking chocolate^a | powder | Victoria original, Nestle Alpenblend, Abundant Earth organic | 51.48' (^a Expressed in mg/kg); Table 2c: 'Drinking chocolate | 14 [g] | 0.72 [mg/serve]'; Table 1d Sugars (Caster sugar, Maple syrup, Soft brown sugar): 'nd'.",
+      "rationale": "Internal contradiction (Dark chocolate MODERATE, Milk chocolate LOW, cocoa powder NONE) directly disproved by Malakar Table 1d: cocoa diluted with sugar (which measures 'nd') already reaches 51.48 mg/kg (>30 mg/kg HIGH band). Raised to HIGH with explicit caveat that pure unsweetened cocoa powder was not assayed separately."
+    },
+    {
+      "food_id": 85,
+      "food": "kiwi",
+      "axis": "Salicylate",
+      "type": "QUANTITATIVE_TYPO_FIX",
+      "before": "LOW (note & review printed '13.4 mg/kg')",
+      "after": "LOW (corrected to '16.61 mg/kg' across all 4 languages & level_reviews.json)",
+      "source": "Malakar et al. (2017), Table 1b (p. 34) & Table 2b (p. 37)",
+      "verbatim_quote": "Table 1b: 'Kiwi fruit | - | 16.61' (mg/kg); Table 2b: 'Kiwifruit | - | 85 [g] | 1.14 [mg/serve]'.",
+      "rationale": "Prior note back-calculated 1.14 / 0.085 = 13.4 mg/kg instead of using the published Table 1b concentration 16.61 mg/kg. Both stay inside the ~2-18 mg/kg LOW band."
+    },
+    {
+      "food_id": 369,
+      "food": "barley",
+      "axis": "Oligosaccharides & FODMAPs",
+      "type": "FACTUAL_PROSE_CORRECTION",
+      "before": "HIGH (unsourced notes claimed 'Barley carries longer fructan chains than wheat, and more of them')",
+      "after": "HIGH (corrected to 0.9-4.2 g/100 g dw, mean 2.0%, max DP 19-20 matching wheat; Nemeth 2014 + Ispiryan 2021)",
+      "source": "Nemeth et al. (2014), Food Nutr Sci 5(6): 581-589, Table 1 & pp. 584, 586; Ispiryan et al. (2021) PMID 33189480",
+      "verbatim_quote": "Abstract (p. 581): 'There was significant genotypic variation in grain fructan content ranging from 0.9% to 4.2% of grain dry weight.' Section 3.2 (p. 584): 'The highest DP counted from fructan peaks on the HPAEC-PAD chromatograms was 19 - 20, which was in agreement with findings in wheat described by Haskå et al. [6].' Section 3.3 (p. 586): 'The majority of the molecules had a DP < 10, with a variation between 68.3% - 87.9% in the different barley lines and cultivars (Table 1).'",
+      "rationale": "Direct full-text reading disproved the unsourced claim that barley fructan chains are longer than wheat; level HIGH is confirmed by 0.9-4.2% dw fructan content and Ispiryan 2021 ('barley and wheat (naturally high in fructans)')."
+    },
+    {
+      "food_id": 356,
+      "food": "wine",
+      "axis": "Histamine (+liberators / DAO inhibitors)",
+      "type": "QUANTITATIVE_CORRECTION",
+      "before": "HIGH (unsourced note claimed 'red wine holds roughly 20-30x more than white')",
+      "after": "HIGH (replaced with measured median 2.45 vs 0.28 mg/L, mean 2.36 vs 0.76 mg/L, 95th percentile 9.32 vs 2.41 mg/L; Esposito 2019 + EFSA 2011)",
+      "source": "Esposito et al. (2019), Molecules 24(19): 3629 (PMC6804232), Tables 1, 2 & 5",
+      "verbatim_quote": "Table 1 (White wines): 'Histamine | Mean 0.76 | Median 0.28 | 95th pctl 2.41 | EFSA 2011 Mean 0.8-0.9 | 95th pctl 2.6'; Table 2 (Red wines): 'Histamine | Mean 2.36 | Median 2.45 | 95th pctl 9.32 | EFSA 2011 Mean 3.6-3.7 | 95th pctl 12.3-12.4'; Table 5 (Tap wine causing symptoms): 'Histamine | 9.97 +/- 0.21 mg/L'.",
+      "rationale": "Primary measurements show red wine carries ~3x higher mean and ~9x higher median histamine than white wine (not 20-30x)."
+    },
+    {
+      "food_id": 915,
+      "food": "white wine vinegar",
+      "axis": "Salicylate",
+      "type": "ERRONEOUS_CITATION_REMOVED",
+      "before": "HIGH / needs-source (cited 'Malakar ... Table 2c for the spices' on a vinegar)",
+      "after": "HIGH / needs-source (bogus Malakar spice citation removed across all 4 languages)",
+      "source": "Malakar et al. (2017), Tables 1a-1d & 2a-2c",
+      "verbatim_quote": "Tables 1a-1d contain 112 Australian foods with zero vinegar entries; Table 2c covers herbs, spices, nuts, seeds and beverages (coffee, drinking chocolate, tea).",
+      "rationale": "A spice table cannot be cited on white wine vinegar; citation removed while keeping cautious HIGH / needs-source."
+    },
+    {
+      "food_id": 914,
+      "food": "red wine vinegar",
+      "axis": "Salicylate",
+      "type": "UNSOURCED_SUPERLATIVE_REMOVED",
+      "before": "HIGH / needs-source (note claimed 'the highest of the wine vinegars')",
+      "after": "HIGH / needs-source (unsourced comparative superlative removed across all 4 languages)",
+      "source": "Malakar et al. (2017); Swain et al. (1985) PMID 4019987; PubMed search",
+      "verbatim_quote": "No directly opened analytical paper compares salicylic acid across wine vinegars.",
+      "rationale": "Removed unsubstantiated comparative superlative while retaining cautious HIGH / needs-source."
+    },
+    {
+      "food_id": 74,
+      "food": "blackberry",
+      "axis": "Sorbitol & FODMAPs",
+      "type": "PRIMARY_LITERATURE_CONFLICT_TRACED",
+      "before": "HIGH (unsourced dogmatic notes: 'Blackberry is the one berry with a meaningful sorbitol load')",
+      "after": "HIGH / needs-source (rewritten in 4 languages citing Lee 2015 PMID 25053101 conflict; added to level_reviews.json as needs-source)",
+      "source": "Lee J. (2015), Food Chem 174: 240-244 (PMID 25053101); USDA FDC 173946 & 2727581",
+      "verbatim_quote": "PMID 25053101 Abstract: 'Numerous research groups have reported zero detectable amounts of sugar alcohol in fully ripe Rubus fruit, with the exception of three out of 82 Rubus fruit samples (cloudberry 0.01 g/100 g, red raspberry 0.03 g/100 g, and blackberry 4.8 g/100 g(*); (*)highly unusual as 73 other blackberry samples contained no detectable sorbitol).'",
+      "rationale": "Directly contradicts the unsourced categorical claim; retained cautiously at HIGH pending direct inspection of full Monash/Muir 2009 analytical table (behind ACS paywall), with the conflict transparently documented."
+    },
+    {
+      "food_id": 85,
+      "food": "kiwi",
+      "axis": "Fructose",
+      "type": "NEEDS_SOURCE_RESOLVED",
+      "before": "LOW / needs-source (Mikulic-Petkovsek 2012 only: '71.9% sucrose', no g/100 g figure)",
+      "after": "LOW / correct (USDA FDC 168153 quantitative sugar profile added)",
+      "source": "USDA FoodData Central SR Legacy FDC 168153 (Kiwifruit, green, raw)",
+      "verbatim_quote": "FDC 168153 JSON: Fructose = 4.35 g, Glucose = 4.11 g, Sucrose = 0.15 g, Lactose = 0.0 g, Total Sugars = 8.99 g per 100 g.",
+      "rationale": "Resolves needs-source with direct quantitative measurement (+0.24 g/100 g slight excess fructose -> confirms LOW)."
+    },
+    {
+      "food_id": 140,
+      "food": "onion",
+      "axis": "Fructose",
+      "type": "NEEDS_SOURCE_RESOLVED",
+      "before": "LOW / needs-source (Jaime 2001 only: no g/100 g figure)",
+      "after": "LOW / correct (USDA FDC 170000 quantitative sugar profile added alongside Jaime 2001)",
+      "source": "USDA FoodData Central SR Legacy FDC 170000 (Onions, raw); Jaime et al. (2001) PMID 11262060",
+      "verbatim_quote": "FDC 170000 JSON: Fructose = 1.29 g, Glucose = 1.97 g, Sucrose = 0.99 g, Lactose = 0.0 g, Total Sugars = 4.24 g per 100 g.",
+      "rationale": "Resolves needs-source with direct quantitative measurement (fructose < glucose in raw bulb, rising during storage hydrolysis per Jaime 2001 -> confirms LOW)."
+    }
+  ],
+  "audited_food_axis_entries": [
+    {
+      "food_id": 480,
+      "food": "cocoa powder",
+      "axis": "Salicylate",
+      "level_status": "HIGH (was NONE)",
+      "primary_source": "Malakar2017 (full-text)",
+      "verbatim_evidence": "Table 1d (p. 35): 'Drinking chocolate^a | powder | 51.48' mg/kg; Table 2c (p. 38): '0.72' mg/14 g serve; Table 1d Sugars: 'nd'."
+    },
+    {
+      "food_id": 85,
+      "food": "kiwi",
+      "axis": "Salicylate",
+      "level_status": "LOW (13.4->16.61)",
+      "primary_source": "Malakar2017 (full-text)",
+      "verbatim_evidence": "Table 1b (p. 34): 'Kiwi fruit | 16.61' mg/kg; Table 2b (p. 37): 'Kiwifruit | 85 [g] | 1.14 [mg/serve]'."
+    },
+    {
+      "food_id": 915,
+      "food": "white wine vinegar",
+      "axis": "Salicylate",
+      "level_status": "HIGH (needs-source)",
+      "primary_source": "Malakar2017 (absence verified)",
+      "verbatim_evidence": "Tables 1a-1d contain zero vinegar items; prior bogus 'Table 2c for the spices' citation removed."
+    },
+    {
+      "food_id": 914,
+      "food": "red wine vinegar",
+      "axis": "Salicylate",
+      "level_status": "HIGH (needs-source)",
+      "primary_source": "Malakar2017 / Swain1985 abstract",
+      "verbatim_evidence": "No opened primary study measures salicylic acid in wine vinegar; unsourced superlative removed."
+    },
+    {
+      "food_id": 475,
+      "food": "olive oil",
+      "axis": "Salicylate",
+      "level_status": "HIGH (needs-source)",
+      "primary_source": "Malakar2017 (full-text) + Owen2000 (abstract) vs SIGHI",
+      "verbatim_evidence": "Malakar Table 1d: 'Olive | Balducci extra virgin, Moro, Bertolli | nd'; p. 37: 'olive oil, although containing simple phenolics, secoiridoids and lignans, are devoid of SA (Owen et al., 2000)'; Owen PMID 10908812: 'olive oils contained 196 +/- 19 mg/kg total phenolics ... extra virgin (232 +/- 15 mg/kg) ... refined virgin (62 +/- 12 mg/kg) ... simple phenols (hydroxytyrosol and tyrosol) ... secoiridoids and lignans'."
+    },
+    {
+      "food_id": 85,
+      "food": "kiwi",
+      "axis": "Fructose",
+      "level_status": "LOW (resolved -> correct)",
+      "primary_source": "USDA FDC 168153 (dataset) + Mikulic-Petkovsek2012",
+      "verbatim_evidence": "FDC 168153 Kiwifruit, green, raw: 'Fructose: 4.35 g, Glucose: 4.11 g, Sucrose: 0.15 g, Total Sugars: 8.99 g' per 100 g."
+    },
+    {
+      "food_id": 140,
+      "food": "onion",
+      "axis": "Fructose",
+      "level_status": "LOW (resolved -> correct)",
+      "primary_source": "USDA FDC 170000 (dataset) + Jaime2001",
+      "verbatim_evidence": "FDC 170000 Onions, raw: 'Fructose: 1.29 g, Glucose: 1.97 g, Sucrose: 0.99 g, Total Sugars: 4.24 g' per 100 g."
+    },
+    {
+      "food_id": 103,
+      "food": "pineapple",
+      "axis": "Nickel",
+      "level_status": "MODERATE (needs-source)",
+      "primary_source": "EFSA2020Nickel PMC7643711 (full-text)",
+      "verbatim_evidence": "Table 7: 'Fruit and fruit products | n=2,130 | 34% LC | Mean LB 81, UB 107 | Median LB 29, UB 50 | P95 LB 274, UB 440' ug/kg (0 occurrences of 'pineapple' in full XML)."
+    },
+    {
+      "food_id": 366,
+      "food": "almond",
+      "axis": "Salicylate",
+      "level_status": "HIGH",
+      "primary_source": "Malakar2017 (full-text)",
+      "verbatim_evidence": "Table 1c (p. 35): 'Almond | fresh | 47.09^b' mg/kg; Table 2c (p. 38): 'Almond | 24 [g] | 1.13 [mg/serve]'."
+    },
+    {
+      "food_id": 9,
+      "food": "avocado",
+      "axis": "Salicylate",
+      "level_status": "HIGH",
+      "primary_source": "Malakar2017 (full-text)",
+      "verbatim_evidence": "Table 1b (p. 34): 'Avocado | haas | 29.72' mg/kg; Table 2b (p. 37): 'Avocado | haas | 80 [g] | 2.38 [mg/serve]'."
+    },
+    {
+      "food_id": 20,
+      "food": "beetroot",
+      "axis": "Salicylate",
+      "level_status": "HIGH",
+      "primary_source": "Malakar2017 (full-text)",
+      "verbatim_evidence": "Abstract (p. 31): '1.28-26.93 (vegetables)'; Table 1a (p. 33): 'Beetroot | 26.93' mg/kg; Table 2a (p. 37): 'Beetroot | 41 [g] | 1.10 [mg/serve]'."
+    },
+    {
+      "food_id": 81,
+      "food": "date",
+      "axis": "Salicylate",
+      "level_status": "HIGH",
+      "primary_source": "Malakar2017 (full-text)",
+      "verbatim_evidence": "Abstract (p. 31): '2.13-36.90 (fruits)'; Table 1b (p. 34): 'Dates dry | 36.90' mg/kg; Table 2b (p. 37): 'Dates | dry | 96 [g] | 3.54 [mg/serve]'."
+    },
+    {
+      "food_id": 161,
+      "food": "sweet potato",
+      "axis": "Salicylate",
+      "level_status": "MODERATE",
+      "primary_source": "Malakar2017 (full-text)",
+      "verbatim_evidence": "Table 1a (p. 33): 'Potato | sweet yellow | 21.15' mg/kg; Table 2a (p. 37): 'Potato | sweet yellow | 140 [g] | 2.96 [mg/serve]'."
+    },
+    {
+      "food_id": 369,
+      "food": "barley",
+      "axis": "Oligosaccharides",
+      "level_status": "HIGH",
+      "primary_source": "Nemeth2014 (full-text) + Ispiryan2021 (abstract)",
+      "verbatim_evidence": "Nemeth p. 581/584: '0.9% to 4.2% of grain dry weight', mean '2.0%', 'highest DP ... was 19 - 20, which was in agreement with findings in wheat'; Table 1: DP 3-9 '68.3% - 87.9%'; Ispiryan PMID 33189480: 'barley and wheat (naturally high in fructans)'."
+    },
+    {
+      "food_id": 402,
+      "food": "pistachio nuts",
+      "axis": "Oligosaccharides",
+      "level_status": "HIGH",
+      "primary_source": "FedewaRao2014 PMC3934501 (full-text)",
+      "verbatim_evidence": "Table 2 High FODMAPs - Fructans: 'Wheat ... barley, Brussels sprouts, cabbage, broccoli, pistachio, artichoke, inulin or chickory root'."
+    },
+    {
+      "food_id": 422,
+      "food": "wheat flour",
+      "axis": "Oligosaccharides",
+      "level_status": "HIGH",
+      "primary_source": "Ispiryan2021 (abstract) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "Ispiryan PMID 33189480: 'barley and wheat (naturally high in fructans)'; Fedewa Table 2 Fructans: 'Wheat including bread, pasta, couscous etc.'"
+    },
+    {
+      "food_id": 2,
+      "food": "broccoli",
+      "axis": "Oligosaccharides",
+      "level_status": "MODERATE",
+      "primary_source": "FedewaRao2014 PMC3934501 (full-text)",
+      "verbatim_evidence": "Table 2 High FODMAPs - Fructans: '... barley, Brussels sprouts, cabbage, broccoli, pistachio, artichoke ...'."
+    },
+    {
+      "food_id": 622,
+      "food": "Edamame",
+      "axis": "Oligosaccharides",
+      "level_status": "MODERATE",
+      "primary_source": "Jiang2020 PMID 32337733 (abstract)",
+      "verbatim_evidence": "Abstract: 'Mature soybean also exhibited the highest concentrations of stachyose and total sugars, followed by unshelled-dried and shelled-dried edamame.'"
+    },
+    {
+      "food_id": 712,
+      "food": "Miso",
+      "axis": "Oligosaccharides",
+      "level_status": "MODERATE",
+      "primary_source": "Matsuo1996 PMID 8829521 (abstract) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "Matsuo: 'okara fermented by Aspergillus oryzae (a fungus for making Miso Koji) ... The levels of raffinose and stachyose in the OK diet were lower than those in the OC diet'; Fedewa Table 2 Galactans: 'Soy milk, soy protein isolate, miso ...'."
+    },
+    {
+      "food_id": 560,
+      "food": "Pasta",
+      "axis": "Oligosaccharides",
+      "level_status": "MODERATE",
+      "primary_source": "FedewaRao2014 PMC3934501 (full-text)",
+      "verbatim_evidence": "Table 2 High FODMAPs - Fructans: 'Wheat including bread, pasta, couscous etc.'."
+    },
+    {
+      "food_id": 74,
+      "food": "blackberry",
+      "axis": "Sorbitol",
+      "level_status": "HIGH (needs-source)",
+      "primary_source": "Lee2015 PMID 25053101 (abstract)",
+      "verbatim_evidence": "Abstract: 'zero detectable amounts of sugar alcohol in fully ripe Rubus fruit, with the exception of three out of 82 Rubus fruit samples (cloudberry 0.01 g/100 g, red raspberry 0.03 g/100 g, and blackberry 4.8 g/100 g(*); (*)highly unusual as 73 other blackberry samples contained no detectable sorbitol).'"
+    },
+    {
+      "food_id": 101,
+      "food": "pear",
+      "axis": "Sorbitol",
+      "level_status": "HIGH",
+      "primary_source": "FedewaRao2014 (full-text) + Yao2014 PMID 23909813 (abstract)",
+      "verbatim_evidence": "Fedewa Table 2 Polyols: 'apples, plums, cherries, pear, cauliflower, sweet corn, snow peas, mushrooms'; Yao PMID 23909813: 'Certain fruits and sugar-free gum contained sorbitol ... Polyols induced gastrointestinal symptoms in patients with IBS independently of their absorptive patterns'."
+    },
+    {
+      "food_id": 155,
+      "food": "shiitake",
+      "axis": "Sorbitol",
+      "level_status": "HIGH",
+      "primary_source": "Kalac2013 PMID 23172575 (abstract)",
+      "verbatim_evidence": "Abstract: 'Dry matter (DM) is low: commonly about 100 g kg-1 ... The main carbohydrates are chitin, glycogen, trehalose and mannitol.'"
+    },
+    {
+      "food_id": 137,
+      "food": "mushroom",
+      "axis": "Sorbitol",
+      "level_status": "MODERATE",
+      "primary_source": "Kalac2013 (abstract) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "Kalač PMID 23172575: 'The main carbohydrates are chitin, glycogen, trehalose and mannitol'; Fedewa Table 2 Polyols: '... mushrooms'."
+    },
+    {
+      "food_id": 146,
+      "food": "porcini mushroom",
+      "axis": "Sorbitol",
+      "level_status": "MODERATE",
+      "primary_source": "Kalac2013 PMID 23172575 (abstract)",
+      "verbatim_evidence": "Abstract: 'Fruit bodies of about 200 mushroom species are consumed ... The main carbohydrates are chitin, glycogen, trehalose and mannitol.'"
+    },
+    {
+      "food_id": 924,
+      "food": "kimchi",
+      "axis": "Sorbitol",
+      "level_status": "MODERATE",
+      "primary_source": "Jung2011 PMID 21317261 (abstract)",
+      "verbatim_evidence": "Abstract: 'the kimchi microbiome was dominated by members of three genera: Leuconostoc, Lactobacillus, and Weissella ... heterotrophic lactic acid fermentation of carbohydrates, which was supported by the detection of mannitol, lactate, acetate, and ethanol as fermentation products.'"
+    },
+    {
+      "food_id": 923,
+      "food": "sauerkraut",
+      "axis": "Sorbitol",
+      "level_status": "MODERATE",
+      "primary_source": "Barrangou2002 PMID 12039745 (abstract)",
+      "verbatim_evidence": "Abstract: 'the six selected sauerkraut isolates were Leuconostoc fallax strains ... compared to those of Leuconostoc mesenteroides ... The final pH of cabbage juice fermentation was 3.6, and the main fermentation end products were lactic acid, acetic acid, and mannitol for both species.'"
+    },
+    {
+      "food_id": 63,
+      "food": "surimi",
+      "axis": "Sorbitol",
+      "level_status": "MODERATE",
+      "primary_source": "Ma2025 PMID 41046892 (abstract)",
+      "verbatim_evidence": "Abstract: 'Compared to the traditional commercial cryoprotectant (CA, composed of 4 % sucrose and 4 % sorbitol) ... of surimi gel stored at -20 C for 30 days.'"
+    },
+    {
+      "food_id": 369,
+      "food": "barley",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "Nemeth2014 (full-text) + Ispiryan2021 (abstract)",
+      "verbatim_evidence": "Nemeth p. 581/584: '0.9% to 4.2% of grain dry weight' (mean 2.0%), max DP 19-20; Ispiryan PMID 33189480: 'barley and wheat (naturally high in fructans) ... barley and wheat malts had slightly elevated fructan-levels'."
+    },
+    {
+      "food_id": 74,
+      "food": "blackberry",
+      "axis": "FODMAPs",
+      "level_status": "HIGH (needs-source)",
+      "primary_source": "Lee2015 PMID 25053101 (abstract) + USDA FDC 173946/2727581",
+      "verbatim_evidence": "Lee PMID 25053101: 73 of 74 blackberry samples had zero detectable sorbitol, 1 outlier 4.8 g/100 g; USDA FDC 173946: Fructose 2.4 g, Glucose 2.31 g."
+    },
+    {
+      "food_id": 31,
+      "food": "chickpea",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "Ispiryan2021 (abstract) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "Ispiryan PMID 33189480: 'lentils and chickpeas (high in galactooligosaccharides)'; Fedewa Table 2 Galactans: 'dried beans and peas, lentils, butter/lima beans, humus'."
+    },
+    {
+      "food_id": 194,
+      "food": "cream cheese",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "USDA FDC 173418 (dataset) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "USDA FDC 173418 Cheese, cream: 'Lactose: 3.76 g, Total Sugars: 3.76 g' per 100 g; Fedewa Table 2 Lactose: 'Soft cheeses including ricotta, cottage and cream cheese'."
+    },
+    {
+      "food_id": 202,
+      "food": "goat milk",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "USDA FDC 171278 & 171265 (dataset)",
+      "verbatim_evidence": "USDA FDC 171278 Milk, goat, fluid: 'Total Sugars: 4.45 g' per 100 g vs FDC 171265 Whole cow milk 'Lactose: 5.05 g'."
+    },
+    {
+      "food_id": 614,
+      "food": "Hummus",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "FedewaRao2014 PMC3934501 (full-text)",
+      "verbatim_evidence": "Table 2 High FODMAPs - Galactans: '... humus'; Fructans: '... garlic ...'."
+    },
+    {
+      "food_id": 133,
+      "food": "lentils",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "Ispiryan2021 (abstract) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "Ispiryan PMID 33189480: 'lentils and chickpeas (high in galactooligosaccharides)'; Fedewa Table 2 Galactans: '... lentils ...'."
+    },
+    {
+      "food_id": 214,
+      "food": "milk",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "USDA FDC 171265 (dataset) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "USDA FDC 171265 Milk, whole: 'Lactose: 5.05 g' per 100 g; Fedewa Table 2 Lactose: '... milk, cream, yoghurt, butter, ice-cream'."
+    },
+    {
+      "food_id": 137,
+      "food": "mushroom",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "Kalac2013 (abstract) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "Kalač PMID 23172575: 'The main carbohydrates are chitin, glycogen, trehalose and mannitol'; Fedewa Table 2 Polyols: '... mushrooms'."
+    },
+    {
+      "food_id": 402,
+      "food": "pistachio nuts",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "FedewaRao2014 PMC3934501 (full-text)",
+      "verbatim_evidence": "Table 2 High FODMAPs - Fructans: '... pistachio ...'; Low FODMAPs: 'small amounts of almonds and walnuts'."
+    },
+    {
+      "food_id": 104,
+      "food": "plum",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "FedewaRao2014 (full-text) + Makinen2016 PMC5093271 (full-text)",
+      "verbatim_evidence": "Fedewa Table 2 Polyols: 'apples, plums, cherries, pear ...'; Mäkinen PMC5093271: 'The concentration of d-glucitol in dried fruit, such as prunes, may reach levels that can contribute to diarrhea'."
+    },
+    {
+      "food_id": 223,
+      "food": "ricotta",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "Maniaci2026 PMID 42285475 (abstract) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "Maniaci: 'lactose remained predominantly in the whey (86.6%). Integrated ricotta production significantly contributed to the overall recovery of nutrients'; Fedewa Table 2 Lactose: 'Soft cheeses including ricotta, cottage and cream cheese'."
+    },
+    {
+      "food_id": 155,
+      "food": "shiitake",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "Kalac2013 PMID 23172575 (abstract)",
+      "verbatim_evidence": "Abstract: 'The main carbohydrates are chitin, glycogen, trehalose and mannitol.'"
+    },
+    {
+      "food_id": 212,
+      "food": "whole milk",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "USDA FDC 171265 (dataset) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "USDA FDC 171265 Milk, whole, 3.25% milkfat: 'Lactose: 5.05 g' per 100 g; Fedewa Table 2 Lactose: 'milk'."
+    },
+    {
+      "food_id": 35,
+      "food": "xylitol",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "Makinen2016 PMC5093271 (full-text) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "Mäkinen Table 2: 'Maximum bolus doses of some dietary sugar alcohols not causing catharsis ... Xylitol | Male 0.3 | Female 0.3 g/kg body weight'; Fedewa Table 2 Polyols: 'Artificial sweeteners (xylitol, sorbitol etc.)'."
+    },
+    {
+      "food_id": 228,
+      "food": "yogurt",
+      "axis": "FODMAPs",
+      "level_status": "HIGH",
+      "primary_source": "USDA FDC 171284 (dataset) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "USDA FDC 171284 Yogurt, plain, whole milk: 'Total Sugars: 4.66 g' per 100 g; Fedewa Table 2 Lactose: '... yoghurt ...'."
+    },
+    {
+      "food_id": 712,
+      "food": "Miso",
+      "axis": "FODMAPs",
+      "level_status": "MODERATE",
+      "primary_source": "Matsuo1996 (abstract) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "Matsuo PMID 8829521: 'Aspergillus oryzae (a fungus for making Miso Koji) ... levels of raffinose and stachyose ... were lower'; Fedewa Table 2 Galactans: 'miso'."
+    },
+    {
+      "food_id": 146,
+      "food": "porcini mushroom",
+      "axis": "FODMAPs",
+      "level_status": "MODERATE",
+      "primary_source": "Kalac2013 PMID 23172575 (abstract)",
+      "verbatim_evidence": "Abstract: 'The main carbohydrates are chitin, glycogen, trehalose and mannitol.'"
+    },
+    {
+      "food_id": 63,
+      "food": "surimi",
+      "axis": "FODMAPs",
+      "level_status": "MODERATE",
+      "primary_source": "Ma2025 PMID 41046892 (abstract)",
+      "verbatim_evidence": "Abstract: 'traditional commercial cryoprotectant (CA, composed of 4 % sucrose and 4 % sorbitol)'."
+    },
+    {
+      "food_id": 427,
+      "food": "agave syrup",
+      "axis": "Fructose",
+      "level_status": "HIGH",
+      "primary_source": "USDA FDC 170277 (dataset)",
+      "verbatim_evidence": "FDC 170277 Sweetener, syrup, agave: 'Fructose: 55.6 G, Glucose: 12.4 G, Sucrose: 0.0 G, Total Sugars: 68.0 G' per 100 g."
+    },
+    {
+      "food_id": 444,
+      "food": "honey",
+      "axis": "Fructose",
+      "level_status": "HIGH",
+      "primary_source": "USDA FDC 169640 (dataset)",
+      "verbatim_evidence": "FDC 169640 Honey: 'Fructose: 40.94 g, Glucose: 35.75 g, Sucrose: 0.89 g, Total Sugars: 82.12 g' per 100 g."
+    },
+    {
+      "food_id": 223,
+      "food": "ricotta",
+      "axis": "Lactose",
+      "level_status": "MODERATE",
+      "primary_source": "Maniaci2026 (abstract) + FedewaRao2014 (full-text)",
+      "verbatim_evidence": "Maniaci PMID 42285475: 'lactose remained predominantly in the whey (86.6%). Integrated ricotta production ...'; Fedewa Table 2 Lactose: 'Soft cheeses including ricotta'."
+    },
+    {
+      "food_id": 356,
+      "food": "wine",
+      "axis": "Histamine (+liberators / DAO inhibitors)",
+      "level_status": "HIGH",
+      "primary_source": "Esposito2019 PMC6804232 (full-text) + EFSA2011",
+      "verbatim_evidence": "Esposito Table 1 (white wine): Histamine mean 0.76, median 0.28, P95 2.41 mg/L; Table 2 (red wine): Histamine mean 2.36, median 2.45, P95 9.32 mg/L (EFSA 2011 P95 12.3-12.4); Table 5 (tap wine symptoms): Histamine 9.97 +/- 0.21 mg/L."
+    },
+    {
+      "food_id": 167,
+      "food": "bacon",
+      "axis": "Histamine (+liberators / DAO inhibitors)",
+      "level_status": "MODERATE",
+      "primary_source": "Sun2025 PMC12154260 (full-text)",
+      "verbatim_evidence": "Table 2 (Bacon samples B1-B12): Histamine 0.15 to 70.99 mg/kg (B1 70.99, B4 48.54, B10 46.67, B9 37.78 mg/kg); Tyramine 1.43 to 56.79 mg/kg."
+    },
+    {
+      "food_id": 931,
+      "food": "sourdough",
+      "axis": "Histamine (+liberators / DAO inhibitors)",
+      "level_status": "MODERATE",
+      "primary_source": "Hassan2024 PMC11274339 (full-text)",
+      "verbatim_evidence": "Section 3.1: 'Figure 3A summarizes the changes in histamine content during natural fermentation. The content reached 6.64 mg/kg from an initial nondetectable (ND) level during the first 24 h of the first fermentation.' Abstract: 'The primary BAs detected in naturally fermented kisra were tyramine, histamine, putrescine, and cadaverine'."
+    },
+    {
+      "food_id": 337,
+      "food": "soy milk",
+      "axis": "Histamine (+liberators / DAO inhibitors)",
+      "level_status": "MODERATE",
+      "primary_source": "SanchezPerez2018 PMC6306728 (full-text)",
+      "verbatim_evidence": "Table 1: 'Soybean milk | n=3 | Histamine: nd | Tyramine: nd | Putrescine: 1.02 (0.73), range 0.39-1.81 mg/kg'; Table 4: 'Soybean or soybean sprouts | Histamine: nd | Putrescine: 2-57 | Spermidine: 33-389 mg/kg'."
+    },
+    {
+      "food_id": 158,
+      "food": "spinach",
+      "axis": "Histamine (+liberators / DAO inhibitors)",
+      "level_status": "MODERATE",
+      "primary_source": "SanchezPerez2018 PMC6306728 (full-text) + Tsiasioti2022 PMC9601828 (full-text)",
+      "verbatim_evidence": "Sánchez-Pérez Table 1: 'Spinach | n=18 | Histamine Mean 31.77 (17.02), Range 9.46-69.71 mg/kg'; Tsiasioti Table 3: 'Spinach Sample 1 (fresh) 30.2 (+/-2.9), Sample 2 (frozen) 33.7 (+/-2.1), Sample 3 (frozen) 17.9 (+/-1.0) mg/kg'."
+    }
+  ],
+  "uncatalogued_foods_found": [
+    {
+      "name": "drinking chocolate powder",
+      "axis": "Salicylate",
+      "level_found": "HIGH",
+      "table_location": "Malakar2017 Table 1d (p. 35) & Table 2c (p. 38)",
+      "verbatim_table_row": "Drinking chocolate^a | powder | Victoria original, Nestle Alpenblend, Abundant Earth organic | 51.48 mg/kg; Table 2c: 14 g serve -> 0.72 mg/serve."
+    },
+    {
+      "name": "coriander powder",
+      "axis": "Salicylate",
+      "level_found": "HIGH",
+      "table_location": "Malakar2017 Table 1c (p. 35) & Table 2c (p. 38)",
+      "verbatim_table_row": "Coriander | powder | 207.18^a mg/kg; Table 2c: Coriander seed^b | 2 g serve -> 0.41 mg/serve."
+    },
+    {
+      "name": "chamomile tea",
+      "axis": "Salicylate",
+      "level_found": "LOW",
+      "table_location": "Malakar2017 Table 1d (p. 35) & Table 2c (p. 38)",
+      "verbatim_table_row": "Tea | Chamomile | Lipton, Tasty, Twinnings | 4.72 mg/L; Table 2c: 2 g tea bag in 250 mL for 2 min -> 1.18 mg/serve (highest per-serve beverage)."
+    },
+    {
+      "name": "peppermint tea",
+      "axis": "Salicylate",
+      "level_found": "LOW",
+      "table_location": "Malakar2017 Table 1d (p. 35) & Table 2c (p. 38)",
+      "verbatim_table_row": "Tea | Peppermint | Twinnings, Tasty, Nerada | 2.19 mg/L; Table 2c: 2 g tea bag in 250 mL for 2 min -> 0.55 mg/serve."
+    },
+    {
+      "name": "swede",
+      "axis": "Salicylate",
+      "level_found": "LOW",
+      "table_location": "Malakar2017 Table 1a (p. 33) & Table 2a (p. 37)",
+      "verbatim_table_row": "Swede | - | 9.40 mg/kg; Table 2a: 70 g serve -> 0.66 mg/serve."
+    },
+    {
+      "name": "choy sum",
+      "axis": "Salicylate",
+      "level_found": "LOW",
+      "table_location": "Malakar2017 Table 1a (p. 33) & Table 2a (p. 37)",
+      "verbatim_table_row": "Choy sum | - | 6.89 mg/kg; Table 2a: 60 g serve -> 0.01 mg/serve (printed verbatim; likely typographical error in paper for 0.41 mg)."
+    },
+    {
+      "name": "sugar snap peas",
+      "axis": "Salicylate",
+      "level_found": "LOW",
+      "table_location": "Malakar2017 Table 1a (p. 33) & Table 2a (p. 37)",
+      "verbatim_table_row": "Peas | sugar snap | 4.85 mg/kg; Table 2a: 60 g serve -> 0.29 mg/serve."
+    },
+    {
+      "name": "bean sprouts",
+      "axis": "Salicylate",
+      "level_found": "LOW",
+      "table_location": "Malakar2017 Table 1a (p. 33) & Table 2a (p. 37)",
+      "verbatim_table_row": "Bean sprouts | - | 1.28 mg/kg (lowest detected vegetable in study); Table 2a: 102 g serve -> 0.13 mg/serve."
+    },
+    {
+      "name": "nashi pear",
+      "axis": "Salicylate",
+      "level_found": "LOW",
+      "table_location": "Malakar2017 Table 1b (p. 34) & Table 2b (p. 37)",
+      "verbatim_table_row": "Nashi pear | - | 3.23 mg/kg; Table 2b: 187 g serve -> 0.6 mg/serve."
+    }
+  ],
+  "pass2": {
+    "date": "2026-12-07",
+    "summary": {
+      "notes_updated_4_langs": 40,
+      "claims_asserted": 55,
+      "level_reviews_upserted": 38,
+      "needs_source_resolved_high": [
+        "#982 ice cream / Sucrose (needs-source -> correct via Lacorn & Hektor 2025 Table 8)"
+      ],
+      "factual_errors_fixed": [
+        "#564 Sweetened condensed milk / FODMAPs: removed false claim 'Two FODMAP questions arrive together' (sucrose is not a FODMAP)",
+        "#82 fig / Fructose: removed false 'fructose-dominant' claim contradicted by Mascellani 2021 qNMR (242.68 vs 240.92 mg/g dry pulp, 99.22% G/F ratio) and Liljebo 2020 dried figs (26.5 g F vs 30.0 g G, 0 excess)",
+        "#517 Whey protein / FODMAPs, #564 Sweetened condensed milk / Lactose, #114 watermelon / Fructose: cleaned residual ALL-CAPS words"
+      ],
+      "conflicts_traced": [
+        "#74 blackberry / Sorbitol & FODMAPs: Liljebo 2020 Supp Table 6 (relaying Muir 2009 HPLC-ELSD) 4.76 g/100 g sorbitol vs Lee 2015 73/74 ND and 1 outlier 4.8 g/100 g",
+        "#82 fig / Fructose: high total sugars (16.3 g/100 g raw) but balanced G:F ratio (99.22% fresh, 0 excess dried); flagged needs-source pending multi-cultivar fresh assays",
+        "#624 Tamarind / Fructose & Sucrose: raw pulp 38.8 g/100 g total sugars (USDA 167763) without speciation; canned nectar 0.13 g sucrose / 6.07 g F / 5.92 g G (USDA 167786); flagged needs-source"
+      ],
+      "uncatalogued_foods_added": 7,
+      "read_next_promoted_to_verified": 8
+    },
+    "manifest": [
+      {
+        "source_id": "Liljebo2020_XML",
+        "depth": "full-text",
+        "official_id": "PMID 32963797 / PMCID PMC7499970 / DOI 10.1186/s40795-020-00374-3",
+        "bytes": 90984,
+        "sha256": "ff839716267b7c39306b420087767fd4c1a27b1d9646226c6ecd5ac9e5cdd61e",
+        "citation": "Liljebo T., Störsrud S. & Andreasson A. (2020). Presence of FODMAPs in commonly eaten foods: extension of a database. BMC Nutrition 6, 47."
+      },
+      {
+        "source_id": "Liljebo2020_SuppPDF",
+        "depth": "full-text",
+        "official_id": "Additional file 1 (40795_2020_374_MOESM1_ESM.pdf, 15 pp.)",
+        "bytes": 487983,
+        "sha256": "f3f6a36ce9c419b6f5cd58159c0bad7d91068c98db7f4929d51d977e3875128d",
+        "citation": "Liljebo T. et al. (2020). Additional file 1 Supplementary Tables 1-6 (1,060-food Swedish FODMAP database top lists & primary methods/references)."
+      },
+      {
+        "source_id": "LacornHektor2025",
+        "depth": "full-text",
+        "official_id": "PMID 39656943 / PMCID PMC11879208 / AOAC 2024.05",
+        "bytes": 262329,
+        "sha256": "5364df2b52581051b388fa063241dac6287331ae639da7e2883d50614d1367d8",
+        "citation": "Lacorn M. & Hektor T. (2025). Validation of Enzytec Liquid Combi Sucrose/D-Glucose (AOAC Official Method 2024.05). J AOAC Int 108(2), 151-172."
+      },
+      {
+        "source_id": "SanchezPerez2021",
+        "depth": "full-text",
+        "official_id": "PMID 33919293 / PMCID PMC8143338 / DOI 10.3390/nu13051395",
+        "bytes": 136265,
+        "sha256": "1eedc4c148c17c96f9ca870c1a5334d3cd56309341e1d1f5770aa130b122b9de",
+        "citation": "Sánchez-Pérez S., Comas-Basté O., Veciana-Nogués M.T. & Latorre-Moratalla M.L. (2021). Low-Histamine Diets: Is the Exclusion of Foods Justified by Their Histamine Content? Nutrients 13(5), 1395."
+      },
+      {
+        "source_id": "Chumpitazi2018",
+        "depth": "full-text",
+        "official_id": "PMID 29706489 / PMCID PMC6063767 / DOI 10.1016/j.jpeds.2018.03.038",
+        "bytes": 66268,
+        "sha256": "ef2814f872ad10b5b08a29e0869494a99fc836e2fe7a446d1ffbc318f3f06a4d",
+        "citation": "Chumpitazi B.P., Lim J., McMeans A.R. & Shulman R.J. (2018). Evaluation of FODMAP Carbohydrates Content in Selected Foods in the United States. J Pediatr 199, 252-255."
+      },
+      {
+        "source_id": "Matias2024",
+        "depth": "full-text",
+        "official_id": "PMID 38642193 / PMCID PMC11178640 / DOI 10.1007/s11130-024-01177-8",
+        "bytes": 68811,
+        "sha256": "2fa9ebebd3ceccddf071d84b1f9ef75b953930a2708b3c9485ea0b5fb172de92",
+        "citation": "Matias S., Perez-Junkera G., Martínez O. & Miranda J. (2024). FODMAP Content Like-by-like Comparison in Spanish Gluten-free and Gluten-containing Cereal-based Products. Plant Foods Hum Nutr 79(2), 545-550."
+      },
+      {
+        "source_id": "Gloria2025",
+        "depth": "full-text",
+        "official_id": "PMID 41256231 / PMCID PMC12620675 / DOI 10.1002/fsn3.71151",
+        "bytes": 547658,
+        "sha256": "053dde9652a755ac766481a6abc5ca2efdf3e4b87bdf93565b5a7ff6ba0ae255",
+        "citation": "Gloria M.B.A. et al. (2025). Histamine in Brazilian Foods: A Comprehensive Review (secondary review, 513 rows across 156 studies; retained as reference only). Food Sci Nutr 13(11), e71151."
+      },
+      {
+        "source_id": "Vogelsang2020",
+        "depth": "full-text",
+        "official_id": "PMID 32098081 / PMCID PMC7074439 / DOI 10.3390/foods9020230",
+        "bytes": 179027,
+        "sha256": "7f391657796124d8ca691e5702dc44f0350e65103f85f9ec0a0576ea1fe7cc4f",
+        "citation": "Vogelsang-O'Dwyer M. et al. (2020). Comparison of Faba Bean Protein Ingredients Produced Using Dry Fractionation and Isoelectric Precipitation (lupin GOS up to 10% DM). Foods 9(2), 230."
+      },
+      {
+        "source_id": "Costa2024",
+        "depth": "full-text",
+        "official_id": "PMID 39595833 / PMCID PMC11592047 / DOI 10.3390/brainsci14111070",
+        "bytes": 105887,
+        "sha256": "728a267bc081942150ea5d1d9a26ad85c57dfcfa6b1e6d5dc22dab39db6b7256",
+        "citation": "Costa R.F. et al. (2024). Topiramate Inhibits Capsaicin-Induced Mast Cell Degranulation and CGRP Release in Rat Dura Mater. Brain Sciences 14(11), 1070."
+      },
+      {
+        "source_id": "Miranda2020",
+        "depth": "full-text",
+        "official_id": "PMID 32823689 / PMCID PMC7459496 / DOI 10.3390/ijerph17165882",
+        "bytes": 139391,
+        "sha256": "80b0ad72cdd3b31d30a03a602aec85e53e4fd561ddb033d6ad4b4f19ff929dda",
+        "citation": "Miranda J. et al. (2020). FODMAP Intake in Spanish Population: Open Approach for Risk Assessment (87 foods assayed by Megazyme K-FRUCHK; Table 4). Int J Environ Res Public Health 17(16), 5882."
+      },
+      {
+        "source_id": "Mascellani2021",
+        "depth": "full-text",
+        "official_id": "PMID 34579394 / PMCID PMC8471620 / DOI 10.3390/plants10091861",
+        "bytes": 99235,
+        "sha256": "328dc9192f20e3d927ce00498b074412d9dbd6879155ba18fca237354cd87ec5",
+        "citation": "Mascellani A. et al. (2021). Moderate Salinity Stress Affects Soluble Carbohydrate Content in Ripe Fig Fruits (Ficus carica L. cv. Dottato; Table 1 qNMR). Plants 10(9), 1861."
+      },
+      {
+        "source_id": "Laughter2024",
+        "depth": "full-text",
+        "official_id": "PMID 39554320 / PMCID PMC11561827 / DOI 10.1002/fsn3.4292",
+        "bytes": 57589,
+        "sha256": "9bd9a5c0abc57b7c5074d3aa745a7a20fe002f896e19d8e0b53af07817d631b5",
+        "citation": "Laughter J.A., Brown B.D. & Anantheswaran R.C. (2024). Effect of curing conditions on heat resistance in white chocolate (44% sucrose formulation). Food Sci Nutr 12(9), 6735-6741."
+      },
+      {
+        "source_id": "JungMyung2023",
+        "depth": "full-text",
+        "official_id": "PMID 35645323 / PMCID PMC10169513 / DOI 10.5217/ir.2021.00136",
+        "bytes": 78131,
+        "sha256": "1fdf7b07f4cd7d831a40b56c23da9874c650cdef937aeca10988467cbeaabf12",
+        "citation": "Jung K.W. & Myung S.-J. (2023). An Asian perspective on irritable bowel syndrome (kimchi garlic/napa cabbage/onion FODMAP profile). Intest Res 21(2), 189-195."
+      },
+      {
+        "source_id": "daSilva2025",
+        "depth": "full-text",
+        "official_id": "PMID 41517168 / PMCID PMC12785879 / DOI 10.3390/foods15010102",
+        "bytes": 173038,
+        "sha256": "c686d200d14c1988b5eaabb9d9a1d1f969f211897371678ec32bfda44837557b",
+        "citation": "da Silva A.d.S. et al. (2025). Development and Characterization of Craft Beers Prepared with Tamarind Pulp (Table A1 tamarind pulp pH 2.97, 5.32 g/100 g tartaric acid, 25.35 Brix). Foods 15(1), 102."
+      },
+      {
+        "source_id": "Briao2024",
+        "depth": "full-text",
+        "official_id": "PMID 39330532 / PMCID PMC11433986 / DOI 10.3390/membranes14090191",
+        "bytes": 137504,
+        "sha256": "0aac37a5268a680ccb7318442d62c050a9e5dcb240915891a94a2f50de06a8c9",
+        "citation": "Brião V.B. et al. (2024). Integrating Whey Processing: Ultrafiltration, Nanofiltration, and Water Reuse from Diafiltration (Table 2 liquid whey 73.01 g/100 g vs diafiltered WPC ND). Membranes 14(9), 191."
+      },
+      {
+        "source_id": "Dekker2019",
+        "depth": "full-text",
+        "official_id": "PMID 30841534 / PMCID PMC6471712 / DOI 10.3390/nu11030551",
+        "bytes": 113647,
+        "sha256": "dbea7137670fc0c6387e5266eb40a821342800f0c1355eac6c9370634070747a",
+        "citation": "Dekker P.J.T., Koenders D. & Bruins M.J. (2019). Lactose-Free Dairy Products: Market Developments, Production, Nutrition and Health Benefits. Nutrients 11(3), 551."
+      },
+      {
+        "source_id": "PubMed_ReadNext",
+        "depth": "abstract",
+        "official_id": "NCBI E-utilities PubMed XML (15 PMIDs)",
+        "bytes": 259840,
+        "sha256": "4f998a70fc73fbd98222157015035784c4bc9cbec0e3435174ba0d9d5215dafe",
+        "citation": "All 15 candidate reading queue abstracts including Varney 2017 (PMID 28244665), Njoumi 2019 (PMID 30614326), Schuler 2023 (PMID 37691281), Świder 2020 (PMID 31891502), Kęszycka 2017, Kotha 2020, Cubadda 2020, Kalala 2018, Dohnalová 2017, Suliburska 2024."
+      },
+      {
+        "source_id": "PubMed_Pass2_Extra",
+        "depth": "abstract",
+        "official_id": "NCBI E-utilities PubMed XML (32 PMIDs)",
+        "bytes": 538655,
+        "sha256": "aaab3164cb623af41f983c857e703389d09acf8eea75b120cd1afbcb54cbff3f",
+        "citation": "Pass 2 primary abstracts including Chai & Liebman 2004 (PMID 15311007) and Attalla et al. 2014 (PMID 25168533)."
+      },
+      {
+        "source_id": "PubMed_Pass2_Gaps",
+        "depth": "abstract",
+        "official_id": "NCBI E-utilities PubMed XML (55 PMIDs, 2 batches)",
+        "bytes": 663269,
+        "sha256": "509f6a96921482ea553b0880acc176eaad6f21e058290bab65793dfb08f5c980",
+        "citation": "Pass 2 gap search XML batch 0/1 including Guillaume et al. 2007 (PMID 17308189), Hu et al. 2025 (PMID 40695758), Bedford et al. 2017 (PMID 28304196)."
+      },
+      {
+        "source_id": "USDA_CondensedMilk",
+        "depth": "dataset",
+        "official_id": "USDA FDC Foundation 2758990 & SR Legacy 171275",
+        "bytes": 88924,
+        "sha256": "5df606ba4a0337d6ab75db29f0be7c029a57cb9a9fd91b59090777b81f986485",
+        "citation": "USDA FoodData Central API JSON: Sweetened condensed milk (Foundation 2758990: Sucrose 44.8 g, Lactose 9.23 g, Total Sugars 54.1 g/100 g)."
+      },
+      {
+        "source_id": "USDA_Pineapple",
+        "depth": "dataset",
+        "official_id": "USDA FDC SR Legacy 169124, 168193",
+        "bytes": 104234,
+        "sha256": "4d1f5c2463bb0aa2e1220032d1d73c668df3a04df1375e9d85975a0e8406d371",
+        "citation": "USDA FoodData Central API JSON: Pineapple, raw, all varieties (Sucrose 5.99 g, Fructose 2.12 g, Glucose 1.73 g, Total Sugars 9.85 g/100 g)."
+      },
+      {
+        "source_id": "USDA_Watermelon",
+        "depth": "dataset",
+        "official_id": "USDA FDC SR Legacy 167765 & Foundation 2747675",
+        "bytes": 55200,
+        "sha256": "d84f506a272d0676ea52e3e6cfe3e16f8481c7da0bf06917a2ec9203382adcbe",
+        "citation": "USDA FoodData Central API JSON: Watermelon, raw (Fructose 3.36 g, Glucose 1.58 g, Sucrose 1.21 g/100 g; Foundation seedless flesh 3.25 g F / 1.47 g G)."
+      },
+      {
+        "source_id": "USDA_WheyIsolate",
+        "depth": "dataset",
+        "official_id": "USDA FDC SR Legacy 173177",
+        "bytes": 81479,
+        "sha256": "5430b6dd37fd91051c100ace345ed5e54a8cd0b5b8aa1b69a73c022b63e566b6",
+        "citation": "USDA FoodData Central API JSON: Beverages, Whey protein powder isolate (Total Sugars 1.16 g/100 g)."
+      },
+      {
+        "source_id": "USDA_Fig",
+        "depth": "dataset",
+        "official_id": "USDA FDC SR Legacy 173021",
+        "bytes": 82395,
+        "sha256": "dd463db14ad74ccaa2127825d8646e14cf176b6b943be2273143b622235ae30b",
+        "citation": "USDA FoodData Central API JSON: Figs, raw (Total Sugars 16.3 g/100 g)."
+      },
+      {
+        "source_id": "USDA_Tamarind",
+        "depth": "dataset",
+        "official_id": "USDA FDC SR Legacy 167763, 167786",
+        "bytes": 76142,
+        "sha256": "eee04c207ab0899864c11e03070ef555655892cda4ab614f21792024f3ec661c",
+        "citation": "USDA FoodData Central API JSON: Tamarinds, raw (Total Sugars 38.8 g/100 g) and Tamarind nectar, canned (Fructose 6.07 g, Glucose 5.92 g, Sucrose 0.13 g/100 g)."
+      }
+    ]
+  },
+  "pass3": {
+    "date": "2026-12-08",
+    "summary": {
+      "notes_updated_4_langs": 8,
+      "non_paywalled_gaps_resolved": 7,
+      "claims_asserted": 13,
+      "level_reviews_added": 8,
+      "factual_errors_fixed": [
+        "#211 mascarpone / FODMAPs: removed false claim 'per gram it carries less than cream cheese does' (Matvaretabellen 01.263 measures mascarpone at 4.3 g/100 g mono+di vs 2.7 g plain cream cheese 01.150 and 0.8 g ricotta 01.266)",
+        "#334 coconut water / FODMAPs: removed unsupported 'Coconut water carries sorbitol' wording pending primary polyol assay; cited Livsmedelsverket No. 1591 (4.0 g total sugars: 1.8 g sucrose, 2.2 g monosaccharides) + Siragusa 2025 Table 1 and flagged needs-source"
+      ]
+    },
+    "manifest": [
+      {
+        "source_id": "EUR_Lex_251_2014",
+        "depth": "legal-text",
+        "official_id": "CELEX:32014R0251 (Official EU Regulation HTML)",
+        "bytes": 238766,
+        "sha256": "eb80ce751563ef2351c1e4b33d2aed8220cac85c6c53e9a0fba6f4355246c7cb",
+        "citation": "Regulation (EU) No 251/2014 on aromatised wine products (Annex II Part A(3) Vermouth definition; Article 6(1)(a)-(e) sugar brackets)."
+      },
+      {
+        "source_id": "Matvaretabellen_EN",
+        "depth": "dataset",
+        "official_id": "matvaretabellen.no/api/en/foods.json (2,121 foods)",
+        "bytes": 13690405,
+        "sha256": "89b8f5f494a79731bf7d8d98065ee66c55263ccdbb519e7c87941218be6c948d",
+        "citation": "Norwegian Food Composition Database (Norwegian Food Safety Authority): 01.263 Mascarpone, 01.233/01.307/01.306 Skyr, 13.052 Sweet vermouth, 03.090/03.509 Pork bacon."
+      },
+      {
+        "source_id": "Matvaretabellen_Sources",
+        "depth": "dataset",
+        "official_id": "matvaretabellen.no/api/en/sources.json",
+        "bytes": 97245,
+        "sha256": "71917dadc84a5218bb3a78327cda6945c48eb6b2e72e4ee7fbf0c23ab7f6778d",
+        "citation": "Norwegian Food Composition Database official per-nutrient source provenance index."
+      },
+      {
+        "source_id": "Livsmedelsverket_1591",
+        "depth": "dataset",
+        "official_id": "dataportal.livsmedelsverket.se No. 1591",
+        "bytes": 33383,
+        "sha256": "5f1a22c4de286c0181481322db19a28f4f8e86318c45710e3f04249b87b57300",
+        "citation": "Swedish Food Agency (Livsmedelsverket) official nutrient profile: Coconut water (4.0 g total sugars, 1.8 g sucrose, 2.2 g monosaccharides, 0 g added sugar)."
+      },
+      {
+        "source_id": "Livsmedelsverket_3243",
+        "depth": "dataset",
+        "official_id": "dataportal.livsmedelsverket.se No. 3243",
+        "bytes": 33724,
+        "sha256": "8e3aa70981a26a9bd3754c14ba40ecfdd746259eb26912d01adb0f0ea75fa4f5",
+        "citation": "Swedish Food Agency (Livsmedelsverket) official nutrient profile: Plain quark 0.2% fat (3.2 g disaccharides, 0 g added sugar)."
+      },
+      {
+        "source_id": "Livsmedelsverket_1003_1004",
+        "depth": "dataset",
+        "official_id": "dataportal.livsmedelsverket.se Nos. 1003 & 1004",
+        "bytes": 28377,
+        "sha256": "016c1022f7559f5ef7e4957dcf50ac6381d6162e282e865f64a12ef9b4faf991",
+        "citation": "Swedish Food Agency (Livsmedelsverket) official nutrient profile: Pork bacon raw/fried (0.0-0.1 g total sugars, 0 g added sugar)."
+      },
+      {
+        "source_id": "Fanelli2023",
+        "depth": "full-text",
+        "official_id": "PMID 36915937 / PMCID PMC10164479 / DOI 10.5713/ab.22.0359",
+        "bytes": 164097,
+        "sha256": "930f8dc347dadd82981f737530ac23e2960c2534426682541ea2d857b132bfcb",
+        "citation": "Fanelli N.S., Torres-Mendoza L.J., Abelilla J.J. & Stein H.H. (2023). Chemical composition of copra, palm kernel, and cashew co-products and almond hulls (Table 5 HPLC). Animal Bioscience 36(5), 768-775."
+      },
+      {
+        "source_id": "Zhou2023",
+        "depth": "full-text",
+        "official_id": "PMID 36845517 / PMCID PMC9943751 / DOI 10.1016/j.fochx.2022.100543",
+        "bytes": 102246,
+        "sha256": "4745292b92649f994eaaa7a2cccefdc1abc8bc9e3f725da0e360353471171ecc",
+        "citation": "Zhou Y., Zhou Y., Wan J. & Zhu Q. (2023). Effects of sorbitol-mediated curing on loin ham during fermentation and ripening. Food Chemistry: X 17, 100543."
+      },
+      {
+        "source_id": "Siragusa2025",
+        "depth": "full-text",
+        "official_id": "PMID 40806081 / PMCID PMC12348238 / DOI 10.3390/nu17152496",
+        "bytes": 339727,
+        "sha256": "af51e6c6d8342240732d88fb5d32234c92ee5516e9765ffa230191349de84bf0",
+        "citation": "Siragusa N., Baldassari G., Ferrario L. & Passera L. (2025). The Ten Dietary Commandments for Patients with IBS (Table 1 clinical FODMAP list). Nutrients 17(15), 2496."
+      }
+    ]
+  },
+  "pass_4": {
+    "audit_date": "2026-12-08",
+    "summary": "Reopened 19 legacy 'cited' sources used by the 200 public foods (5 full-text, 1 dataset, 2 legal-text, 11 verbatim abstracts), fixed 29 food-axis notes x 4 languages, downgraded coconut water/Nickel (HIGH -> LOW) via Jorhem 2017 Table 12 row 439 (0.045 mg/kg), fixed 4 factual contradictions and 15+ wrong-food/wrong-axis mis-citations, and normalized all remaining stylistic ALL-CAPS emphasis and mojibake.",
+    "verified_sources_total": 179,
+    "mirrored_sources_total": 246,
+    "level_changes": [
+      {
+        "food_id": 334,
+        "food": "coconut water",
+        "axis": "Nickel",
+        "previous_level": "HIGH",
+        "new_level": "LOW",
+        "source": "Jorhem L. et al. (2017)",
+        "verbatim_evidence": "Table 12 row 439 Kokosvatten (pooled retail, 2014): Ni = 0.045 mg/kg FW (~11 ug per 250 mL glass); previous Ahmed 2024 citation covers coconut milk only."
+      }
+    ],
+    "primary_files": [
+      {
+        "source_id": "Shiomi2007",
+        "depth": "full-text",
+        "official_id": "DOI 10.5458/jag.54.187 (J-STAGE 8 pp. OA PDF)",
+        "bytes": 442026,
+        "sha256": "0fab8b108c317527adf8c740ce62ee2656d49fffaf2fef88a3d7403053e4107a",
+        "citation": "Shiomi N. et al. (2007). Saccharide and Fructooligosaccharide Contents in Green Asparagus Spears during Storage. J Appl Glycosci 54(3), 187-194."
+      },
+      {
+        "source_id": "Szczyrba2024",
+        "depth": "full-text",
+        "official_id": "DOI 10.26444/monz/188320 (MONZ 9 pp. OA PDF)",
+        "bytes": 689709,
+        "sha256": "5047e54bf1e5d927e68225600c5b1e20ae591b9d5f3f376f7454c5c37ef00034",
+        "citation": "Szczyrba A. et al. (2024). Histamine concentration in selected types of cow's milk taking into account storage conditions. Med Og Nauk Zdr 30(2), 137-145."
+      },
+      {
+        "source_id": "Guerra2012",
+        "depth": "full-text",
+        "official_id": "DOI 10.1590/s0103-90162012000100008 (SciELO 7 pp. OA PDF)",
+        "bytes": 289917,
+        "sha256": "d83da590a057cece2f620806c1e62dd6461db96d7b3fcf739626070847cfd88f",
+        "citation": "Guerra F. et al. (2012). Heavy metals in vegetables and potential risk for human health. Scientia Agricola 69(1), 54-60."
+      },
+      {
+        "source_id": "Jorhem2017",
+        "depth": "full-text",
+        "official_id": "Livsmedelsverket rapportserie nr 28/2017 (93 pp. official PDF)",
+        "bytes": 3086118,
+        "sha256": "76fc31e31c8e173a72a950a8dc3bcc3dc3a42aadd0235e4f90c70f24146b0e44",
+        "citation": "Jorhem L. et al. (2017). Metaller i kott, chark, mejerivaror och drycker - fyra decenniers analyser (Table 12, pp. 68-78). Swedish Food Agency."
+      },
+      {
+        "source_id": "Ababneh2017",
+        "depth": "full-text",
+        "official_id": "PMID 29123548 / PMCID PMC5662839 (full PMC XML)",
+        "bytes": 94054,
+        "sha256": "e8deb6f7b7ea78ae1eab2212db2bffa1aba43a52f9b386f6a7ef1e7245cffbf9",
+        "citation": "Ababneh F. (2017). Trace Elements in Medicinal Herbs and Their Water Infusions. Int J Anal Chem 2017, 6971916."
+      },
+      {
+        "source_id": "CoFID2021",
+        "depth": "dataset",
+        "official_id": "GOV.UK PHE McCance & Widdowson CoFID 2021 xlsx",
+        "bytes": 4629542,
+        "sha256": "436e9445ef2adb2a75f3d7edd51302de3adad25385f9795fc94ba58bd030e97d",
+        "citation": "Public Health England / GOV.UK (2021). McCance & Widdowson's Composition of Foods Integrated Dataset (Sheet 1.3 Proximates)."
+      },
+      {
+        "source_id": "EUR_Lex_1334_2008",
+        "depth": "legal-text",
+        "official_id": "CELEX:32008R1334 (OJ L 354/34)",
+        "bytes": 208408,
+        "sha256": "fea1f87aafdf096b40a97dff65cd8d1ca0496cd0dbcf292e53dee77fb661cf9e",
+        "citation": "Regulation (EC) No 1334/2008 on flavourings and certain food ingredients with flavouring properties."
+      },
+      {
+        "source_id": "EUR_Lex_257_2010",
+        "depth": "legal-text",
+        "official_id": "CELEX:32010R0257 (OJ L 80/19)",
+        "bytes": 109587,
+        "sha256": "47c6aaf3a1ebc2b98ad648d88e7f6f4f4afc8fce8cb3d16bae85e7b6f180e8ed",
+        "citation": "Commission Regulation (EU) No 257/2010 setting up a programme for the re-evaluation of approved food additives."
+      },
+      {
+        "source_id": "Legacy_PubMed_Batch",
+        "depth": "abstract",
+        "official_id": "PMIDs 23676355, 18991103, 17320892, 8178576, 3244375, 29123548",
+        "bytes": 77170,
+        "sha256": "a6bcef24eef40af7f68b2188aea2360802647c3d8d93be277d568c2907735efa",
+        "citation": "NCBI PubMed XML batch: Ferraro 2013, Duran 2008, De Borba 2007, Simon-Sarkadi 1994, Ruick 1988, Ababneh 2017."
+      },
+      {
+        "source_id": "Legacy_Crossref_Exact",
+        "depth": "abstract",
+        "official_id": "Crossref + OpenAlex exact DOI metadata/abstracts (9 legacy DOIs)",
+        "bytes": 10116,
+        "sha256": "74ca8b63012f749a1996ac3f33114ca940197419d5a2f14093dbe547c526fc41",
+        "citation": "Sen 1969, Veciana-Nogues 1989, Emer 2021 verbatim abstracts; exact closed titles for Wang 2010, Marcobal 2005, Gad 1982, Ahmed 2024."
+      },
+      {
+        "source_id": "Legacy_OpenAlex_Batch",
+        "depth": "abstract",
+        "official_id": "OpenAlex exact DOI abstracts (Jovanovic-Malinovska 2014, Brouns 2013)",
+        "bytes": 22394,
+        "sha256": "90efa90f241b5b930d0c83b387a907949ddf117f93a8bd20e07e3247c527027a",
+        "citation": "Jovanovic-Malinovska 2014, Brouns 2013 verbatim abstracts; closed metadata for Reddy 1984, Ramos 2009, Schroder 2011."
+      },
+      {
+        "source_id": "PlantMilk2024_OA",
+        "depth": "abstract",
+        "official_id": "DOI 10.1016/j.foodcont.2024.111005",
+        "bytes": 1777,
+        "sha256": "5dd398a2e0495fdfc7b04d4570b1de0e79e892f076028c85c9c891b995c76251",
+        "citation": "Food Control (2024). Plant-based milk alternatives: chemical and microbiological contaminants in 42 Italian soy, oat, rice and almond beverages."
+      }
+    ]
+  },
+  "pass_5": {
+    "audit_date": "2026-12-08",
+    "summary": "Added 11 open-access PMC full-text primary articles (avoiding paywalls), resolved 3 needs-source reviews (pineapple/Nickel, coconut/Nickel, kiwi/FODMAPs), sourced 6 previously unsourced Salicylate HIGH/MODERATE warnings (red/white wine vinegar, mustard, pistachio, artichoke, blackberry), enriched coconut water/Nickel with maturity-staged ICP-MS data, and added an open-access human urinary oxalate trial for dark chocolate.",
+    "verified_sources_total": 190,
+    "mirrored_sources_total": 257,
+    "primary_files": [
+      {
+        "source_id": "Chen2018",
+        "depth": "full-text",
+        "official_id": "PMID 29694795 / PMCID PMC6306662",
+        "bytes": 51888,
+        "sha256": "1a99987cd35e2e406e5084b0e57b58aca70a2debc425677eca0457b35d1183d3"
+      },
+      {
+        "source_id": "Kaspar2022",
+        "depth": "full-text",
+        "official_id": "PMID 35209145 / PMCID PMC8874619",
+        "bytes": 102730,
+        "sha256": "e0facca8163eccab41cc9bb84df2c78709bdc6e36932a03cfaedd652a1ed97a0"
+      },
+      {
+        "source_id": "Uysal2025",
+        "depth": "full-text",
+        "official_id": "PMID 41227637 / PMCID PMC12610971",
+        "bytes": 235306,
+        "sha256": "db2b7bad34918a26974077e32e4e7617f3f6747c7dac46d15211a3efac771f53"
+      },
+      {
+        "source_id": "LiuQ2019",
+        "depth": "full-text",
+        "official_id": "PMID 30934715 / PMCID PMC6523695",
+        "bytes": 118590,
+        "sha256": "26eb59460feb4cb017aa50fd0ca69aabdac13bc8acb3067eccec5a251cfb0e19"
+      },
+      {
+        "source_id": "Ghallab2025",
+        "depth": "full-text",
+        "official_id": "PMID 41219224 / PMCID PMC12606101",
+        "bytes": 226779,
+        "sha256": "d03d78e5ddcc89652cfeedb4f357e1293f04aa4af3cbdb25aca56b9c65563c17"
+      },
+      {
+        "source_id": "Izol2026",
+        "depth": "full-text",
+        "official_id": "PMID 42016237 / PMCID PMC13093297",
+        "bytes": 169692,
+        "sha256": "7e29008f890e0d359cf6586423e0ff2e8ada6eb6f09146f4393af17f59c3d404"
+      },
+      {
+        "source_id": "BenSalem2019",
+        "depth": "full-text",
+        "official_id": "PMID 31240213 / PMCID PMC6556340",
+        "bytes": 127857,
+        "sha256": "8f4f287e1f4dfa7c362efcf7b12127d44492a371750ade5d30edd7e690cc57c1"
+      },
+      {
+        "source_id": "KabbasJunior2023",
+        "depth": "full-text",
+        "official_id": "PMID 37514233 / PMCID PMC10386244",
+        "bytes": 185730,
+        "sha256": "1e81536d2c8012757f0a8d11ed9eb97038a980996933a09ba994137d37c9ad0e"
+      },
+      {
+        "source_id": "CostaBauza2018",
+        "depth": "full-text",
+        "official_id": "PMID 30332783 / PMCID PMC6213556",
+        "bytes": 101402,
+        "sha256": "af68dce02c6b3874b6346f8da58fa34e483b08a2299f6905e440a260979bbe92"
+      },
+      {
+        "source_id": "LiuX2026",
+        "depth": "full-text",
+        "official_id": "PMID 42737378 / PMCID PMC13564526",
+        "bytes": 161496,
+        "sha256": "38773f4cef17de3911ee45de195a3b21bfe9cc1c0dceeb5151704caf60b47968"
+      },
+      {
+        "source_id": "Zhang2024",
+        "depth": "full-text",
+        "official_id": "PMID 38540856 / PMCID PMC10969476",
+        "bytes": 236618,
+        "sha256": "e67649f741a45660baa5ed2f682602f6892f61018d15ca687938a4792bdec62e"
+      }
+    ]
+  }
+}

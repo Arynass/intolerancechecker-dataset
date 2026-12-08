@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)",
+  "version": "1.0.0",
+  "release_date": "2026-12-08",
+  "license": "CC-BY-NC-4.0",
+  "publisher": {
+    "name": "Arynass",
+    "siren": "991371543",
+    "url": "https://arynass.com",
+    "registry_url": "https://www.societe.com/societe/arynass-991371543.html"
+  },
+  "homepage": "https://intolerancechecker.com",
+  "app": "Yllo",
+  "files": {
+    "foods_200.csv / foods_200.json": {
+      "rows": 200,
+      "primary_key": "food_id",
+      "columns": {
+        "food_id": "integer - stable database identifier",
+        "slug": "string - ASCII kebab-case canonical identifier",
+        "name_en / name_fr / name_es / name_de": "string - localized food display names",
+        "category_en / category_fr / category_es / category_de": "string - localized food category"
+      }
+    },
+    "intolerance_ratings_200.csv / intolerance_ratings_200.jsonl": {
+      "rows": 2400,
+      "primary_key": [
+        "food_id",
+        "axis"
+      ],
+      "axes": [
+        "Excess Fructose",
+        "FODMAPs",
+        "Gluten",
+        "Histamine (+liberators / DAO inhibitors)",
+        "Lactose",
+        "Nickel",
+        "Oligosaccharides",
+        "Oxalates",
+        "Salicylate",
+        "Sorbitol",
+        "Sucrose",
+        "Tyramine"
+      ],
+      "levels_enum": [
+        "NONE",
+        "LOW",
+        "MODERATE",
+        "HIGH",
+        "NO",
+        "POSSIBLE",
+        "YES"
+      ],
+      "columns": {
+        "food_id": "integer - foreign key to foods_200.food_id",
+        "slug": "string - food slug",
+        "food_name_en": "string - English food name",
+        "axis": "string - one of 12 dietary intolerance axes",
+        "level": "enum - ordinal risk band (NONE/LOW/MODERATE/HIGH) or gluten status (NO/POSSIBLE/YES)",
+        "severity": "integer|empty - numeric ordinal severity (1=NONE, 2=LOW, 3=MODERATE, 4=HIGH; empty for boolean gluten axis)",
+        "has_source": "boolean - whether notes_en includes an explicit primary/regulatory Sources: line",
+        "review_status": "enum|empty - verification status in level_reviews_200.json (verified | needs-source | empty)",
+        "notes_en / notes_fr / notes_es / notes_de": "string - evidence-linked explanatory notes in EN/FR/ES/DE"
+      },
+      "axis_scope_notes": {
+        "Excess Fructose": "Measures excess free fructose over glucose relevant to dietary fructose malabsorption (FODMAPs). Does NOT measure total fructose for Hereditary Fructose Intolerance (HFI / aldolase B deficiency), where balanced fructose+glucose and sucrose are also unsafe.",
+        "Histamine (+liberators / DAO inhibitors)": "Combines direct dietary histamine with clinically flagged histamine liberators and DAO inhibitors (following SIGHI guidance)."
+      }
+    },
+    "level_reviews_200.json": {
+      "description": "Primary-source verification log per (food, axis) distinguishing source-verified entries from open evidence gaps (needs-source).",
+      "status_enum": [
+        "verified",
+        "needs-source"
+      ]
+    },
+    "sources_200.json": {
+      "description": "Bibliography strictly scoped to references cited by the 200 public foods.",
+      "status_enum": [
+        "verified",
+        "cited"
+      ],
+      "depth_enum": [
+        "full-text",
+        "dataset",
+        "legal-text",
+        "abstract",
+        "partial",
+        null
+      ],
+      "scope_enum": [
+        "per-food",
+        "food-group",
+        "mechanism",
+        "legal",
+        "dataset",
+        null
+      ]
+    },
+    "PRIMARY_SOURCE_TRACE.md / primary_source_trace.json": {
+      "description": "Verbatim primary-source provenance manifest with SHA-256 hashes of downloaded PDFs, PMC XMLs, official food tables, and EUR-Lex regulations across Passes 1-5."
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)",
+  "alternateName": [
+    "IntoleranceChecker Food Intolerance Dataset",
+    "Yllo Food Intolerance Reference Dataset"
+  ],
+  "description": "Source-audited multilingual (EN/FR/ES/DE) scientific reference dataset covering 200 common foods across 12 dietary intolerance axes (2,400 food-axis ratings; 362/367 = 98.6% HIGH/MODERATE warnings sourced to directly verified primary papers, national food composition tables, and EU regulations). Published by Arynass for IntoleranceChecker and the Yllo app.",
+  "url": "https://intolerancechecker.com",
+  "version": "1.0.0",
+  "datePublished": "2026-12-08",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "isAccessibleForFree": true,
+  "inLanguage": [
+    "en",
+    "fr",
+    "es",
+    "de"
+  ],
+  "keywords": [
+    "food intolerance",
+    "FODMAPs",
+    "histamine",
+    "salicylate",
+    "oxalate",
+    "nickel",
+    "tyramine",
+    "lactose",
+    "fructose",
+    "sorbitol",
+    "oligosaccharides",
+    "gluten"
+  ],
+  "creator": {
+    "@type": "Organization",
+    "name": "Arynass",
+    "url": "https://arynass.com",
+    "sameAs": [
+      "https://www.societe.com/societe/arynass-991371543.html",
+      "https://intolerancechecker.com"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Arynass",
+    "url": "https://arynass.com",
+    "sameAs": [
+      "https://www.societe.com/societe/arynass-991371543.html"
+    ]
+  },
+  "measurementTechnique": "Direct primary-source verification across peer-reviewed HPLC/LC-MS/ICP-MS studies, national food composition databases (USDA FoodData Central, UK CoFID, Norwegian Matvaretabellen, Swedish Livsmedelsverket, Swiss FCDB), and EUR-Lex EU food regulations with SHA-256 provenance hashes.",
+  "variableMeasured": [
+    "Excess Fructose",
+    "FODMAPs",
+    "Gluten",
+    "Histamine (+liberators / DAO inhibitors)",
+    "Lactose",
+    "Nickel",
+    "Oligosaccharides",
+    "Oxalates",
+    "Salicylate",
+    "Sorbitol",
+    "Sucrose",
+    "Tyramine"
+  ]
+}

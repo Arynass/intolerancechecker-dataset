@@ -1,0 +1,201 @@
+food_id,slug,name_en,name_fr,name_es,name_de,category_en,category_fr,category_es,category_de
+427,agave-syrup,agave syrup,sirop d'agave,jarabe de agave,Agavensirup,Sweeteners,Édulcorants,Edulcorantes,Süßungsmittel
+366,almond,almond,amande,almendra,Mandel,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+615,almond-butter,Almond butter,Beurre d'amande,Mantequilla de almendra,Mandelmus,Other,autre,otro,Sonstiges
+367,almond-flour,almond flour,farine d'amandes,harina de almendra,Mandelmehl,Flour,Farines,Harinas,Mehl
+332,almond-milk,Almond Milk,Lait d’amande,Leche de almendra,Mandelmilch,Drinks,Boissons,Bebidas,Getränke
+7,apple,apple,pomme,manzana,Apfel,Fruits,Fruits,Frutas,Obst
+425,apple-cider-vinegar,apple cider vinegar,vinaigre de cidre,vinagre de sidra de manzana,Apfelessig,Spices,Épices,Especias,Gewürze
+4,artichoke,artichoke,artichaut,alcachofa,Artischocke,Vegetables,Légumes,Verduras,Gemüse
+319,aspartame,Aspartame,Aspartame,Aspartamo,Aspartam,Sweeteners,Édulcorants,Edulcorantes,Süßungsmittel
+119,aubergine,aubergine,aubergine,berenjena,Aubergine,Fruits,Fruits,Frutas,Obst
+9,avocado,avocado,avocat,aguacate,Avocado,Fruits,Fruits,Frutas,Obst
+167,bacon,bacon,bacon,bacon,Speck,Meat,Viande,Carne,Fleisch
+913,balsamic-vinegar,balsamic vinegar,vinaigre balsamique,vinagre balsámico,Balsamico-Essig,Spices,Épices,Especias,Gewürze
+10,banana,banana,banane,plátano,Bananen,Fruits,Fruits,Frutas,Obst
+369,barley,barley,orge,cebada,Gerste,Grains,Céréales,Cereales,Getreide
+168,beef,beef,bœuf,carne de res,Rind,Meat,Viande,Carne,Fleisch
+349,beer,beer,bière,cerveza,Bier,Drinks,Boissons,Bebidas,Getränke
+20,beetroot,beetroot,betterave,remolacha,Rüben,Vegetables,Légumes,Verduras,Gemüse
+21,bell-pepper,bell pepper,poivron,pimiento,Gemüsepaprika,Fruits,Fruits,Frutas,Obst
+74,blackberry,blackberry,mûre,mora,Brombeeren,Fruits,Fruits,Frutas,Obst
+76,blueberry,blueberry,myrtille,arándano,Heidelbeeren,Fruits,Fruits,Frutas,Obst
+190,brie,Brie,Brie,queso brie,Brie,Dairy,Produits laitiers,Lácteos,Milchprodukte
+2,broccoli,broccoli,Brocoli,Brócoli,Brokkoli,Vegetables,Légumes,Verduras,Gemüse
+544,brown-sugar,Brown sugar,Sucre brun,Azúcar moreno,Brauner Zucker,Sweeteners,Édulcorants,Edulcorantes,Süßungsmittel
+374,buckwheat,buckwheat,sarrasin,sarraceno,Buchweizen,Grains,Céréales,Cereales,Getreide
+467,butter,butter,beurre,mantequilla,Butter,Oils,Huiles,Aceites,Öle
+116,cabbage,cabbage,chou,col,Kohl,Vegetables,Légumes,Verduras,Gemüse
+192,camembert,camembert,Camembert,queso Camembert,Camembert,Dairy,Produits laitiers,Lácteos,Milchprodukte
+77,cantaloupe,cantaloupe,melon cantaloup,melón cantaloupe,Cantaloupe-Melone,Fruits,Fruits,Frutas,Obst
+497,caramel-coloring,Caramel coloring,Caramel,Color caramelo,Zuckerkulör,Additives,Additifs,Aditivos,Zusatzstoffe
+292,carrageenan,carrageenan,carraghénane,carragenina,Carrageen,Additives,Additifs,Aditivos,Zusatzstoffe
+26,carrot,carrot,carotte,zanahoria,Karotten,Vegetables,Légumes,Verduras,Gemüse
+378,cashew-nuts,cashew nuts,noix de cajou,anacardos,Cashewkerne,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+33,cauliflower,cauliflower,chou-fleur,coliflor,Blumenkohl,Vegetables,Légumes,Verduras,Gemüse
+351,champagne,champagne,champagne,champán,Champagner,Drinks,Boissons,Bebidas,Getränke
+193,cheddar,cheddar,fromage cheddar,cheddar,Cheddar,Dairy,Produits laitiers,Lácteos,Milchprodukte
+78,cherry,cherry,cerise,cereza,Kirsche,Fruits,Fruits,Frutas,Obst
+380,chia-seed,chia seed,graine de chia,semillas de chia,Chiasamen,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+173,chicken,chicken,poulet,pollo,Hühnchen,Meat,Viande,Carne,Fleisch
+31,chickpea,chickpea,pois chiche,garbanzo,Kichererbse,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+117,chili-pepper,chili pepper,piment,ají,Chili,Fruits,Fruits,Frutas,Obst
+436,cinnamon,cinnamon,cannelle,canela,Zimt,Spices,Épices,Especias,Gewürze
+480,cocoa-powder,cocoa powder,poudre de cacao,cacao en polvo,Kakaopulver,Other,autre,otro,Sonstiges
+382,coconut,coconut,noix de coco,coco,Kokos,Fruits,Fruits,Frutas,Obst
+383,coconut-flour,coconut flour,farine de noix de coco,harina de coco,Kokosmehl,Flour,Farines,Harinas,Mehl
+333,coconut-milk,Coconut Milk,lait de coco,Leche de coco,Kokosmilch,Drinks,Boissons,Bebidas,Getränke
+471,coconut-oil,coconut oil,huile de coco,aceite de coco,Kokosnussöl,Oils,Huiles,Aceites,Öle
+334,coconut-water,coconut water,eau de coco,agua de coco,Kokoswasser,Drinks,Boissons,Bebidas,Getränke
+338,coffee,coffee,café,café,Kaffee,Drinks,Boissons,Bebidas,Getränke
+340,cola,cola,cola,cola,Cola,Drinks,Boissons,Bebidas,Getränke
+387,couscous,Couscous,couscous,cuscús,Couscous,Grains,Céréales,Cereales,Getreide
+194,cream-cheese,cream cheese,fromage à la crème,queso crema,Frischkäse,Dairy,Produits laitiers,Lácteos,Milchprodukte
+195,creme-fraiche,Crème fraîche,crème fraîche épaisse,crema fresca,Crème fraîche,Dairy,Produits laitiers,Lácteos,Milchprodukte
+549,dark-chocolate,Dark chocolate,Chocolat noir,Chocolate negro,Zartbitterschokolade,Other,autre,otro,Sonstiges
+81,date,date,datte,dátil,Dattel,Fruits,Fruits,Frutas,Obst
+634,dragon-fruit,Dragon fruit,Pitaya,Pitahaya,Drachenfrucht,Fruits,Fruits,Frutas,Obst
+622,edamame,Edamame,Edamame,Edamame,Edamame,Vegetables,Légumes,Verduras,Gemüse
+481,egg,egg,œuf,huevo,Ei,Other,autre,otro,Sonstiges
+197,emmental,emmental,emmental,emmenthal,Emmentaler,Dairy,Produits laitiers,Lácteos,Milchprodukte
+120,endive,endive,scarole,escarola,Endivien,Vegetables,Légumes,Verduras,Gemüse
+330,erythritol,Erythritol,Érythritol,Eritritol,Erythrit,Sweeteners,Édulcorants,Edulcorantes,Süßungsmittel
+199,feta,feta,feta,Sirene,Feta-Käse,Dairy,Produits laitiers,Lácteos,Milchprodukte
+82,fig,fig,figue,higo,Feigen,Fruits,Fruits,Frutas,Obst
+389,flax-seed,flax seed,graine de lin,semillas de lino,Leinsamen,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+200,fontina,fontina,Fontine,fontina,Fontina,Dairy,Produits laitiers,Lácteos,Milchprodukte
+84,galia-melon,galia melon,melon galia,melón galia,Galiamelone,Fruits,Fruits,Frutas,Obst
+124,garlic,garlic,ail,ajo,Knoblauch,Spices,Épices,Especias,Gewürze
+125,ginger-root,ginger root,gingembre,Gengibre,Ingwer,Spices,Épices,Especias,Gewürze
+658,gluten-free-bread,Gluten-free bread,Pain sans gluten,Pan sin gluten,Glutenfreies Brot,Other,autre,otro,Sonstiges
+201,goat-cheese,goat cheese,fromage de chèvre,queso de cabra,Ziegenkäse,Dairy,Produits laitiers,Lácteos,Milchprodukte
+202,goat-milk,goat milk,lait de chèvre,leche de cabra,Ziegenmilch,Dairy,Produits laitiers,Lácteos,Milchprodukte
+203,gorgonzola,gorgonzola,fromage gorgonzola,Gorgonzolo,Gorgonzola,Dairy,Produits laitiers,Lácteos,Milchprodukte
+204,gouda,gouda,Gouda,queso gouda,Gouda,Dairy,Produits laitiers,Lácteos,Milchprodukte
+205,grana-padano,Grana Padano,grana padano,Grana Padano,Grana Padano,Dairy,Produits laitiers,Lácteos,Milchprodukte
+88,grape,grape,raisin,uva,Traube,Fruits,Fruits,Frutas,Obst
+218,grated-mozzarella,grated mozzarella,mozzarella râpée,mozzarella rallada,geriebene Mozzarella,Dairy,Produits laitiers,Lácteos,Milchprodukte
+206,greek-yogurt,greek yogurt,yaourt grec,yogur griego,griechischer Joghurt,Dairy,Produits laitiers,Lácteos,Milchprodukte
+5,green-asparagus,green asparagus,asperges vertes,espárragos verdes,grüner Spargel,Vegetables,Légumes,Verduras,Gemüse
+344,green-tea,green tea,thé vert,té verde,Grüner Tee,Drinks,Boissons,Bebidas,Getränke
+294,guar-gum,guar gum,gomme de guar,goma guar,Guarkernmehl,Additives,Additifs,Aditivos,Zusatzstoffe
+208,halloumi,halloumi,halloumi,halloumi,Halloumi,Dairy,Produits laitiers,Lácteos,Milchprodukte
+390,hazelnut,hazelnut,noisette,avellana,Haselnuss,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+392,hemp-seed,hemp seed,graines de chanvre,Semilla de cáñamo,Hanfsamen,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+444,honey,honey,miel,miel,Honig,Sweeteners,Édulcorants,Edulcorantes,Süßungsmittel
+614,hummus,Hummus,Houmous,Hummus,Hummus,Other,autre,otro,Sonstiges
+982,ice-cream,ice cream,crème glacée,helado,Speiseeis,Dairy,Produits laitiers,Lácteos,Milchprodukte
+445,inulin,inulin,inuline,Inulina,Inulin,Other,autre,otro,Sonstiges
+210,kefir,kefir,kéfir,Kéfir,Kefir,Dairy,Produits laitiers,Lácteos,Milchprodukte
+924,kimchi,kimchi,kimchi,kimchi,Kimchi,Vegetables,Légumes,Verduras,Gemüse
+85,kiwi,kiwi,kiwi,kiwi,Kiwi,Fruits,Fruits,Frutas,Obst
+701,kombucha,Kombucha,Kombucha,Kombucha,Kombucha,Drinks,Boissons,Bebidas,Getränke
+655,lactose-free-cheese,Lactose-free cheese,Fromage sans lactose,Queso sin lactosa,Laktosefreier Käse,Dairy,Produits laitiers,Lácteos,Milchprodukte
+215,lactose-free-milk,lactose free milk,lait sans lactose,leche sin lactosa,laktosefreie Milch,Dairy,Produits laitiers,Lácteos,Milchprodukte
+656,lactose-free-yogurt,Lactose-free yogurt,Yaourt sans lactose,Yogur sin lactosa,Laktosefreies Joghurt,Dairy,Produits laitiers,Lácteos,Milchprodukte
+132,leek,leek,poireau,puerro,Lauch,Vegetables,Légumes,Verduras,Gemüse
+92,lemon,lemon,citron,limón,Zitrone,Fruits,Fruits,Frutas,Obst
+133,lentils,lentils,lentilles,lenteja,Linse,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+93,lime,lime,citron vert,lima,Limette,Fruits,Fruits,Frutas,Obst
+417,lupin-flour,lupin flour,farine de lupin,harina de altramuz,Lupinenmehl,Flour,Farines,Harinas,Mehl
+918,malt-vinegar,malt vinegar,vinaigre de malt,vinagre de malta,Malzessig,Spices,Épices,Especias,Gewürze
+113,mandarin,mandarin,mandarine,mandarina,Mandarine,Fruits,Fruits,Frutas,Obst
+95,mango,mango,mangue,mango,Mango,Fruits,Fruits,Frutas,Obst
+446,maple-syrup,maple syrup,sirop d'érable,jarabe de arce,Ahornsirup,Sweeteners,Édulcorants,Edulcorantes,Süßungsmittel
+211,mascarpone,mascarpone,mascarpone,mascarpone,Mascarpone,Dairy,Produits laitiers,Lácteos,Milchprodukte
+474,mayonnaise,mayonnaise,mayonnaise,mayonesa,Mayonnaise,Oils,Huiles,Aceites,Öle
+214,milk,milk,Lait,Leche,Milch,Dairy,Produits laitiers,Lácteos,Milchprodukte
+550,milk-chocolate,Milk chocolate,Chocolat au lait,Chocolate con leche,Milchschokolade,Other,autre,otro,Sonstiges
+712,miso,Miso,Miso,Miso,Miso,Other,autre,otro,Sonstiges
+303,monosodium-glutamate,monosodium glutamate,glutamate monosodique,glutamato monosódico,Mononatriumglutamat,Additives,Additifs,Aditivos,Zusatzstoffe
+217,mozzarella,mozzarella,mozzarella,mozzarella,Mozzarella,Dairy,Produits laitiers,Lácteos,Milchprodukte
+137,mushroom,mushroom,champignon,seta,Pilz,Vegetables,Légumes,Verduras,Gemüse
+449,mustard,mustard,moutarde,mostaza,Senf,Spices,Épices,Especias,Gewürze
+568,nutritional-yeast,Nutritional yeast,Levure nutritionnelle,Levadura nutricional,Nährhefe,Additives,Additifs,Aditivos,Zusatzstoffe
+396,oat,oat,avoine,avena,Hafer,Grains,Céréales,Cereales,Getreide
+335,oat-milk,oat milk,Lait d'avoine,bebida de avena,Haferdrink,Drinks,Boissons,Bebidas,Getränke
+52,octopus,octopus,pieuvre,pulpo,Oktopus,Fish,Poisson,Pescado,Fisch
+475,olive-oil,olive oil,huile d'olive,aceite de oliva,Olivenöl,Oils,Huiles,Aceites,Öle
+140,onion,onion,oignon,cebolla,Zwiebel,Vegetables,Légumes,Verduras,Gemüse
+97,orange,orange,orange,naranja,Orange,Fruits,Fruits,Frutas,Obst
+618,pancetta,Pancetta,Pancetta,Panceta,Pancetta,Meat,Viande,Carne,Fleisch
+219,paneer,paneer,paneer,paneer,Panir,Dairy,Produits laitiers,Lácteos,Milchprodukte
+220,parmesan,parmesan,parmesan,queso parmesano,Parmesan,Dairy,Produits laitiers,Lácteos,Milchprodukte
+453,parsley,parsley,persil,perejil,Petersilie,Spices,Épices,Especias,Gewürze
+626,passion-fruit,Passion fruit,Fruit de la passion,Fruta de la pasión,Passionsfrucht,Fruits,Fruits,Frutas,Obst
+560,pasta,Pasta,Pâtes,Pasta,Nudeln,Other,autre,otro,Sonstiges
+99,peach,peach,pêche,Melocotón,Pfirsich,Fruits,Fruits,Frutas,Obst
+399,peanut,peanut,arachides,cacahuetes,Erdnuss,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+398,peanut-butter,peanut butter,beurre d'arachide,crema de cacahuete,Erdnussbutter,Other,autre,otro,Sonstiges
+101,pear,pear,poire,pera,Birne,Fruits,Fruits,Frutas,Obst
+103,pineapple,pineapple,ananas,piña,Ananas,Fruits,Fruits,Frutas,Obst
+664,pistachio-milk,Pistachio milk,Lait de pistache,Leche de pistacho,Pistazienmilch,Drinks,Boissons,Bebidas,Getränke
+402,pistachio-nuts,pistachio nuts,pistache,pistachos,Pistazien,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+104,plum,plum,prune,ciruela,Pflaume,Fruits,Fruits,Frutas,Obst
+105,pomegranate,pomegranate,grenade,granada,Granatapfel,Fruits,Fruits,Frutas,Obst
+146,porcini-mushroom,porcini mushroom,cèpe,boletus,Steinpilze,Vegetables,Légumes,Verduras,Gemüse
+147,potato,potato,pomme de terre,patata,Kartoffel,Vegetables,Légumes,Verduras,Gemüse
+527,potato-flakes,Potato flakes,Flocons de pomme de terre,Copos de patata,Kartoffelflocken,Other,autre,otro,Sonstiges
+619,prosciutto,Prosciutto,Prosciutto,Prosciutto,Prosciutto,Meat,Viande,Carne,Fleisch
+922,psyllium-husk,psyllium husk,psyllium blond,zaragatona,Flohsamen,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+406,pumpkin-seed,pumpkin seed,graine de courge,semillas de calabaza,Kürbiskerne,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+407,quinoa,quinoa,quinoa,quinoa,Quinoa,Grains,Céréales,Cereales,Getreide
+222,raclette,Raclette,raclette,raclette,Raclette,Dairy,Produits laitiers,Lácteos,Milchprodukte
+108,raspberry,raspberry,framboise,frambuesa,Himbeeren,Fruits,Fruits,Frutas,Obst
+150,red-lentils,red lentils,lentilles corail,lentejas rojas,Rote Linsen,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+914,red-wine-vinegar,red wine vinegar,vinaigre de vin rouge,vinagre de vino tinto,Rotweinessig,Spices,Épices,Especias,Gewürze
+110,rhubarb,rhubarb,rhubarbe,ruibarbo,Rhabarber,Fruits,Fruits,Frutas,Obst
+370,rice,rice,riz,arroz,Reis,Grains,Céréales,Cereales,Getreide
+371,rice-flour,rice flour,farine de riz,harina de arroz,Reismehl,Flour,Farines,Harinas,Mehl
+916,rice-vinegar,rice vinegar,vinaigre de riz,vinagre de arroz,Reisessig,Spices,Épices,Especias,Gewürze
+223,ricotta,ricotta,ricotta,Requesón,Ricotta,Dairy,Produits laitiers,Lácteos,Milchprodukte
+224,roquefort,roquefort,Roquefort au lait cru de Brebis,roquefort,Roquefort,Dairy,Produits laitiers,Lácteos,Milchprodukte
+357,rose-wine,rosé wine,vin rosé,vino rosado,Roséwein,Drinks,Boissons,Bebidas,Getränke
+409,rye,rye,seigle,centeno,Roggen,Grains,Céréales,Cereales,Getreide
+566,salami,Salami,Salami,Salami,Salami,Meat,Viande,Carne,Fleisch
+57,salmon,salmon,saumon,salmón,Lachs,Fish,Poisson,Pescado,Fisch
+923,sauerkraut,sauerkraut,chou fermenté,col fermentada,Sauerkraut,Vegetables,Légumes,Verduras,Gemüse
+638,sea-bass,Sea bass,Bar,Lubina,Wolfsbarsch,Fish,Poisson,Pescado,Fisch
+410,sesame,sesame,sésame,sésamo,Sesam,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+154,shallot,shallot,échalote,chalota,Schalotte,Vegetables,Légumes,Verduras,Gemüse
+225,sheep-cheese,Sheep Cheese,Fromages de brebis,queso de leche de oveja,Schafskäse,Dairy,Produits laitiers,Lácteos,Milchprodukte
+155,shiitake,shiitake,shiitake,shiitake,Shiitake,Vegetables,Légumes,Verduras,Gemüse
+61,shrimp,shrimp,crevette,gamba,Garnele,Fish,Poisson,Pescado,Fisch
+227,skyr,skyr,skyr,skyr,Skyr,Dairy,Produits laitiers,Lácteos,Milchprodukte
+617,smoked-salmon,Smoked salmon,Saumon fumé,Salmón ahumado,Räucherlachs,Fish,Poisson,Pescado,Fisch
+295,sorbitol,sorbitol,sorbitol,sorbitol,Sorbit,Sweeteners,Édulcorants,Edulcorantes,Süßungsmittel
+931,sourdough,sourdough,levain,masa madre,Sauerteig,Other,autre,otro,Sonstiges
+337,soy-milk,soy milk,lait de soja,bebida de soja,Sojamilch,Drinks,Boissons,Bebidas,Getränke
+457,soy-sauce,soy sauce,sauce au soja,salsa de soya,Sojasauce,Other,autre,otro,Sonstiges
+158,spinach,spinach,épinard,espinacas,Spinat,Vegetables,Légumes,Verduras,Gemüse
+489,stevia,stevia,stévia,estevia,Stevia,Sweeteners,Édulcorants,Edulcorantes,Süßungsmittel
+111,strawberry,strawberry,fraise,fresa,Erdbeere,Fruits,Fruits,Frutas,Obst
+459,sugar,sugar,sucre,azúcar,Zucker,Sweeteners,Édulcorants,Edulcorantes,Süßungsmittel
+260,sulfur-dioxide,sulfur dioxide,dioxyde de soufre,dióxido de azufre,Schwefeldioxid,Additives,Additifs,Aditivos,Zusatzstoffe
+63,surimi,surimi,surimi,Surimi,Surimi,Fish,Poisson,Pescado,Fisch
+161,sweet-potato,sweet potato,patate douce,patata dulce,Süßkartoffel,Vegetables,Légumes,Verduras,Gemüse
+564,sweetened-condensed-milk,Sweetened condensed milk,Lait concentré sucré,Leche condensada azucarada,Gezuckerte Kondensmilch,Dairy,Produits laitiers,Lácteos,Milchprodukte
+553,tahini,Tahini,Tahini,Tahini,Tahin,Other,autre,otro,Sonstiges
+624,tamarind,Tamarind,Tamarin,Tamarindo,Tamarinde,Fruits,Fruits,Frutas,Obst
+557,tempeh,Tempeh,Tempeh,Tempeh,Tempeh,Other,autre,otro,Sonstiges
+359,tequila,tequila,tequila,tequila,Tequila,Drinks,Boissons,Bebidas,Getränke
+546,tofu,Tofu,Tofu,Tofu,Tofu,Other,autre,otro,Sonstiges
+162,tomato,tomato,tomate,tomate,Tomate,Fruits,Fruits,Frutas,Obst
+552,tomato-sauce,Tomato sauce,Sauce tomate,Salsa de tomate,Tomatensauce,Other,autre,otro,Sonstiges
+67,tuna,tuna,thon,atún,Thunfisch,Fish,Poisson,Pescado,Fisch
+462,turmeric,turmeric,curcuma,cúrcuma,Kurkuma,Spices,Épices,Especias,Gewürze
+646,vegan-cheese,Vegan cheese,Fromage végétal,Queso vegano,Veganer Käse,Other,autre,otro,Sonstiges
+360,vermouth,vermouth,vermouth,vermut,Wermut,Drinks,Boissons,Bebidas,Getränke
+411,walnut,walnut,noix,nuez,Walnuss,Nuts/Seeds,Noix,Frutos secos,Nüsse/Samen
+114,watermelon,watermelon,pastèque,Sandía,Wassermelone,Fruits,Fruits,Frutas,Obst
+419,wheat,wheat,blé,trigo,Weizen,Grains,Céréales,Cereales,Getreide
+422,wheat-flour,wheat flour,farine de blé,harina de trigo,Weizenmehl,Flour,Farines,Harinas,Mehl
+517,whey-protein,Whey protein,Protéine de lactosérum,Proteína de suero,Molkenprotein,Dairy,Produits laitiers,Lácteos,Milchprodukte
+551,white-chocolate,White chocolate,Chocolat blanc,Chocolate blanco,Weiße Schokolade,Other,autre,otro,Sonstiges
+363,white-wine,white wine,vin blanc,vino blanco,Weißwein,Drinks,Boissons,Bebidas,Getränke
+915,white-wine-vinegar,white wine vinegar,vinaigre de vin blanc,vinagre de vino blanco,Weißweinessig,Spices,Épices,Especias,Gewürze
+212,whole-milk,whole milk,lait entier,leche entera,Vollmilch,Dairy,Produits laitiers,Lácteos,Milchprodukte
+356,wine,wine,vin,vino,Wein,Drinks,Boissons,Bebidas,Getränke
+510,xanthan-gum,Xanthan gum,Gomme xanthane,Goma xantana,Xanthan,Additives,Additifs,Aditivos,Zusatzstoffe
+35,xylitol,xylitol,Xylitol,Xilitol,Xylit,Sweeteners,Édulcorants,Edulcorantes,Süßungsmittel
+228,yogurt,yogurt,yaourt,Yogur,Joghurt,Dairy,Produits laitiers,Lácteos,Milchprodukte

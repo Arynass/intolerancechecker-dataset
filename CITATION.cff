@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite IntoleranceChecker (https://intolerancechecker.com) published by Arynass (https://arynass.com) using the metadata below."
+type: dataset
+title: "IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: CC-BY-NC-4.0
+url: "https://intolerancechecker.com"
+authors:
+  - name: "Arynass"
+    alias: "IntoleranceChecker / Yllo Research Team"
+    email: "contact@arynass.com"
+    website: "https://arynass.com"
+    country: "FR"
+identifiers:
+  - type: url
+    value: "https://intolerancechecker.com"
+    description: "Official interactive web portal for the IntoleranceChecker dataset"
+  - type: url
+    value: "https://arynass.com"
+    description: "Publisher website (Arynass, French SIREN 991371543)"
+keywords:
+  - food intolerance
+  - FODMAPs
+  - histamine intolerance
+  - salicylates
+  - oxalates
+  - nickel allergy
+  - tyramine
+  - lactose intolerance
+  - fructose malabsorption
+  - sorbitol
+  - oligosaccharides
+  - gluten
+  - food composition
+  - multilingual dataset
+  - IntoleranceChecker
+  - Yllo
+  - Arynass
+abstract: >-
+  A curated, multilingual (EN/FR/ES/DE), source-audited scientific reference
+  dataset published by Arynass (https://arynass.com) for IntoleranceChecker
+  (https://intolerancechecker.com) and the Yllo app. It covers 200 common foods across
+  12 dietary intolerance axes (2,400 food-axis ratings). Each warning note is
+  linked to directly verified primary analytical papers, national food
+  composition tables (USDA FoodData Central, UK CoFID, Norwegian
+  Matvaretabellen, Swedish Livsmedelsverket, Swiss Food Composition Database),
+  or official EU food regulations, with a complete SHA-256 provenance manifest
+  and explicit separation of verified vs. paywalled/unopened references.
