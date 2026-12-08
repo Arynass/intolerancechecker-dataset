@@ -9,15 +9,15 @@
   "description": "Source-audited multilingual (EN/FR/ES/DE) scientific reference dataset covering 200 common foods across 12 dietary intolerance axes (2,400 food-axis ratings; 362/367 = 98.6% HIGH/MODERATE warnings sourced to directly verified primary papers, national food composition tables, and EU regulations). Published by Arynass for IntoleranceChecker and the Yllo app.",
   "url": "https://intolerancechecker.com",
   "identifier": [
-    "https://doi.org/10.5281/zenodo.24972343",
+    "https://doi.org/10.5281/zenodo.24972342",
     "https://doi.org/10.5281/zenodo.24972342"
   ],
   "sameAs": [
-    "https://doi.org/10.5281/zenodo.24972343",
+    "https://doi.org/10.5281/zenodo.24972342",
     "https://doi.org/10.5281/zenodo.24972342",
     "https://github.com/arynass/intolerancechecker-dataset"
   ],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "datePublished": "2026-12-08",
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "isAccessibleForFree": true,

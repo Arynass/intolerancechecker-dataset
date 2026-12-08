@@ -417,4 +417,15 @@ All nine foods below were verified directly in `Malakar2017.pdf` (Tables 1a–1d
 | 74 | `blackberry` | Salicylate | MODERATE (sourced) | **Kabbas Junior et al. (2023)** (`PMC10386244` Table 7): `0.2 ± 0.0 mg/100 g` salicylic acid in lyophilized blackberry seed extract (grape seed `ND`). |
 | 549 | `Dark chocolate` | Oxalates | HIGH (open-access companion added) | **Costa-Bauza et al. (2018)** (`PMC6213556` Table 1, `n = 20`): dark chocolate significantly raised urinary oxalate vs baseline and chocolate powder (`p < 0.05`). |
 
+---
+
+## Pass 6 — IP-Hardening & Independent Primary-Literature Consolidation (`2026-12-08`)
+
+**Key outcome:** Replaced all **12** Monash University App / serving-table references and removed all **102** SIGHI `0–3` compatibility-list extractions across the 200 public foods (all 4 languages: EN/FR/ES/DE) so the public dataset relies **exclusively** on peer-reviewed scientific literature, open national food composition tables, and EU regulations (`0` proprietary third-party app/list dependencies).
+
+- **12 FODMAP/Sorbitol rows upgraded to peer-reviewed papers:** `almond` (`Fedewa & Rao 2014`, `Fanelli 2023`), `Almond Milk` (`Fedewa & Rao 2014`, `Tuck 2018`), `cashew nuts` (`Fanelli 2023` Table 5: `0.90%` raffinose + `0.28%` stachyose), `Coconut Milk` FODMAPs & Sorbitol (`Tuck 2018` `0.24 g/serve`, `Yao 2014`), `kimchi` (`Jung & Myung 2023`, `Jung 2011`, `Liljebo 2020`), `mustard` (`Chumpitazi 2018` `PMC6063767` FODMAP-free assay, `USDA FDC`), `Nutritional yeast` (`Tuck 2018` `0.01 g/serve`), `oat milk` (`Tuck 2018`, `Biesiekierski 2011`), `psyllium husk` (`Timm 2010`), `sauerkraut` (`Barrangou 2002`, `Liljebo 2020`), and `sourdough` (`Liljebo 2020` `3.20` vs `4.27 g/100 g` fructan, `Biesiekierski 2011`).
+- **7 previously SIGHI-only `MODERATE` Histamine rows upgraded or honestly flagged:** `mushroom` & `porcini mushroom` (`Sánchez-Pérez 2018` `PMC6306728` Tables 1 & 4: fresh histamine `nd`, putrescine up to `156 mg/kg`, spermidine `9–155 mg/kg`), `Tofu` (`Sánchez-Pérez 2018` `n=6` fresh tofu histamine `nd`, putrescine `0.76`, cadaverine `0.67 mg/kg` vs fermented soy `>486 mg/kg` in `Sánchez-Pérez 2021`), `mustard` (`Ordóñez 2013` vinegar biogenic amines `23–1,445 µg/L` + `Sánchez-Pérez 2021`), while `raspberry`, `rhubarb`, and `buckwheat` cite `Sánchez-Pérez 2021` (`PMC8143338`) on unproven histamine-liberator / low-consensus status and are transparently marked `needs-source`.
+- **Remaining 95 Histamine/Salicylate rows (`olive oil`, `butter`, `cinnamon`, `pear`, berries, and 86 other foods):** Stripped all proprietary `0-to-3` score extractions while preserving every independent peer-reviewed paper, EU regulation (`Reg. (EC) 2073/2005`), and analytical measurement (`pear` enriched with `Sánchez-Pérez 2018` Table 4 polyamines).
+
+
 

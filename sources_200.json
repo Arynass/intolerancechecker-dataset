@@ -1,8 +1,8 @@
 {
   "title": "IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "release_date": "2026-12-08",
-  "doi": "10.5281/zenodo.24972343",
+  "doi": "10.5281/zenodo.24972342",
   "concept_doi": "10.5281/zenodo.24972342",
   "license": "CC-BY-NC-4.0",
   "publisher": "Arynass",
@@ -15,26 +15,14 @@
     "verified": 158,
     "cited_unopened": 10,
     "verified_by_depth": {
-      "abstract": 85,
-      "dataset": 9,
-      "full-text": 46,
+      "abstract": 86,
+      "dataset": 7,
+      "full-text": 47,
       "legal-text": 7,
       "partial": 11
     }
   },
   "sources": [
-    {
-      "citation": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (cross-check).",
-      "axis": "histamine",
-      "status": "verified",
-      "cited_by_public_200_count": 102,
-      "depth": "dataset",
-      "scope": "dataset",
-      "accessed": "https://www.mastzellaktivierung.info/downloads/foodlist/SIGHI-FoodList_EN_Histamin_alphabetisch_inKategorien.pdf (editions 2023-04-01 and 2024-08-29)",
-      "recorded": "2026-09-24",
-      "carries": "Mechanism codes: 'L: Liberators of mast cell mediators (=histamine liberators)', H! (rapid histamine formation), H (high histamine content), A (other biogenic amines), and B (blockers of DAO), paired with a 0-3 compatibility rating per entry including additives by E number and family - tartrazine 3 L, benzoates 2 L, 'parabens = PHB-ester, E214-219' 2 L. Key entries verified verbatim: '1 yeast (fresh, dried, in all forms)' with no mechanism code vs '2 L yeast extract'; '0 vanillin (synthetic)' vs '1 ? ? vanilla, vanilla pod, vanilla powder, vanilla sugar' and '1 ? ? vanilla extract'; '3 HA cheese: hard cheese, all well matured cheeses' beside '2 HA cheddar cheese' and '0 curd cheese'; '0? white vinegar, spirit vinegar' vs '3 H? white wine vinegar' and '1 H? vinegar: apple vinegar'; '0 cellulose, E460'; '0 maltodextrin'; '2 tofu'. Dairy entries: '1H buttermilk (slightly sour, starting to ferment)', '1 H? yoghurt (natural yoghurt)', '0 curd cheese, quark', '0 whey: sour whey', '2 HA ? butter: cultured butter, mildly soured butter'. Salicylate remarks (excluded from the numeric rating): 'Incompatible for those with salicylate intolerance' on peppermint, spearmint, common mint, garden mint and olive oil; 'High salicylate content' on dill and raisins; 'Not suitable for people sensitive to salicylates' on Jerusalem artichoke; 'Possibly incompatible...' on potato with peel. Under '0 glucose': 'Glucose syrup may contain a lot of fructose, pure glucose is free from fructose.' Scale legend: '0 Compatible, no symptoms expected at usual intake', '1 Moderately compatible, minor symptoms, occasional consumption of small quantities is often tolerated', '2 Incompatible, significant symptoms at usual intake', '3 Very poorly tolerated, severe symptoms' (3 is the worst rating).",
-      "cannot": "In its own words the Histamine column 'does not show the histamine content of the ingredients, but the perceived compatibility', which 'results from several mostly unknown factors that cannot be precisely determined'. It provides no mg/kg measurement, and each mechanism letter is a presumed reason rather than a measured mechanism. Salicylate is explicitly excluded from the rating column; where a remark notes salicylate incompatibility, it reports an anecdotal/clinical caution rather than a measured content. It holds no entry for torula yeast, brewer's yeast, romano, pecorino, or dextrin, and its cheese entries are grouped by ripening class rather than individual variety."
-    },
     {
       "citation": "USDA — National Nutrient Database (FoodData Central).",
       "axis": "fodmaps",
@@ -63,7 +51,7 @@
       "citation": "Maintz L. & Novak N. (2007). Histamine and histamine intolerance. American Journal of Clinical Nutrition.",
       "axis": "histamine",
       "status": "verified",
-      "cited_by_public_200_count": 63,
+      "cited_by_public_200_count": 65,
       "depth": "abstract",
       "scope": "mechanism",
       "accessed": "PubMed abstract (PMID 17490952); full text not open access",
@@ -75,7 +63,7 @@
       "citation": "Muir J. et al. (2009). Measurement of short-chain carbohydrates in common Australian vegetables and fruits by HPLC. Journal of Agricultural and Food Chemistry.",
       "axis": "fodmaps",
       "status": "verified",
-      "cited_by_public_200_count": 48,
+      "cited_by_public_200_count": 47,
       "depth": "abstract",
       "scope": "per-food",
       "enumerates": false,
@@ -123,6 +111,18 @@
       "cannot": "Does not include watercress, horseradish, hazelnut or walnut among the 112 analysed foods. Other columns of Table 1 compile earlier authors' values (Swain, Scotter, Venema) rather than new measurements. Corn was measured fresh on the cob, not as dried grain. Rating bands are not defined by this paper."
     },
     {
+      "citation": "Comas-Basté O. et al. (2020). Histamine intolerance — the current state of the art. Biomolecules.",
+      "axis": "histamine",
+      "status": "verified",
+      "cited_by_public_200_count": 36,
+      "depth": "partial",
+      "scope": "mechanism",
+      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7463562/ (open access)",
+      "recorded": "2026-08-21",
+      "carries": "Section 5.4.1, verbatim: symptoms after citrus fruits, mushrooms, soybeans, bananas and nuts 'may be due to high levels of other amines, specially putrescine' - a DAO competitor, not a release; and papayas, kiwis, strawberries, pineapples and plums 'have been reported to trigger the release of endogenous histamine, although the mechanism responsible has not yet been elucidated'.",
+      "cannot": "It discusses no food additive, colour, azo dye, tartrazine, benzoate or sulphite as a liberator - additives appear only in a passing contrast with pseudoallergen-free diets. Consulted by section rather than cover to cover."
+    },
+    {
       "citation": "Flyvholm M.-A. et al. (1984). Nickel content of food and estimation of dietary intake. Z Lebensm Unters Forsch.",
       "axis": "nickel",
       "status": "verified",
@@ -138,25 +138,13 @@
       "citation": "EFSA Panel on Biological Hazards (2011). Risk-based control of biogenic amine formation in fermented foods — no adverse effect at 50 mg histamine, or at 600 mg tyramine without MAOI treatment and 6 mg with a classical MAOI. EFSA Journal.",
       "axis": "histamine",
       "status": "verified",
-      "cited_by_public_200_count": 33,
+      "cited_by_public_200_count": 34,
       "depth": "abstract",
       "scope": "mechanism",
       "accessed": "efsa.onlinelibrary.wiley.com, DOI 10.2903/j.efsa.2011.2393",
       "recorded": "2026-08-22",
       "carries": "Toxicological thresholds for biogenic amines: no adverse effect at 50 mg histamine for healthy individuals and 'below detectable limits' for people with histamine intolerance; 600 mg tyramine without MAOI treatment, 50 mg on a third-generation MAOI, 6 mg on a classical MAOI. Includes a qualitative ranking of fermented food categories by histamine and tyramine, and identifies biogenic-amine-nonproducing starter cultures as a principal control measure.",
       "cannot": "States that 'presently available information was insufficient to conduct quantitative risk assessment', so it provides no accumulation rate or per-food concentration figure. Only the abstract was consulted; full text and ranking tables were not accessible."
-    },
-    {
-      "citation": "Comas-Basté O. et al. (2020). Histamine intolerance — the current state of the art. Biomolecules.",
-      "axis": "histamine",
-      "status": "verified",
-      "cited_by_public_200_count": 32,
-      "depth": "partial",
-      "scope": "mechanism",
-      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7463562/ (open access)",
-      "recorded": "2026-08-21",
-      "carries": "Section 5.4.1, verbatim: symptoms after citrus fruits, mushrooms, soybeans, bananas and nuts 'may be due to high levels of other amines, specially putrescine' - a DAO competitor, not a release; and papayas, kiwis, strawberries, pineapples and plums 'have been reported to trigger the release of endogenous histamine, although the mechanism responsible has not yet been elucidated'.",
-      "cannot": "It discusses no food additive, colour, azo dye, tartrazine, benzoate or sulphite as a liberator - additives appear only in a passing contrast with pseudoallergen-free diets. Consulted by section rather than cover to cover."
     },
     {
       "citation": "Regulation (EU) No 1169/2011, Annex II — cereals containing gluten (wheat incl. spelt and khorasan, rye, barley, oats, hybrids and products thereof) among the 14 allergens requiring mandatory declaration; Annex II also lists the exemptions, including wheat-based glucose syrups and maltodextrins.",
@@ -174,7 +162,7 @@
       "citation": "Fedewa A. & Rao S.S.C. (2014). Dietary fructose intolerance, fructan intolerance and FODMAPs — full-text clinical review with Table 2 classifying high-FODMAP sources across fructans (wheat, barley, onions, garlic, broccoli, pistachio), galactans (lentils, dried beans, chickpeas/hummus, miso), lactose (milk, yogurt, ricotta, cream cheese, ice cream) and polyols (pears, plums, mushrooms, xylitol, sorbitol). Alimentary Pharmacology & Therapeutics 39(5), 489–502 (PMC3934501).",
       "axis": "fodmaps",
       "status": "verified",
-      "cited_by_public_200_count": 24,
+      "cited_by_public_200_count": 26,
       "depth": "full-text",
       "scope": "food-group",
       "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3934501/ (NCBI PMC XML)",
@@ -245,6 +233,19 @@
       "cannot": "Only the eight foods named in the abstract have a reported figure; the other 47 are in the paywalled full text. Covers grain products and pulses only - nothing on fruit, vegetables or dairy."
     },
     {
+      "citation": "Liljebo T., Störsrud S. & Andreasson A. (2020). Presence of fermentable oligo-, di-, monosaccharides, and polyols (FODMAPs) in commonly eaten foods: extension of a database (1,060 foods; Additional file 1 Supplementary Tables 1–6) — honey 38.5 g fructose / 32 g glucose (6.5 g/100 g excess fructose), milk and white chocolate 10 g/100 g lactose, dried figs 26.5 g fructose / 30 g glucose (0 excess), European cola 0 g excess fructose, sundried tomato 2.3 g/100 g excess fructose, fresh/frozen blackberry 4.76 g/100 g sorbitol, garlic 17.40 g/100 g and onion 6.30 g/100 g fructans. BMC Nutrition 6, 47 (PMC7499970).",
+      "axis": "fodmaps",
+      "status": "verified",
+      "cited_by_public_200_count": 14,
+      "depth": "full-text",
+      "scope": "per-food",
+      "enumerates": false,
+      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7499970/ + Additional file 1 PDF (40795_2020_374_MOESM1_ESM.pdf, Supp Tables 1-6)",
+      "recorded": "2026-12-07",
+      "carries": "Full-text PMC XML and all 15 pages of Additional file 1 Supplementary Tables 1-6 covering an extended 1,060-food Swedish FODMAP database with analytical methods and primary references per row. Supp Table 1: European/UK cola drinks 3.4 g fructose, 3.5 g glucose, 0 g/100 g excess fructose and 0 g total FODMAP; tomato 1.4 g fructose, 1.4 g glucose, 0.09 g/100 g fructan. Supp Table 2: honey 38.5 g fructose, 32 g glucose (6.5 g/100 g excess fructose, #1 ranked); dried figs 26.5 g fructose, 30 g glucose (0 excess fructose); sundried tomatoes 12.6 g fructose, 10.3 g glucose (2.3 g/100 g excess fructose). Supp Table 3: garlic 17.40 g/100 g and onion 6.30 g/100 g fructans. Supp Table 4: white chocolate 10 g/100 g lactose, milk chocolate 10 g/100 g lactose (7.7 g with nuts), ice cream (8-12% fat) 6.10 g/100 g lactose, whey cheese 48-49 g/100 g lactose. Supp Table 6: fresh and frozen blackberry 4.76 g/100 g sorbitol (relayed from Muir et al. 2009 HPLC-ELSD), prunes 10.80 g/100 g sorbitol, snow peas 1.16 g/100 g mannitol.",
+      "cannot": "Compiles published European and Australian primary assays (SNFA, Fineli, Muir 2007/2009, Biesiekierski 2011, Yao 2014) plus recipe calculations rather than original lab assays for every row; Supplementary Tables list top-ranked foods rather than all 1,060 entries."
+    },
+    {
       "citation": "Livsmedelsverket — Swedish Food Agency official food composition database (dataportal.livsmedelsverket.se), queried for coconut water (No. 1591: 4.0 g total sugars, 1.8 g sucrose, 2.2 g monosaccharides, 0 g added sugar), plain pork bacon (Nos. 1003–1004: 0.0–0.1 g sugars) and plain quark (No. 3243: 3.2 g disaccharides).",
       "axis": "fodmaps",
       "status": "verified",
@@ -255,31 +256,6 @@
       "recorded": "2026-12-08",
       "carries": "Official Swedish Food Agency food composition API queried directly for: Coconut water (No. 1591: 4.0 g total sugars, 1.8 g sucrose, 2.2 g monosaccharides, 0 g added sugar); Pork bacon raw/fried (Nos. 1003-1004: 0.0-0.1 g total sugars, 0 g added sugar); Plain quark 0.2% fat (No. 3243: 3.2 g disaccharides, 0 g sucrose/monosaccharides/added sugar); Cream cheese 33% fat (No. 101: 2.7 g disaccharides, 0 g sucrose/added sugar).",
       "cannot": "Does not report individual sorbitol, mannitol, fructan or GOS columns on these items."
-    },
-    {
-      "citation": "Liljebo T., Störsrud S. & Andreasson A. (2020). Presence of fermentable oligo-, di-, monosaccharides, and polyols (FODMAPs) in commonly eaten foods: extension of a database (1,060 foods; Additional file 1 Supplementary Tables 1–6) — honey 38.5 g fructose / 32 g glucose (6.5 g/100 g excess fructose), milk and white chocolate 10 g/100 g lactose, dried figs 26.5 g fructose / 30 g glucose (0 excess), European cola 0 g excess fructose, sundried tomato 2.3 g/100 g excess fructose, fresh/frozen blackberry 4.76 g/100 g sorbitol, garlic 17.40 g/100 g and onion 6.30 g/100 g fructans. BMC Nutrition 6, 47 (PMC7499970).",
-      "axis": "fodmaps",
-      "status": "verified",
-      "cited_by_public_200_count": 11,
-      "depth": "full-text",
-      "scope": "per-food",
-      "enumerates": false,
-      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7499970/ + Additional file 1 PDF (40795_2020_374_MOESM1_ESM.pdf, Supp Tables 1-6)",
-      "recorded": "2026-12-07",
-      "carries": "Full-text PMC XML and all 15 pages of Additional file 1 Supplementary Tables 1-6 covering an extended 1,060-food Swedish FODMAP database with analytical methods and primary references per row. Supp Table 1: European/UK cola drinks 3.4 g fructose, 3.5 g glucose, 0 g/100 g excess fructose and 0 g total FODMAP; tomato 1.4 g fructose, 1.4 g glucose, 0.09 g/100 g fructan. Supp Table 2: honey 38.5 g fructose, 32 g glucose (6.5 g/100 g excess fructose, #1 ranked); dried figs 26.5 g fructose, 30 g glucose (0 excess fructose); sundried tomatoes 12.6 g fructose, 10.3 g glucose (2.3 g/100 g excess fructose). Supp Table 3: garlic 17.40 g/100 g and onion 6.30 g/100 g fructans. Supp Table 4: white chocolate 10 g/100 g lactose, milk chocolate 10 g/100 g lactose (7.7 g with nuts), ice cream (8-12% fat) 6.10 g/100 g lactose, whey cheese 48-49 g/100 g lactose. Supp Table 6: fresh and frozen blackberry 4.76 g/100 g sorbitol (relayed from Muir et al. 2009 HPLC-ELSD), prunes 10.80 g/100 g sorbitol, snow peas 1.16 g/100 g mannitol.",
-      "cannot": "Compiles published European and Australian primary assays (SNFA, Fineli, Muir 2007/2009, Biesiekierski 2011, Yao 2014) plus recipe calculations rather than original lab assays for every row; Supplementary Tables list top-ranked foods rather than all 1,060 entries."
-    },
-    {
-      "citation": "Monash University — FODMAP composition tables and app (Department of Gastroenterology, Monash University, Melbourne). The dataset behind every serve size on the FODMAP axes: it is the group that measured them, and low-FODMAP thresholds are per-serve rather than per-food.",
-      "axis": "fodmaps",
-      "status": "verified",
-      "cited_by_public_200_count": 11,
-      "depth": "dataset",
-      "scope": "dataset",
-      "accessed": "Monash FODMAP tables and serve guidance",
-      "recorded": "2026-08-21",
-      "carries": "Serve thresholds: oat milk low to 104 ml, high at 250; coconut milk low at three-quarters of a cup with sorbitol the limiting sugar; almond milk low.",
-      "cannot": "A serve threshold is not a composition figure - for grams per 100 g the papers are the source, not the app."
     },
     {
       "citation": "Coeliac UK — gluten-free diet guidance: distillation removes any trace of gluten from all spirits; beer, lagers, stouts and ales not suitable; a beer may be labelled gluten free only at or below 20 ppm; barley malt vinegar to be both tested and labelled.",
@@ -379,6 +355,19 @@
       "cannot": "The study assayed over 100 foods, but the abstract publishes none of the quantitative values - only the conclusion and the restricted list. No mg/kg figure is given for any food, and it does not restrict tap beer (that restriction is from Gardner 1996)."
     },
     {
+      "citation": "Sánchez-Pérez S., Comas-Basté O., Veciana-Nogués M.T. & Latorre-Moratalla M.L. (2021). Low-histamine diets: is the exclusion of foods justified by their histamine content? — critical review of 10 low-histamine diets and 108-food Table 1 (wine n = 299 mean 3.63 mg/L, spinach n = 18 mean 31.77 mg/kg, sauerkraut n = 5 mean 43.74 mg/kg); only 32 % of exclusions rest on high histamine and histamine-liberator mechanisms remain clinically unelucidated. Nutrients 13(5), 1395 (PMC8143338).",
+      "axis": "histamine",
+      "status": "verified",
+      "cited_by_public_200_count": 8,
+      "depth": "full-text",
+      "scope": "per-food",
+      "enumerates": false,
+      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338/ (NCBI PMC XML; Nutrients 13:5, 1395)",
+      "recorded": "2026-12-07",
+      "carries": "Full-text critical review of 10 low-histamine diets and 108-food Spanish retail biogenic amine Table 1 read via PMC XML. Key Table 1 means: wine (n = 299) 3.63 mg/L, spinach (n = 18) 31.77 mg/kg, sauerkraut (n = 5) 43.74 mg/kg, tomato (n = 53) 2.51 mg/kg, cured meat (n = 23) 4.89 mg/kg, soy-fermented products (n = 21) 73.95 mg/kg, chocolate (n = 15) histamine non-detectable (tyramine 3.70 mg/kg). Only 32% of dietary exclusions are explained by high histamine, and mechanisms for foods tagged as histamine liberators remain clinically unelucidated.",
+      "cannot": "Spanish retail market sample averages; clinical provocation thresholds for histamine liberators are not established."
+    },
+    {
       "citation": "Ispiryan L., Kuktaite R., Zannini E. & Arendt E.K. (2021). Fundamental study on changes in the FODMAP profile of cereals, pseudo-cereals, and pulses during the malting process — barley and wheat naturally high in fructans, lentils and chickpeas high in galacto-oligosaccharides (diminished 80–90 % on malting). Food Chemistry 343, 128549 (PMID 33189480).",
       "axis": "fodmaps",
       "status": "verified",
@@ -402,6 +391,19 @@
       "recorded": "2026-12-08",
       "carries": "Determined tyramine in cheeses, alcoholic drinks and other foods (up to 2.2 mg/g in high-tyramine samples) and developed a specific GC-ECD trifluoroacetyl method sensitive to 0.1-0.2 ng without synephrine or octopamine interference.",
       "cannot": "1969 paywalled paper; summary names only broad categories ('cheeses, alcoholic drinks, and other foods') with no per-food table in the abstract — cannot support claims on cola, plant milks or specific produce."
+    },
+    {
+      "citation": "Tuck C. et al. (2018). FODMAP content of common plant-based and processed foods. Journal of Human Nutrition and Dietetics.",
+      "axis": "fodmaps",
+      "status": "verified",
+      "cited_by_public_200_count": 7,
+      "depth": "partial",
+      "scope": "per-food",
+      "enumerates": false,
+      "accessed": "Publisher results section and PubMed abstract (PMID 29473657)",
+      "recorded": "2026-10-26",
+      "carries": "FODMAP content of 35 plant foods common in vegetarian and vegan diets, measured by HPLC and enzymatic assay and classified by Monash per-serve criteria. LOW: canned coconut milk 0.24 g per serve, dulse 0.02, nutritional yeast 0.01, soy cheese 0.03, tempeh 0.26, wheat gluten 0.13, wheat grass 0.05. No FODMAPs detected: agar-agar, egg replacer, vegan egg yolk, kelp noodles, spirulina. Processing finding: 'Food processing techniques that produced the greatest reduction in FODMAP content included pickling and canning.'",
+      "cannot": "Contains no soy milk. Per-FODMAP sub-class breakdowns sit in unconsulted supporting material. Only 12 of the 35 foods are named in the consulted text (no chocolate, wine, soda, sauce, cereal, bread, meat or spice powders). The processing reduction finding is general across tested foods rather than quantified per food."
     },
     {
       "citation": "Whelan K. et al. (2011). Fructan content of commonly consumed wheat, rye and gluten-free breads — 0.61–1.94 g/100 g, gluten-free no lower than wheat. International Journal of Food Sciences and Nutrition.",
@@ -547,6 +549,19 @@
       "cannot": "A population intake survey rather than a food composition study: publishes no per-food fructan concentration. The 70/25 wheat/onion share reflects 1994-96 US consumption patterns (where chicory, artichoke and leek intake is low). Covers inulin and oligofructose only - nothing on galacto-oligosaccharides, polyols, lactose or biogenic amines."
     },
     {
+      "citation": "Sánchez-Pérez S. et al. (2018). Biogenic amines in plant-origin foods: are they frequently underestimated in low-histamine diets? — spinach histamine 9.46–69.71 mg/kg fresh weight (mean 31.77, n = 18); soybean milk (n = 3) histamine and tyramine non-detectable, putrescine 0.39–1.81 mg/kg. Foods 7(12), 205 (PMC6306728).",
+      "axis": "histamine",
+      "status": "verified",
+      "cited_by_public_200_count": 6,
+      "depth": "full-text",
+      "scope": "per-food",
+      "enumerates": false,
+      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306728/ (NCBI PMC XML)",
+      "recorded": "2026-12-07",
+      "carries": "Full-text open-access review and original dataset read via PMC XML including Tables 1-4. Identifies eggplant, spinach, tomato and avocado as the only non-fermented plant-origin foods with significant histamine: Table 1 spinach (n = 18) mean 31.77 +/- 17.02 mg/kg (range 9.46-69.71), tyramine 0.785-4.28, putrescine 0.14-9.19; eggplant (n = 23) 4.17-100.6; tomato (n = 53) nd-17.07. Table 1 soybean milk (n = 3): histamine nd, tyramine nd, putrescine 1.02 +/- 0.73 mg/kg (0.39-1.81); Table 4 soybean/sprouts histamine nd, putrescine 2-57, spermidine 33-389 mg/kg (DAO substrate competition).",
+      "cannot": "Does not prove IgE-independent mast-cell histamine liberation in vivo; attributes non-histamine plant reactions partly to putrescine/spermidine competition for DAO."
+    },
+    {
       "citation": "Cabrera-Vique C. et al. (2011). Nickel levels in convenience and fast foods. Science of the Total Environment.",
       "axis": "nickel",
       "status": "verified",
@@ -571,6 +586,19 @@
       "recorded": "2026-12-08",
       "carries": "Full-text AAS survey of Cd, Ni, Pb, Co and Cr in 223 wholesale vegetable and fruit samples across 83 plant species in São Paulo (CEAGESP, fresh weight mg/kg). Nickel ranged 0.01-0.74 mg/kg: Table 3 spinach (Tetragonia expansa) 0.48, parsley 0.70, coriander 0.57, cabbage 0.54, white cabbage 0.21, purple cabbage 0.32, broccoli 0.26, chard 0.21, celery 0.19; Table 5 garlic 0.42-0.47, onion 0.06, beans 0.16-0.44, rice 0.20, potatoes 0.22-0.37; Table 2 avocado 0.40, strawberry 0.10, apple nd-0.08.",
       "cannot": "Single-region Brazilian wholesale survey (2009); spinach assayed is Tetragonia expansa (New Zealand spinach), not Spinacia oleracea. Does not include artichoke, shallot, kimchi or sauerkraut."
+    },
+    {
+      "citation": "Ordóñez J. et al. (2013). A survey of biogenic amines in vinegars. Food Chemistry.",
+      "axis": "histamine",
+      "status": "verified",
+      "cited_by_public_200_count": 5,
+      "depth": "abstract",
+      "scope": "per-food",
+      "enumerates": true,
+      "accessed": "PubMed abstract (PMID 23871015)",
+      "recorded": "2026-08-24",
+      "carries": "Biogenic amines by HPLC in balsamic, apple, and red, white and Sherry wine vinegars. Total amines 23.35 to 1445.2 microgram/L, lower than in wines. Putrescine highest in most samples. Balsamic and Pedro Ximenez Sherry vinegars reached the highest amounts; apple, white and Sherry wine vinegars the lowest. Methylamine and phenylethylamine were not determined in any vinegar.",
+      "cannot": "A survey of biogenic amines only: it measures no sugar of any kind (no fructose, sorbitol or residual sugar). Covers five wine and apple vinegars only, saying nothing about malt, rice or distilled white vinegar."
     },
     {
       "citation": "Portnoi P.A. & MacDonald A. (2009). Determination of the lactose and galactose content of cheese for use in the galactosaemia diet — 109 samples of 12 cheese types; gruyère, emmental, jarlsberg, parmigiano reggiano, grana padano and mature cheddar had neither sugar detectable. Journal of Human Nutrition and Dietetics 22, 400–408.",
@@ -607,6 +635,19 @@
       "recorded": "2026-08-22",
       "carries": "Re-evaluation of sulfur dioxide and sulfites (E 220-228): group ADI of 0.7 mg SO2 equivalent/kg bw per day maintained but reclassified as temporary pending further research; 'exposure estimates to sulfur dioxide and sulfites were higher than the group ADI ... for all population groups'. Limited database showed no concern for genotoxicity.",
       "cannot": "Mentions neither diamine oxidase nor histamine in the abstract or conclusions, so it provides no evidence on DAO inhibition by sulfites. Only the abstract and conclusions were consulted, not the full opinion or other additive re-evaluations in the same EFSA programme."
+    },
+    {
+      "citation": "Fanelli N.S., Torres-Mendoza L.J., Abelilla J.J. & Stein H.H. (2023). Chemical composition of copra, palm kernel, and cashew co-products from South-East Asia and almond hulls from Australia — Table 5 HPLC analysis measures cashew nut meal at 0.90 % raffinose and 0.28 % stachyose (1.18 % combined GOS, 88 % dry-matter basis) vs non-detectable in almond hulls. Animal Bioscience 36(5), 768–775 (PMC10164479).",
+      "axis": "fodmaps",
+      "status": "verified",
+      "cited_by_public_200_count": 4,
+      "depth": "full-text",
+      "scope": "per-food",
+      "enumerates": true,
+      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10164479/ (NCBI PMC XML; Anim Biosci 36:5, 768-775)",
+      "recorded": "2026-12-08",
+      "carries": "Full-text open-access analytical study read via PMC XML including Table 5 (HPLC via Dionex App Notes 21 and 92, adjusted to 88% dry matter). Cashew nut meal (Indonesia) measured 0.90% raffinose and 0.28% stachyose (1.18% combined galacto-oligosaccharides), alongside 1.37% sucrose, 0.59% glucose, 0.22% fructose and 0.15% maltose; almond hulls in the same table measured non-detectable for both raffinose and stachyose.",
+      "cannot": "Assays Indonesian cashew nut meal (co-product, 34.77% fat vs ~44% in whole roasted kernels) on an 88% dry-matter basis rather than multiple roasted retail whole-kernel lots."
     },
     {
       "citation": "Gibson P.R. & Shepherd S.J. (2010). Evidence-based dietary management of functional gastrointestinal symptoms: the FODMAP approach — the framework defining FODMAPs as poorly absorbed, rapidly fermented short-chain carbohydrates. Journal of Gastroenterology and Hepatology.",
@@ -685,19 +726,6 @@
       "cannot": "Covers five deciduous fruits from China only - no citrus, fig, persimmon or tropical fruit (such as pineapple). The abstract gives the order of the four metals and ranking of the five fruits without per-species nickel figures, and concludes the fruits are safe rather than high-nickel."
     },
     {
-      "citation": "Ordóñez J. et al. (2013). A survey of biogenic amines in vinegars. Food Chemistry.",
-      "axis": "histamine",
-      "status": "verified",
-      "cited_by_public_200_count": 4,
-      "depth": "abstract",
-      "scope": "per-food",
-      "enumerates": true,
-      "accessed": "PubMed abstract (PMID 23871015)",
-      "recorded": "2026-08-24",
-      "carries": "Biogenic amines by HPLC in balsamic, apple, and red, white and Sherry wine vinegars. Total amines 23.35 to 1445.2 microgram/L, lower than in wines. Putrescine highest in most samples. Balsamic and Pedro Ximenez Sherry vinegars reached the highest amounts; apple, white and Sherry wine vinegars the lowest. Methylamine and phenylethylamine were not determined in any vinegar.",
-      "cannot": "A survey of biogenic amines only: it measures no sugar of any kind (no fructose, sorbitol or residual sugar). Covers five wine and apple vinegars only, saying nothing about malt, rice or distilled white vinegar."
-    },
-    {
       "citation": "Pastore P. et al. (2005). Biogenic amines in chocolate by ion chromatography. Journal of Chromatography A.",
       "axis": "histamine",
       "status": "verified",
@@ -747,6 +775,19 @@
       "recorded": "2026-08-26",
       "carries": "Identifies food as the main source of human nickel intake and reports UK mean dietary nickel of 0.14 to 0.15 mg/day over 1981-84 (comparable to Flyvholm's Danish estimate). Nickel was fairly evenly distributed across food groups, with highest concentrations in canned vegetables, sugars and preserves, and bread and cereals, interpreted by the authors as reflecting food processing equipment and possibly cans. Discusses nickel contribution from utensils and cookware.",
       "cannot": "Reports food-group averages rather than single-item concentrations (no value for individual items such as honey or canned apricot). Reflects 1981-84 UK food supply and processing practices. The processing-equipment and can-migration explanation is the authors' interpretation rather than a direct migration measurement."
+    },
+    {
+      "citation": "Chumpitazi B.P., Lim J., McMeans A.R. & Shulman R.J. (2018). Evaluation of FODMAP carbohydrates content in selected foods in the United States — 46-food Table 1 assays including fresh pineapple (1.91 g fructose, 2.97 g glucose; lactose, polyols, FOS and GOS non-detectable) and navel orange (2.01 g fructose, 3.01 g glucose; other FODMAPs non-detectable). Journal of Pediatrics 199, 252–255 (PMC6063767).",
+      "axis": "fodmaps",
+      "status": "verified",
+      "cited_by_public_200_count": 3,
+      "depth": "full-text",
+      "scope": "per-food",
+      "enumerates": false,
+      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6063767/ (NCBI PMC XML; J Pediatr 199, 252-255)",
+      "recorded": "2026-12-07",
+      "carries": "Full-text US FODMAP assay read via PMC XML including 46-row Table 1. Direct per-100 g measurements include fresh pineapple (1.91 g fructose, 2.97 g glucose; lactose, polyols, FOS and GOS non-detectable), navel orange (2.01 g fructose, 3.01 g glucose; other FODMAPs non-detectable), tomato (1.01 g fructose, 1.21 g glucose; rest ND), French's mustard (all FODMAPs ND), and maltodextrin (glucose 0.01 g, rest ND).",
+      "cannot": "Focuses on 46 US pediatric/commonly low-FODMAP retail items; does not measure high-FODMAP pulses, garlic or onion."
     },
     {
       "citation": "Dekker P.J.T., Koenders D. & Bruins M.J. (2019). Lactose-free dairy products: market developments, production, nutrition and health benefits — documents concentrated lactose retention in sweetened condensed milk, whey protein concentrates/isolates, milk powders and milk chocolate. Nutrients 11(3), 551 (PMC6471712).",
@@ -887,30 +928,16 @@
       "cannot": "Abstract only (full text behind Taylor & Francis paywall); names high-nickel foods without printing per-food mg/kg figures."
     },
     {
-      "citation": "Sánchez-Pérez S., Comas-Basté O., Veciana-Nogués M.T. & Latorre-Moratalla M.L. (2021). Low-histamine diets: is the exclusion of foods justified by their histamine content? — critical review of 10 low-histamine diets and 108-food Table 1 (wine n = 299 mean 3.63 mg/L, spinach n = 18 mean 31.77 mg/kg, sauerkraut n = 5 mean 43.74 mg/kg); only 32 % of exclusions rest on high histamine and histamine-liberator mechanisms remain clinically unelucidated. Nutrients 13(5), 1395 (PMC8143338).",
-      "axis": "histamine",
-      "status": "verified",
-      "cited_by_public_200_count": 3,
-      "depth": "full-text",
-      "scope": "per-food",
-      "enumerates": false,
-      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338/ (NCBI PMC XML; Nutrients 13:5, 1395)",
-      "recorded": "2026-12-07",
-      "carries": "Full-text critical review of 10 low-histamine diets and 108-food Spanish retail biogenic amine Table 1 read via PMC XML. Key Table 1 means: wine (n = 299) 3.63 mg/L, spinach (n = 18) 31.77 mg/kg, sauerkraut (n = 5) 43.74 mg/kg, tomato (n = 53) 2.51 mg/kg, cured meat (n = 23) 4.89 mg/kg, soy-fermented products (n = 21) 73.95 mg/kg, chocolate (n = 15) histamine non-detectable (tyramine 3.70 mg/kg). Only 32% of dietary exclusions are explained by high histamine, and mechanisms for foods tagged as histamine liberators remain clinically unelucidated.",
-      "cannot": "Spanish retail market sample averages; clinical provocation thresholds for histamine liberators are not established."
-    },
-    {
-      "citation": "Tuck C. et al. (2018). FODMAP content of common plant-based and processed foods. Journal of Human Nutrition and Dietetics.",
+      "citation": "Yao C.K. et al. (2014). Dietary sorbitol and mannitol: food content and absorption patterns. Journal of Human Nutrition and Dietetics.",
       "axis": "fodmaps",
       "status": "verified",
       "cited_by_public_200_count": 3,
-      "depth": "partial",
-      "scope": "per-food",
-      "enumerates": false,
-      "accessed": "Publisher results section and PubMed abstract (PMID 29473657)",
-      "recorded": "2026-10-26",
-      "carries": "FODMAP content of 35 plant foods common in vegetarian and vegan diets, measured by HPLC and enzymatic assay and classified by Monash per-serve criteria. LOW: canned coconut milk 0.24 g per serve, dulse 0.02, nutritional yeast 0.01, soy cheese 0.03, tempeh 0.26, wheat gluten 0.13, wheat grass 0.05. No FODMAPs detected: agar-agar, egg replacer, vegan egg yolk, kelp noodles, spirulina. Processing finding: 'Food processing techniques that produced the greatest reduction in FODMAP content included pickling and canning.'",
-      "cannot": "Contains no soy milk. Per-FODMAP sub-class breakdowns sit in unconsulted supporting material. Only 12 of the 35 foods are named in the consulted text (no chocolate, wine, soda, sauce, cereal, bread, meat or spice powders). The processing reduction finding is general across tested foods rather than quantified per food."
+      "depth": "abstract",
+      "scope": "mechanism",
+      "accessed": "PubMed abstract (PMID 23909813)",
+      "recorded": "2026-08-26",
+      "carries": "Randomised, double-blinded, placebo-controlled challenge with 10 g of sorbitol, mannitol or glucose in 21 healthy people and 20 with IBS. Only 33 per cent of healthy participants and 40 per cent of the IBS group absorbed sorbitol completely. Mannitol showed the opposite pattern: 80 per cent of the IBS group absorbed it completely vs 43 per cent of healthy controls (P = 0.02). Breath hydrogen was reduced in IBS after both polyols. Qualitatively notes sorbitol in certain fruits and sugar-free gum, and mannitol higher in certain vegetables.",
+      "cannot": "Food composition tables are in the full paper rather than the abstract, which gives no per-food polyol figure. The challenge is 10 g of isolated polyol in 41 subjects, not a whole-food serving. Measures absorption and symptoms only - nothing on histamine, fructose or fructan."
     },
     {
       "citation": "Yilmaz C. et al. (2019). Serotonin in nuts and nut-containing products (LC-MS/MS). Food Chemistry.",
@@ -936,6 +963,19 @@
       "recorded": "2026-08-26",
       "carries": "Reviews the use of polyols in confectionery: reduced energy content and reduced cariogenicity compared with sucrose, balanced against the fact that over-consumption of polyol confectionery may cause gastrointestinal symptoms in some people. Covers physico-chemical properties of each polyol, product formulation, food legislation and ingredient pricing.",
       "cannot": "A formulation review for the confectionery industry. Publishes no polyol content for any product and no quantitative symptom threshold beyond 'over-consumption'. Covers added sweetener polyols only - nothing about naturally occurring sorbitol in fruits (e.g. pear) or mannitol in mushrooms."
+    },
+    {
+      "citation": "Barrangou R., Yoon S.S., Breidt F. & Fleming H.P. (2002). Identification and characterization of Leuconostoc fallax strains isolated from an industrial sauerkraut fermentation — lactic acid, acetic acid and mannitol as the main cabbage-juice fermentation end products alongside Leuconostoc mesenteroides. Applied and Environmental Microbiology 68(6), 2877–2884 (PMID 12039745).",
+      "axis": "fodmaps",
+      "status": "verified",
+      "cited_by_public_200_count": 2,
+      "depth": "abstract",
+      "scope": "per-food",
+      "enumerates": true,
+      "accessed": "PubMed abstract (PMID 12039745 / PMC123974; Appl Environ Microbiol 68:6, 2877-2884)",
+      "recorded": "2026-12-07",
+      "carries": "Characterises Leuconostoc fallax and Leuconostoc mesenteroides isolated from industrial sauerkraut brines; in cabbage juice fermentation (final pH 3.6), the main fermentation end products for both species were lactic acid, acetic acid and mannitol.",
+      "cannot": "Abstract only (PMC123974 XML carries no body text); does not report numeric g/100 g mannitol values in commercial retail sauerkraut."
     },
     {
       "citation": "Bedford B., Yu Y., Wang X. & Garber E.A. (2017). A limited survey of dark chocolate bars obtained in the United States for undeclared milk and peanut allergens — 88 dark chocolate bars tested: 75 % with a milk advisory statement (>1,000 ppm in the majority) and 33 % without any milk reference (60–3,400 ppm) contained quantifiable milk. Journal of Food Protection 80(4), 692–702 (PMID 28304196).",
@@ -976,19 +1016,6 @@
       "cannot": "A botanical family-level ranking with no per-food concentrations in the abstract, covering animal feeds alongside human foods. A family rank cannot be assigned automatically to every individual member species."
     },
     {
-      "citation": "Chumpitazi B.P., Lim J., McMeans A.R. & Shulman R.J. (2018). Evaluation of FODMAP carbohydrates content in selected foods in the United States — 46-food Table 1 assays including fresh pineapple (1.91 g fructose, 2.97 g glucose; lactose, polyols, FOS and GOS non-detectable) and navel orange (2.01 g fructose, 3.01 g glucose; other FODMAPs non-detectable). Journal of Pediatrics 199, 252–255 (PMC6063767).",
-      "axis": "fodmaps",
-      "status": "verified",
-      "cited_by_public_200_count": 2,
-      "depth": "full-text",
-      "scope": "per-food",
-      "enumerates": false,
-      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6063767/ (NCBI PMC XML; J Pediatr 199, 252-255)",
-      "recorded": "2026-12-07",
-      "carries": "Full-text US FODMAP assay read via PMC XML including 46-row Table 1. Direct per-100 g measurements include fresh pineapple (1.91 g fructose, 2.97 g glucose; lactose, polyols, FOS and GOS non-detectable), navel orange (2.01 g fructose, 3.01 g glucose; other FODMAPs non-detectable), tomato (1.01 g fructose, 1.21 g glucose; rest ND), French's mustard (all FODMAPs ND), and maltodextrin (glucose 0.01 g, rest ND).",
-      "cannot": "Focuses on 46 US pediatric/commonly low-FODMAP retail items; does not measure high-FODMAP pulses, garlic or onion."
-    },
-    {
       "citation": "Commission Regulation (EU) No 432/2012 — the list of permitted health claims, which includes the only approved lactose claim: live yoghurt cultures improving lactose digestion.",
       "axis": "lactose",
       "status": "verified",
@@ -998,19 +1025,6 @@
       "recorded": "2026-08-21",
       "carries": "The one permitted health claim on live yoghurt cultures and lactose digestion.",
       "cannot": "The permitted health claims list. It carries the one claim on live yoghurt cultures and lactose digestion; it is not evidence that the claim holds for a given product, and it publishes no measurement of anything."
-    },
-    {
-      "citation": "Fanelli N.S., Torres-Mendoza L.J., Abelilla J.J. & Stein H.H. (2023). Chemical composition of copra, palm kernel, and cashew co-products from South-East Asia and almond hulls from Australia — Table 5 HPLC analysis measures cashew nut meal at 0.90 % raffinose and 0.28 % stachyose (1.18 % combined GOS, 88 % dry-matter basis) vs non-detectable in almond hulls. Animal Bioscience 36(5), 768–775 (PMC10164479).",
-      "axis": "fodmaps",
-      "status": "verified",
-      "cited_by_public_200_count": 2,
-      "depth": "full-text",
-      "scope": "per-food",
-      "enumerates": true,
-      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10164479/ (NCBI PMC XML; Anim Biosci 36:5, 768-775)",
-      "recorded": "2026-12-08",
-      "carries": "Full-text open-access analytical study read via PMC XML including Table 5 (HPLC via Dionex App Notes 21 and 92, adjusted to 88% dry matter). Cashew nut meal (Indonesia) measured 0.90% raffinose and 0.28% stachyose (1.18% combined galacto-oligosaccharides), alongside 1.37% sucrose, 0.59% glucose, 0.22% fructose and 0.15% maltose; almond hulls in the same table measured non-detectable for both raffinose and stachyose.",
-      "cannot": "Assays Indonesian cashew nut meal (co-product, 34.77% fat vs ~44% in whole roasted kernels) on an 88% dry-matter basis rather than multiple roasted retail whole-kernel lots."
     },
     {
       "citation": "Ghosh Das S. & Savage G.P. (2012). Total and soluble oxalate content of Indian spices. Plant Foods for Human Nutrition.",
@@ -1049,6 +1063,32 @@
       "recorded": "2026-09-19",
       "carries": "Seed composition of 54 edamame genotypes over two years of field trials, each compared against mature soybean of the same line. Verbatim: 'Mature soybean also exhibited the highest concentrations of stachyose and total sugars, followed by unshelled-dried and shelled-dried edamame.' Because stachyose is the dominant raffinose-family oligosaccharide in soya, this establishes a lower oligosaccharide level in edamame than in dried soya bean. Published sucrose figure: 60.2 g/kg in mature soybean, about 1.5 and 3 times that of unshelled-dried and shelled-dried edamame.",
       "cannot": "No absolute stachyose figure in the abstract - ranks the three forms and quantifies only sucrose, providing relative direction rather than content per serve or FODMAP thresholds. Measures oven-dried edamame (shelled or unshelled) rather than fresh or boiled edamame in the pod. Covers soya and edamame only."
+    },
+    {
+      "citation": "Jung J.Y. et al. (2011). Metagenomic analysis of kimchi, a traditional Korean fermented food — heterotrophic lactic acid fermentation dominated by Leuconostoc, Lactobacillus and Weissella, confirmed by detection of mannitol, lactate, acetate and ethanol as fermentation products. Applied and Environmental Microbiology 77(7), 2264–2274 (PMID 21317261).",
+      "axis": "fodmaps",
+      "status": "verified",
+      "cited_by_public_200_count": 2,
+      "depth": "abstract",
+      "scope": "per-food",
+      "enumerates": true,
+      "accessed": "PubMed abstract (PMID 21317261 / PMC3067442; Appl Environ Microbiol 77:7, 2264-2274)",
+      "recorded": "2026-12-07",
+      "carries": "29-day metagenomic analysis of traditional kimchi fermentation dominated by Leuconostoc, Lactobacillus and Weissella; SEED metabolic profiling showed heterotrophic lactic acid fermentation of carbohydrates, directly supported by detection of mannitol, lactate, acetate and ethanol as fermentation products.",
+      "cannot": "Abstract only (PMC3067442 XML carries no body text); does not report numeric g/100 g mannitol concentrations in finished kimchi."
+    },
+    {
+      "citation": "Jung K.W. & Myung S.-J. (2023). An Asian perspective on irritable bowel syndrome — identifies kimchi as a representative FODMAP-rich Korean side dish due to garlic, napa cabbage and onion, while reporting poor symptom correlation in a Korean cohort (n = 186 IBS vs 671 controls). Intestinal Research 21(2), 189–195 (PMC10169513).",
+      "axis": "fodmaps",
+      "status": "verified",
+      "cited_by_public_200_count": 2,
+      "depth": "full-text",
+      "scope": "per-food",
+      "enumerates": true,
+      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10169513/ (NCBI PMC XML; Intest Res 21:2, 189-195)",
+      "recorded": "2026-12-07",
+      "carries": "Full-text clinical review read via PMC XML identifying kimchi as a representative FODMAP-rich traditional Korean side dish containing garlic, napa cabbage and onion, while noting a Korean cross-sectional study (n = 186 IBS vs 671 controls) found poor correlation between kimchi consumption and IBS symptom triggers.",
+      "cannot": "Clinical review; publishes no original mg/100 g fructan assay of kimchi."
     },
     {
       "citation": "Kašpar M., Bajer T., Bajerová P. & Česla P. (2022). Comparison of phenolic profile of balsamic vinegars determined using liquid and gas chromatography coupled with mass spectrometry — Table 2 quantifies salicylic acid across 14 wine-derived balsamic vinegars from 0.26 ± 0.01 mg/L (Greek balsamic, incl. white balsamic) to 0.63–1.51 mg/L (Modena balsamic) and detects methyl salicylate in 9 of 14 samples. Molecules 27(4), 1356 (PMC8874619).",
@@ -1269,19 +1309,6 @@
       "cannot": "Explicitly limited to liquid cow's milk (p. 144); does not measure whey protein powder, sweetened condensed milk, goat milk, yogurt or cheese."
     },
     {
-      "citation": "Sánchez-Pérez S. et al. (2018). Biogenic amines in plant-origin foods: are they frequently underestimated in low-histamine diets? — spinach histamine 9.46–69.71 mg/kg fresh weight (mean 31.77, n = 18); soybean milk (n = 3) histamine and tyramine non-detectable, putrescine 0.39–1.81 mg/kg. Foods 7(12), 205 (PMC6306728).",
-      "axis": "histamine",
-      "status": "verified",
-      "cited_by_public_200_count": 2,
-      "depth": "full-text",
-      "scope": "per-food",
-      "enumerates": false,
-      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306728/ (NCBI PMC XML)",
-      "recorded": "2026-12-07",
-      "carries": "Full-text open-access review and original dataset read via PMC XML including Tables 1-4. Identifies eggplant, spinach, tomato and avocado as the only non-fermented plant-origin foods with significant histamine: Table 1 spinach (n = 18) mean 31.77 +/- 17.02 mg/kg (range 9.46-69.71), tyramine 0.785-4.28, putrescine 0.14-9.19; eggplant (n = 23) 4.17-100.6; tomato (n = 53) nd-17.07. Table 1 soybean milk (n = 3): histamine nd, tyramine nd, putrescine 1.02 +/- 0.73 mg/kg (0.39-1.81); Table 4 soybean/sprouts histamine nd, putrescine 2-57, spermidine 33-389 mg/kg (DAO substrate competition).",
-      "cannot": "Does not prove IgE-independent mast-cell histamine liberation in vivo; attributes non-histamine plant reactions partly to putrescine/spermidine competition for DAO."
-    },
-    {
       "citation": "Uysal R.S., Issa-Issa H., Carbonell-Barrachina Á.A. & Sendra E. (2025). Exploring ultrasound and microwave-assisted accelerated aging of Jerez vinegar: impacts on phenolic, volatile, colorimetric, and sensory properties — Table 2 GC-MS quantifies methyl salicylate at 0.20 ± 0.01 mg/L in fresh wine vinegar control and 0.25 ± 0.04 mg/L in aged Jerez wine vinegar. Foods 14(21), 3665 (PMC12610971).",
       "axis": "salicylates",
       "status": "verified",
@@ -1356,19 +1383,6 @@
       "recorded": "2026-08-27",
       "carries": "Pathophysiology and clinical profile of salicylate intolerance: a non-IgE reaction involving altered generation and metabolism of arachidonic acid and eicosanoids upon ingesting salicylates or COX inhibitors. Clinical spectrum typically includes rhinitis, asthma and nasal polyposis, as well as urticaria and gut inflammation; management options include avoidance, corticosteroids and desensitisation with increasing doses of acetylsalicylic acid.",
       "cannot": "A selective clinical review that names no individual food, food additive or pseudoallergen-free diet list, and publishes no salicylate content figures. Substances discussed are COX inhibitors in analgesics, cosmetics and plants."
-    },
-    {
-      "citation": "Barrangou R., Yoon S.S., Breidt F. & Fleming H.P. (2002). Identification and characterization of Leuconostoc fallax strains isolated from an industrial sauerkraut fermentation — lactic acid, acetic acid and mannitol as the main cabbage-juice fermentation end products alongside Leuconostoc mesenteroides. Applied and Environmental Microbiology 68(6), 2877–2884 (PMID 12039745).",
-      "axis": "fodmaps",
-      "status": "verified",
-      "cited_by_public_200_count": 1,
-      "depth": "abstract",
-      "scope": "per-food",
-      "enumerates": true,
-      "accessed": "PubMed abstract (PMID 12039745 / PMC123974; Appl Environ Microbiol 68:6, 2877-2884)",
-      "recorded": "2026-12-07",
-      "carries": "Characterises Leuconostoc fallax and Leuconostoc mesenteroides isolated from industrial sauerkraut brines; in cabbage juice fermentation (final pH 3.6), the main fermentation end products for both species were lactic acid, acetic acid and mannitol.",
-      "cannot": "Abstract only (PMC123974 XML carries no body text); does not report numeric g/100 g mannitol values in commercial retail sauerkraut."
     },
     {
       "citation": "Ben Salem M., Ksouda K., Dhouibi R. & Charfi S. (2019). LC-MS/MS analysis and hepatoprotective activity of artichoke (Cynara scolymus L.) leaves extract against high fat diet-induced obesity in rats — Table 1 Peak 1 identifies salicylic acid-O-hexoside in artichoke leaf extract. BioMed Research International 2019, 4851279 (PMC6556340).",
@@ -1571,32 +1585,6 @@
       "recorded": "2026-12-08",
       "carries": "Measured sugar alcohols, mono-, di- and oligosaccharides (FOS and RFO) in 32 fruits and 41 vegetables: oligosaccharide-rich clusters were blueberry, pear, watermelon and nectarine among fruits, and garlic, spring garlic, leek, white onion and scallion among vegetables. Highest FOS in fruit: nectarine (0.89 g/100 g FW); highest in vegetables: scallion (3.32 g/100 g FOS; 4.10 g/100 g FOS+RFO), white onion (2.24 g/100 g); highest fructans: Jerusalem artichoke (8.99), chicory root (8.40) and garlic (7.51 g/100 g).",
       "cannot": "Full 73-food table is behind publisher paywall (abstract names only the high clusters); covers fresh fruits and vegetables only — does not assay wine, beverages or pulses."
-    },
-    {
-      "citation": "Jung J.Y. et al. (2011). Metagenomic analysis of kimchi, a traditional Korean fermented food — heterotrophic lactic acid fermentation dominated by Leuconostoc, Lactobacillus and Weissella, confirmed by detection of mannitol, lactate, acetate and ethanol as fermentation products. Applied and Environmental Microbiology 77(7), 2264–2274 (PMID 21317261).",
-      "axis": "fodmaps",
-      "status": "verified",
-      "cited_by_public_200_count": 1,
-      "depth": "abstract",
-      "scope": "per-food",
-      "enumerates": true,
-      "accessed": "PubMed abstract (PMID 21317261 / PMC3067442; Appl Environ Microbiol 77:7, 2264-2274)",
-      "recorded": "2026-12-07",
-      "carries": "29-day metagenomic analysis of traditional kimchi fermentation dominated by Leuconostoc, Lactobacillus and Weissella; SEED metabolic profiling showed heterotrophic lactic acid fermentation of carbohydrates, directly supported by detection of mannitol, lactate, acetate and ethanol as fermentation products.",
-      "cannot": "Abstract only (PMC3067442 XML carries no body text); does not report numeric g/100 g mannitol concentrations in finished kimchi."
-    },
-    {
-      "citation": "Jung K.W. & Myung S.-J. (2023). An Asian perspective on irritable bowel syndrome — identifies kimchi as a representative FODMAP-rich Korean side dish due to garlic, napa cabbage and onion, while reporting poor symptom correlation in a Korean cohort (n = 186 IBS vs 671 controls). Intestinal Research 21(2), 189–195 (PMC10169513).",
-      "axis": "fodmaps",
-      "status": "verified",
-      "cited_by_public_200_count": 1,
-      "depth": "full-text",
-      "scope": "per-food",
-      "enumerates": true,
-      "accessed": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10169513/ (NCBI PMC XML; Intest Res 21:2, 189-195)",
-      "recorded": "2026-12-07",
-      "carries": "Full-text clinical review read via PMC XML identifying kimchi as a representative FODMAP-rich traditional Korean side dish containing garlic, napa cabbage and onion, while noting a Korean cross-sectional study (n = 186 IBS vs 671 controls) found poor correlation between kimchi consumption and IBS symptom triggers.",
-      "cannot": "Clinical review; publishes no original mg/100 g fructan assay of kimchi."
     },
     {
       "citation": "Kabbas Junior T., de Moura C., Cruz T.M. & Marques M.B. (2023). Optimization of the green chemistry-like extraction of phenolic compounds from grape (Vitis labrusca L.) and blackberry (Rubus fruticosus L.) seeds — Table 7 HPLC quantifies salicylic acid at 0.2 ± 0.0 mg/100 g in lyophilized blackberry seed extract vs non-detectable in grape seed extract. Plants 12(14), 2618 (PMC10386244).",
@@ -1851,6 +1839,19 @@
       "cannot": "Samples are traditional Chinese dry-cured/smoked bacon (Larou); wet-cured Western supermarket bacon may differ substantially depending on curing time and storage."
     },
     {
+      "citation": "Timm D.A. et al. (2010). Wheat dextrin, psyllium and inulin produce distinct fermentation patterns, gas volumes and short-chain fatty acid profiles in vitro — inulin produced significantly more hydrogen and total gas than wheat dextrin. Journal of Medicinal Food 13(4), 961–966.",
+      "axis": "fodmaps",
+      "status": "verified",
+      "cited_by_public_200_count": 1,
+      "depth": "abstract",
+      "scope": "per-food",
+      "enumerates": true,
+      "accessed": "PubMed abstract (PMID 20482283; J Med Food 13:4, 961-966)",
+      "recorded": "2026-09-24",
+      "carries": "Three fibre supplements compared in an in vitro colonic fermentation model at 0, 4, 8, 12 and 24 hours, named by retail brand: wheat dextrin (Benefiber), psyllium (Metamucil) and inulin (Fiber Sure). Gas production: 'Inulin produced significantly more hydrogen and total gas.' Wheat dextrin and inulin both lowered pH significantly more than psyllium by 24 h. All three reached similar total SCFA at 24 h, but the rate differed - psyllium's production fell away from 12 to 24 h while wheat dextrin's and inulin's stayed higher. Wheat dextrin is fermented (ruling out NONE) yet produces less gas than inulin (ruling out HIGH).",
+      "cannot": "In vitro fermentation of three purified fibre supplements, not whole foods or human trials, so it provides no symptom score, dose or tolerance threshold ('may affect tolerance in vivo' is as far as the companion paper goes). It measures a purified supplement brand rather than dextrin as a food additive, and says nothing about botanical sources other than wheat (maize, potato or tapioca dextrin are outside its scope). Nothing on gluten, amines, salicylate or trace metals."
+    },
+    {
       "citation": "Tsiasioti A. & Tzanavaras P.D. (2022). Simple and reliable determination of the histamine content of selected Greek vegetables and related products in the frame of 'low histamine diet' — fresh spinach 30.2 mg/kg and frozen spinach 17.9–33.7 mg/kg by cation-exchange chromatography. Foods 11(20), 3234 (PMC9601828).",
       "axis": "histamine",
       "status": "verified",
@@ -1914,18 +1915,6 @@
       "cannot": "Original analytical Table 5 assays faba bean dry-fractionated vs isoelectric protein ingredients; the lupin GOS figure (up to 10% dry matter) is contextual literature background cited in the paper."
     },
     {
-      "citation": "Yao C.K. et al. (2014). Dietary sorbitol and mannitol: food content and absorption patterns. Journal of Human Nutrition and Dietetics.",
-      "axis": "fodmaps",
-      "status": "verified",
-      "cited_by_public_200_count": 1,
-      "depth": "abstract",
-      "scope": "mechanism",
-      "accessed": "PubMed abstract (PMID 23909813)",
-      "recorded": "2026-08-26",
-      "carries": "Randomised, double-blinded, placebo-controlled challenge with 10 g of sorbitol, mannitol or glucose in 21 healthy people and 20 with IBS. Only 33 per cent of healthy participants and 40 per cent of the IBS group absorbed sorbitol completely. Mannitol showed the opposite pattern: 80 per cent of the IBS group absorbed it completely vs 43 per cent of healthy controls (P = 0.02). Breath hydrogen was reduced in IBS after both polyols. Qualitatively notes sorbitol in certain fruits and sugar-free gum, and mannitol higher in certain vegetables.",
-      "cannot": "Food composition tables are in the full paper rather than the abstract, which gives no per-food polyol figure. The challenge is 10 g of isolated polyol in 41 subjects, not a whole-food serving. Measures absorption and symptoms only - nothing on histamine, fructose or fructan."
-    },
-    {
       "citation": "Zeiner M. & Juranović Cindrić I. (2018). Harmful elements (incl. nickel) in wild berries and fruits — lingonberries, blueberries and rose hips from an unpolluted area of Croatia. Toxics 6(2), 31.",
       "axis": "nickel",
       "status": "verified",
@@ -1962,6 +1951,18 @@
       "recorded": "2026-12-08",
       "carries": "Full-text open-access meat-science study read via PMC XML demonstrating sorbitol-mediated curing in pork loin ham: sorbitol acts as a multi-hydroxyl humectant binding muscle proteins, immobilizing free water, and lowering water activity and salt requirements during curing and ripening.",
       "cannot": "Experimental pork loin ham curing study; does not survey sorbitol prevalence across retail supermarket bacon brands."
+    },
+    {
+      "citation": "Zuberbier T. et al. (2022). The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis and management of urticaria. Allergy 77, 734–766. The work every additive note on this axis actually leans on: it records that pseudoallergic, non-IgE reactions to naturally occurring food ingredients — and in some cases to additives — have been observed in some patients, and that the pseudoallergen-free and low-histamine diets built on that remain “controversial and as yet unproven in well-designed double-blinded placebo-controlled studies”.",
+      "axis": "histamine",
+      "status": "verified",
+      "cited_by_public_200_count": 1,
+      "depth": "full-text",
+      "scope": "mechanism",
+      "accessed": "https://www.guidelines.edf.one/uploads/attachments/cl263w4y200oilajn3li6nqa1-urticaria-2021-gl.pdf",
+      "recorded": "2026-08-21",
+      "carries": "33 pages read in full. Pseudoallergic non-IgE reactions to naturally occurring food ingredients and in some cases to food additives have been observed in some CSU patients; the pseudoallergen-free and low-histamine diets are 'controversial and as yet unproven in well-designed double-blinded placebo-controlled studies'; Table 11 lists the pseudoallergen-free diet under 'evidence from publications is low'; diagnostic diets 3-4 weeks and never delaying treatment.",
+      "cannot": "The terms 'liberator' and 'azo' do not appear anywhere in the 33-page guideline, and no individual food colour is named. It cannot support a histamine-release mechanism or claims about any specific additive."
     },
     {
       "citation": "İzol E., Beltekin B., Turhan M. & Karakoç Ş. (2026). Comprehensive exploration of three pistachio varieties: antidiabetic, anticholinergic, antioxidant properties, phytochemical profile by LC-MS/MS, and molecular docking — Table 1 screens 53 phytochemicals across Halebi, Tekin and Uzun pistachio varieties and detects no free salicylic acid in any of the three. Food Science & Nutrition 14, e71656 (PMC13093297).",

@@ -1,7 +1,7 @@
 {
   "title": "IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)",
   "upload_type": "dataset",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publication_date": "2026-12-08",
   "license": "cc-by-nc-4.0",
   "access_right": "open",
@@ -45,6 +45,6 @@
       "resource_type": "other"
     }
   ],
-  "description": "<p>A source-audited, multilingual (<strong>EN / FR / ES / DE</strong>) scientific reference dataset covering <strong>200 common foods</strong> across <strong>12 dietary intolerance axes</strong> (<strong>2,400 food-axis ratings</strong>), published by <a href=\"https://arynass.com\">Arynass</a> (France, SIREN 991371543) to power <a href=\"https://intolerancechecker.com\">IntoleranceChecker</a> and the <strong>Yllo</strong> mobile app.</p><p><strong>Key verification metrics (v1.0.0):</strong> 362/367 (98.6%) of HIGH and MODERATE warnings carry explicit primary/regulatory citations (100% across all 11 non-Salicylate axes); 158/168 cited references directly verified (46 full-text, 9 national datasets, 7 EU regulations, 85 verbatim abstracts, 11 partial); 319 audited per-food-axis reviews with complete SHA-256 provenance manifest.</p><p><strong>Interactive web version:</strong> <a href=\"https://intolerancechecker.com\">https://intolerancechecker.com</a></p>",
+  "description": "<p>A source-audited, multilingual (<strong>EN / FR / ES / DE</strong>) scientific reference dataset covering <strong>200 common foods</strong> across <strong>12 dietary intolerance axes</strong> (<strong>2,400 food-axis ratings</strong>), published by <a href=\"https://arynass.com\">Arynass</a> (France, SIREN 991371543) to power <a href=\"https://intolerancechecker.com\">IntoleranceChecker</a> and the <strong>Yllo</strong> mobile app.</p><p><strong>Key verification metrics (v1.0.1):</strong> 362/367 (98.6%) of HIGH and MODERATE warnings carry explicit primary/regulatory citations (100% across all 11 non-Salicylate axes); 158/168 cited references directly verified (47 full-text, 7 national datasets, 7 EU regulations, 86 verbatim abstracts, 11 partial); 205 audited per-food-axis reviews with complete SHA-256 provenance manifest.</p><p><strong>Interactive web version:</strong> <a href=\"https://intolerancechecker.com\">https://intolerancechecker.com</a></p>",
   "notes": "Published by Arynass (https://arynass.com, official French company registry: https://www.societe.com/societe/arynass-991371543.html). Interactive reference portal: https://intolerancechecker.com. Mobile application: Yllo. Scientific and educational use only; not medical advice."
 }

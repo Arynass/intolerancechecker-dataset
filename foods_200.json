@@ -1,8 +1,8 @@
 {
   "title": "IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "release_date": "2026-12-08",
-  "doi": "10.5281/zenodo.24972343",
+  "doi": "10.5281/zenodo.24972342",
   "concept_doi": "10.5281/zenodo.24972342",
   "license": "CC-BY-NC-4.0",
   "publisher": "Arynass",

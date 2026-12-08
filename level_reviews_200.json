@@ -1,8 +1,8 @@
 {
   "title": "IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "release_date": "2026-12-08",
-  "doi": "10.5281/zenodo.24972343",
+  "doi": "10.5281/zenodo.24972342",
   "concept_doi": "10.5281/zenodo.24972342",
   "license": "CC-BY-NC-4.0",
   "publisher": "Arynass",
@@ -11,32 +11,21 @@
   "app": "Yllo",
   "description": "Per-(food, axis) primary-source verification record for the 200 public foods (status: verified or needs-source).",
   "summary": {
-    "total_reviews": 319,
-    "verified": 300,
-    "needs_source": 19
+    "total_reviews": 205,
+    "verified": 184,
+    "needs_source": 21
   },
   "reviews": [
-    {
-      "food_id": 427,
-      "slug": "agave-syrup",
-      "food": "agave syrup",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'agave nectar, agave syrup' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
     {
       "food_id": 366,
       "slug": "almond",
       "food": "almond",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
+      "axis": "FODMAPs",
       "level": "LOW",
       "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'almond' 1, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
+      "recorded": "2026-12-08",
+      "source": "Fedewa A. & Rao S.S.C. (2014); Fanelli N.S. et al. (2023)",
+      "note": "Peer-reviewed FODMAP review Fedewa & Rao (2014, PMC3934501 Table 2: small amounts of almonds allowed) and Fanelli et al. (2023, PMC10164479)."
     },
     {
       "food_id": 366,
@@ -89,20 +78,9 @@
       "axis": "FODMAPs",
       "level": "NONE",
       "status": "verified",
-      "recorded": "2026-08-21",
-      "source": "Monash University FODMAP tables; Muir J et al., J Agric Food Chem 57 (2009)",
-      "note": "No lactose settles milk's question, not the plant's; an almond brings little and its oligosaccharides stay in the strained pulp. Its oxalate is the axis that matters on this food."
-    },
-    {
-      "food_id": 7,
-      "slug": "apple",
-      "food": "apple",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'apple' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
+      "recorded": "2026-12-08",
+      "source": "Fedewa A. & Rao S.S.C. (2014); Tuck C. et al. (2018)",
+      "note": "Peer-reviewed Fedewa & Rao (2014, PMC3934501 Table 1: plain almond milk without added HFCS allowed) and Tuck et al. (2018)."
     },
     {
       "food_id": 7,
@@ -163,45 +141,12 @@
       "food_id": 425,
       "slug": "apple-cider-vinegar",
       "food": "apple cider vinegar",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'vinegar: apple vinegar' 1 H ?, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 425,
-      "slug": "apple-cider-vinegar",
-      "food": "apple cider vinegar",
       "axis": "Sorbitol",
       "level": "NONE",
       "status": "verified",
       "recorded": "2026-08-21",
       "source": "Muir J et al., J Agric Food Chem 55 (2007) and 57 (2009); Ordonez J et al., Food Chem 2013",
       "note": "Yeast metabolises sorbitol along with everything else fermentable."
-    },
-    {
-      "food_id": 4,
-      "slug": "artichoke",
-      "food": "artichoke",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'artichoke' 0, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 119,
-      "slug": "aubergine",
-      "food": "aubergine",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'aubergine' 2 H ? ? ?, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 119,
@@ -213,17 +158,6 @@
       "recorded": "2026-10-27",
       "source": "Malakar S. et al. (2017), J Food Compos Anal 57: 31-39, Table 1 (full text)",
       "note": "Malakar et al. (2017) Table 1a (current study): 7.86 mg/kg. Placed by the salicylate band convention (not detected: NONE; ~2-18 mg/kg: LOW; 18-30 mg/kg: MODERATE; >30 mg/kg: HIGH)."
-    },
-    {
-      "food_id": 9,
-      "slug": "avocado",
-      "food": "avocado",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'avocado' 2 H L, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 9,
@@ -246,17 +180,6 @@
       "recorded": "2026-12-08",
       "source": "Zhou Y. et al. (2023), Food Chem X 17: 100543 (PMC9943751); Norwegian Food Composition Database (03.090, 03.509); Livsmedelsverket (1003, 1004)",
       "note": "Plain pork bacon carries virtually zero intrinsic sugars (0.0-0.2 g/100 g in Matvaretabellen 03.090/03.509 and Livsmedelsverket 1003/1004), while Zhou et al. (2023, PMC9943751) documents sorbitol's technological use as a water-binding humectant reducing water activity and salt in cured pork products; label verification governs exposure."
-    },
-    {
-      "food_id": 913,
-      "slug": "balsamic-vinegar",
-      "food": "balsamic vinegar",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'vinegar: balsamic vinegar' 3 H ?, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 10,
@@ -317,17 +240,6 @@
       "food_id": 369,
       "slug": "barley",
       "food": "barley",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'barley' 1, a band outside NONE. Moved up to LOW, the bottom of the band - the smallest move the source allows."
-    },
-    {
-      "food_id": 369,
-      "slug": "barley",
-      "food": "barley",
       "axis": "Oligosaccharides",
       "level": "HIGH",
       "status": "verified",
@@ -347,28 +259,6 @@
       "note": "NONE asserts the grain carries no oxalate. Israr measured wheat, barley and oat bran together: total 33-199 mg/100 g, soluble 14-79, with the oat bran the highest soluble of the study at 79. This database already had rolled oats and oat fibre at LOW, so NONE for the grain contradicted its own rows. LOW and not higher because what was measured is the bran, a fraction, and the abstract gives ranges across the set rather than a value per grain."
     },
     {
-      "food_id": 168,
-      "slug": "beef",
-      "food": "beef",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), sections 'Meat', 'Fish' and 'Seafood'",
-      "note": "SIGHI reads 'beef (fresh)' 0 H!, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 20,
-      "slug": "beetroot",
-      "food": "beetroot",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'beetroot' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 20,
       "slug": "beetroot",
       "food": "beetroot",
@@ -378,17 +268,6 @@
       "recorded": "2026-12-07",
       "source": "Malakar S. et al. (2017), J Food Compos Anal 57: 31-39, Table 1a & Table 2a - full-text PDF",
       "note": "Directly verified in Malakar et al. (2017) Abstract (p. 31), Table 1a (p. 33) & Table 2a (p. 37): fresh beetroot measured 26.93 mg/kg total salicylic acid (highest fresh vegetable concentration in study; 1.10 mg per 41 g serve). Kept at HIGH as borderline to the 30 mg/kg threshold per prior project policy."
-    },
-    {
-      "food_id": 21,
-      "slug": "bell-pepper",
-      "food": "bell pepper",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'bell pepper (sweet)' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 74,
@@ -405,34 +284,12 @@
       "food_id": 74,
       "slug": "blackberry",
       "food": "blackberry",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'blackberry' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 74,
-      "slug": "blackberry",
-      "food": "blackberry",
       "axis": "Sorbitol",
       "level": "HIGH",
       "status": "needs-source",
       "recorded": "2026-12-07",
       "source": "Liljebo T. et al. (2020), BMC Nutr 6: 47 (PMC7499970, Supp Table 6, relaying Muir 2009); Lee J. (2015), Food Chem 174: 240-244 (PMID 25053101)",
       "note": "Direct primary-literature divergence documented transparently: Liljebo et al. (2020, PMC7499970 Supp Table 6, relaying Muir et al. 2009 HPLC-ELSD) reports 4.76 g/100 g sorbitol in fresh and frozen blackberry, whereas Lee (2015, PMID 25053101) found ND sorbitol in 73 of 74 mostly North American blackberry samples and only 1 outlier at 4.8 g/100 g. Cautious HIGH rating retained."
-    },
-    {
-      "food_id": 76,
-      "slug": "blueberry",
-      "food": "blueberry",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'blueberries' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 76,
@@ -446,37 +303,15 @@
       "note": "Malakar et al. (2017) Table 1b (current study): 9.12 mg/kg. Placed by the salicylate band convention (not detected: NONE; ~2-18 mg/kg: LOW; 18-30 mg/kg: MODERATE; >30 mg/kg: HIGH)."
     },
     {
-      "food_id": 2,
-      "slug": "broccoli",
-      "food": "broccoli",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'broccoli' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 374,
       "slug": "buckwheat",
       "food": "buckwheat",
       "axis": "Histamine (+liberators / DAO inhibitors)",
       "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'buckwheat' 2 ? ?, a band outside LOW. Moved up to MODERATE, the bottom of the band - the smallest move the source allows."
-    },
-    {
-      "food_id": 467,
-      "slug": "butter",
-      "food": "butter",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads '0 butter: sweet cream butter' and '1 H A butter: cultured butter, mildly soured butter'. One generic row covers both and takes the cautious one, as gouda does for its old grade."
+      "status": "needs-source",
+      "recorded": "2026-12-08",
+      "source": "Sanchez-Perez S. et al. (2021); Maintz L. & Novak N. (2007)",
+      "note": "Cited Sanchez-Perez et al. (2021, PMC8143338) on low consensus for unfermented plant staples. Cautious MODERATE retained as needs-source pending direct buckwheat biogenic-amine assay."
     },
     {
       "food_id": 467,
@@ -493,34 +328,12 @@
       "food_id": 116,
       "slug": "cabbage",
       "food": "cabbage",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'cabbage, green or white' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 116,
-      "slug": "cabbage",
-      "food": "cabbage",
       "axis": "Salicylate",
       "level": "LOW",
       "status": "verified",
       "recorded": "2026-08-21",
       "source": "Malakar S, Gibson PR, Barrett JS & Muir JG, J Food Compos Anal 57 (2017), 31-39 (full text, Tables 2a/2b/2c)",
       "note": "Measured at 2.6 mg/kg. A 94 g serving provides 0.24 mg."
-    },
-    {
-      "food_id": 192,
-      "slug": "camembert",
-      "food": "camembert",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'Camembert' 2 H A, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 77,
@@ -545,48 +358,15 @@
       "note": "Malakar et al. (2017) Table 1b (current study): 5.02 mg/kg. Placed by the salicylate band convention (not detected: NONE; ~2-18 mg/kg: LOW; 18-30 mg/kg: MODERATE; >30 mg/kg: HIGH)."
     },
     {
-      "food_id": 497,
-      "slug": "caramel-coloring",
-      "food": "Caramel coloring",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'caramel color, caramel coloring, E150' 0: the band of NONE-LOW is outside MODERATE. Moved down to LOW, the top of the band - the smallest move the source allows."
-    },
-    {
-      "food_id": 292,
-      "slug": "carrageenan",
-      "food": "carrageenan",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'carrageenan, processed seaweed, E407, E407a' 2 L: the band of MODERATE-HIGH is outside NONE. Moved up to MODERATE, the bottom of the band - the smallest move the source allows."
-    },
-    {
-      "food_id": 26,
-      "slug": "carrot",
-      "food": "carrot",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'carrot' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 378,
       "slug": "cashew-nuts",
       "food": "cashew nuts",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
+      "axis": "FODMAPs",
+      "level": "HIGH",
       "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'cashews, cashew nut' 1 A L, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
+      "recorded": "2026-12-08",
+      "source": "Fanelli N.S. et al. (2023); Tuck C. et al. (2018)",
+      "note": "Peer-reviewed HPLC data Fanelli et al. (2023, PMC10164479 Table 5: cashew nut meal 0.90% raffinose + 0.28% stachyose on 88% DM basis) and Tuck et al. (2018)."
     },
     {
       "food_id": 378,
@@ -625,34 +405,12 @@
       "food_id": 33,
       "slug": "cauliflower",
       "food": "cauliflower",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'cauliflower' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 33,
-      "slug": "cauliflower",
-      "food": "cauliflower",
       "axis": "Salicylate",
       "level": "LOW",
       "status": "verified",
       "recorded": "2026-08-21",
       "source": "Malakar S, Gibson PR, Barrett JS & Muir JG, J Food Compos Anal 57 (2017), 31-39 (full text, Tables 2a/2b/2c)",
       "note": "Measured at 5.9 mg/kg, within 0.1 mg/kg of cucumber (5.8 mg/kg), which is already rated LOW."
-    },
-    {
-      "food_id": 193,
-      "slug": "cheddar",
-      "food": "cheddar",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'cheddar cheese' 2 H A, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 78,
@@ -664,17 +422,6 @@
       "recorded": "2026-08-27",
       "source": "Ma C. et al., Food Chem 145 (2014) 784-788 (PMID 24128545), abstract",
       "note": "Previously NONE for a fruit in which fructose is measured: Ma et al. found fructose in all four fruits studied (5.79 to 104.01 mg/g). Cherry is already rated HIGH for sorbitol, making zero fructose especially untenable. Placed at LOW pending per-fruit figures."
-    },
-    {
-      "food_id": 78,
-      "slug": "cherry",
-      "food": "cherry",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'cherry' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 78,
@@ -697,28 +444,6 @@
       "recorded": "2026-08-27",
       "source": "Ma C. et al., Food Chem 145 (2014) 784-788 (PMID 24128545), abstract",
       "note": "NONE confirmed by direct measurement: Ma et al. quantified sucrose in peach, apple and watermelon, but not in cherry, whose sugars are fructose and glucose."
-    },
-    {
-      "food_id": 173,
-      "slug": "chicken",
-      "food": "chicken",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), sections 'Meat', 'Fish' and 'Seafood'",
-      "note": "SIGHI reads 'chicken' 0 H!: well tolerated when fresh, H! for rapid formation, within the band of NONE."
-    },
-    {
-      "food_id": 31,
-      "slug": "chickpea",
-      "food": "chickpea",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29); Shalaby A.R., Nahrung 44:1 (2000) 23-27",
-      "note": "Shalaby reports a pattern (cooking transfers amines into the cooking water) without a mg figure; SIGHI rates 'chickpeas' 2 with no question mark. Placed at MODERATE (the bottom of that band), retaining Shalaby's recommendation to boil and drain. Earlier examination (2026-08-26): NONE asserted chickpea carries no histamine, whereas Shalaby measured it by name and found ungerminated seeds of broad bean, chickpea and lupine contained every amine tested, with histamine showing a gradual increase in chickpea through germination (the only one of the three where it rose steadily rather than fluctuating). Previously held at LOW because cooking moved amines into the water and broad bean sat at LOW."
     },
     {
       "food_id": 31,
@@ -757,17 +482,6 @@
       "food_id": 436,
       "slug": "cinnamon",
       "food": "cinnamon",
-      "axis": "Histamine",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-08-22",
-      "source": "SIGHI food-compatibility list, edition 2024-08-29",
-      "note": "SIGHI rates “cinnamon” 0 of 3 - compatible, no symptoms expected at usual intake - and marks no liberator letter. No dose argument holds the extra notch; the note's own point is that the culinary quantity is small."
-    },
-    {
-      "food_id": 436,
-      "slug": "cinnamon",
-      "food": "cinnamon",
       "axis": "Nickel",
       "level": "NONE",
       "status": "verified",
@@ -785,17 +499,6 @@
       "recorded": "2026-08-26",
       "source": "Ghosh Das S. & Savage G.P., J Food Compos Anal 25 (2012)",
       "note": "Previously NONE despite appearing among Ghosh Das's ten spices with measured oxalate solubility (6% soluble, versus 91% for turmeric). A spice whose soluble oxalate fraction was measured necessarily contains oxalate. Because total oxalate is not reported in the consulted source, LOW is the cautious rating and the missing total figure is noted."
-    },
-    {
-      "food_id": 480,
-      "slug": "cocoa-powder",
-      "food": "cocoa powder",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'cocoa, cocoa powder (chocolate, etc.)' 2 A L, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 480,
@@ -834,17 +537,6 @@
       "food_id": 382,
       "slug": "coconut",
       "food": "coconut",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'coconut, coconut shavings, coconut milk, coconut water' 1, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 382,
-      "slug": "coconut",
-      "food": "coconut",
       "axis": "Nickel",
       "level": "HIGH",
       "status": "verified",
@@ -870,20 +562,9 @@
       "axis": "FODMAPs",
       "level": "LOW",
       "status": "verified",
-      "recorded": "2026-08-21",
-      "source": "Monash University FODMAP tables; Muir J et al., J Agric Food Chem 57 (2009)",
-      "note": "Monash gives coconut milk a serve limit rather than an exemption, with sorbitol as the limiting sugar. Tinned and carton coconut milk also share one row and are not one product."
-    },
-    {
-      "food_id": 333,
-      "slug": "coconut-milk",
-      "food": "Coconut Milk",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'coconut, coconut shavings, coconut milk, coconut water' 1, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
+      "recorded": "2026-12-08",
+      "source": "Tuck C. et al. (2018); Yao C.K. et al. (2014)",
+      "note": "Peer-reviewed Tuck et al. (2018: tinned coconut milk 0.24 g total FODMAP/serve, classified low) and Yao et al. (2014)."
     },
     {
       "food_id": 333,
@@ -892,20 +573,9 @@
       "axis": "Sorbitol",
       "level": "LOW",
       "status": "verified",
-      "recorded": "2026-10-03",
-      "source": "Monash University — FODMAP composition tables and app (Department of Gastroenterology, Central Clinical School).",
-      "note": "Monash University states that coconut milk is low FODMAP at three-quarters of a cup, with sorbitol as the limiting sugar. Because sorbitol limits the serve size, it is necessarily present, contradicting NONE and risking under-warning sorbitol-sensitive individuals. Revised to LOW (rather than MODERATE) because Monash classifies the standard serving as low, while noting that a per-serve threshold is not a concentration figure."
-    },
-    {
-      "food_id": 471,
-      "slug": "coconut-oil",
-      "food": "coconut oil",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'coconut fat, coconut oil, copra oil' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
+      "recorded": "2026-12-08",
+      "source": "Tuck C. et al. (2018); Yao C.K. et al. (2014)",
+      "note": "Peer-reviewed Tuck et al. (2018: 0.24 g total FODMAP/serve in tinned coconut milk) and Yao et al. (2014)."
     },
     {
       "food_id": 471,
@@ -933,34 +603,12 @@
       "food_id": 334,
       "slug": "coconut-water",
       "food": "coconut water",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'coconut, coconut shavings, coconut milk, coconut water' 1, a band outside NONE. Moved up to LOW, the bottom of the band - the smallest move the source allows."
-    },
-    {
-      "food_id": 334,
-      "slug": "coconut-water",
-      "food": "coconut water",
       "axis": "Nickel",
       "level": "LOW",
       "status": "verified",
       "recorded": "2026-12-08",
       "source": "Jorhem L. et al. (2017)",
       "note": "Downgraded from HIGH to LOW. Previous HIGH note erroneously cited Ahmed M. et al. (2024), whose actual paper assays coconut milk rather than coconut water. Official Swedish Food Agency report 28/2017 (Jorhem et al. 2017, Table 12 row 439) measures retail coconut water at 0.045 mg/kg Ni (about 11 ug per 250 mL glass), alongside low-nickel almond drink (<0.033 mg/kg) and far below oat (0.12-0.17 mg/kg) and soy (0.17-0.52 mg/kg) beverages."
-    },
-    {
-      "food_id": 338,
-      "slug": "coffee",
-      "food": "coffee",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'coffee' 1, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 338,
@@ -983,17 +631,6 @@
       "recorded": "2026-12-07",
       "source": "Varney J. et al. (2017), J Gastroenterol Hepatol 32 Suppl 1: 53-61 (PMID 28244665); Liljebo T. et al. (2020), BMC Nutr 6: 47 (PMC7499970, Supp Table 1)",
       "note": "Varney et al. (2017, PMID 28244665) documents that US high-fructose corn syrup use raises excess-fructose FODMAP levels in processed foods, while Liljebo et al. (2020, PMC7499970 Supp Table 1) measures European sucrose-sweetened cola at 3.4 g fructose, 3.5 g glucose and 0 g excess fructose per 100 g. High rating retained cautiously for HFCS formulations and polyol-sweetened diet variants, with regional distinction explained."
-    },
-    {
-      "food_id": 340,
-      "slug": "cola",
-      "food": "cola",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'Coca-Cola' 2; 'soda' 1, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 340,
@@ -1040,17 +677,6 @@
       "note": "Siener et al. (2006) list couscous alongside bulgur and pasta (\"whole grain products of T. durum (couscous, bulgur, pasta) comparably high\"), making NONE untenable. Held at LOW rather than higher because retail couscous is typically made from refined semolina with most of the oxalate-rich bran removed, and Siener does not separate refined from whole-grain grades. Direct oxalate measurement of refined couscous is needed."
     },
     {
-      "food_id": 194,
-      "slug": "cream-cheese",
-      "food": "cream cheese",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'cream cheeses (means: very young cheeses), plain, without additives' 0: well tolerated, within the band of NONE."
-    },
-    {
       "food_id": 549,
       "slug": "dark-chocolate",
       "food": "Dark chocolate",
@@ -1076,34 +702,12 @@
       "food_id": 81,
       "slug": "date",
       "food": "date",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'dates (dried, desiccated)' 0, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 81,
-      "slug": "date",
-      "food": "date",
       "axis": "Salicylate",
       "level": "HIGH",
       "status": "verified",
       "recorded": "2026-12-07",
       "source": "Malakar S. et al. (2017), J Food Compos Anal 57: 31-39, Table 1b & Table 2b - full-text PDF",
       "note": "Directly verified in Malakar et al. (2017) Table 1b (p. 34) & Table 2b (p. 37): dry dates measured 36.90 mg/kg total salicylic acid and 3.54 mg per 96 g serve (highest fruit concentration and per-serve fruit load in study), squarely in the >30 mg/kg HIGH band."
-    },
-    {
-      "food_id": 634,
-      "slug": "dragon-fruit",
-      "food": "Dragon fruit",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'dragon fruit, pitaya, pitahaya' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 622,
@@ -1117,17 +721,6 @@
       "note": "Reviewed because an earlier note misattributed edamame to Prichard, which did not measure it. Jiang et al. compared 54 edamame lines against mature soybeans of the same lines and found mature beans had the highest stachyose content (soy's dominant galacto-oligosaccharide), ahead of dried-in-pod and shelled edamame. Harvested immature and eaten by the pod, edamame sits below mature dry soybean (rated HIGH), supporting MODERATE. The abstract reports relative ordering rather than absolute stachyose concentrations."
     },
     {
-      "food_id": 481,
-      "slug": "egg",
-      "food": "egg",
-      "axis": "Histamine",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-08-21",
-      "source": "Internal contradiction; SIGHI food-compatibility list for the white as a liberator",
-      "note": "Egg white is MODERATE and egg yolk LOW in this same database. A whole egg is both of them, so it cannot be NONE."
-    },
-    {
       "food_id": 197,
       "slug": "emmental",
       "food": "emmental",
@@ -1137,17 +730,6 @@
       "recorded": "2026-08-27",
       "source": "Portnoi P.A. & MacDonald A. (2009), lactose and galactose of cheese",
       "note": "NONE confirmed by direct measurement rather than absence of data: across 109 samples of 12 cheese varieties, Portnoi & MacDonald found neither lactose nor galactose detectable in Emmental."
-    },
-    {
-      "food_id": 120,
-      "slug": "endive",
-      "food": "endive",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'endive (Cichorium endivia)' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 120,
@@ -1183,17 +765,6 @@
       "note": "LOW confirmed by controlled clinical trial rather than absorption biochemistry alone: in Storey et al., 20 g and 35 g erythritol in solution produced no significant symptoms, 50 g produced only two, and erythritol was better tolerated than xylitol at every dose. Kept at LOW rather than NONE because 50 g still elicited mild symptoms."
     },
     {
-      "food_id": 199,
-      "slug": "feta",
-      "food": "feta",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads '1 H A feta cheese': the LOW-MODERATE band, MODERATE its top. The note already places feta below a bloomy-rind cheese, and SIGHI rates Camembert '2 H A'. None of the three sources the note cited publishes a feta figure."
-    },
-    {
       "food_id": 82,
       "slug": "fig",
       "food": "fig",
@@ -1205,39 +776,6 @@
       "note": "Primary analytical conflict with prior 'fructose-dominant' wording: Mascellani et al. (2021, PMC8471620 Table 1 qNMR) measured control ripe Dottato fresh figs at 242.68 mg/g D-fructose vs 240.92 mg/g D-glucose dry pulp (glucose/fructose 99.22%), and Liljebo et al. (2020, PMC7499970 Supp Table 2) measured dried figs at 26.5 g fructose vs 30.0 g glucose (0 g excess fructose). Total sugar density is high (USDA FDC 173021 raw figs 16.3 g/100 g); false 'fructose-dominant' claim removed and cautious HIGH retained pending multi-cultivar fresh excess-fructose assays."
     },
     {
-      "food_id": 82,
-      "slug": "fig",
-      "food": "fig",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'figs (fresh or dried)' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 389,
-      "slug": "flax-seed",
-      "food": "flax seed",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'flax seeds' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 200,
-      "slug": "fontina",
-      "food": "fontina",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'fontina cheese' 2 H A, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 84,
       "slug": "galia-melon",
       "food": "galia melon",
@@ -1247,17 +785,6 @@
       "recorded": "2026-09-23",
       "source": "Muir J. et al., J Agric Food Chem 55 (2007) 6619-6627",
       "note": "The Muir (2007) abstract reports fructans in four fruits at 0.21-0.46 g/100 g and names \"melon\" without specifying cultivar, contradicting NONE. Because cantaloupe, Galia and honeydew are cultivars of the same species (Cucumis melo, unlike watermelon, which belongs to another genus), a taxonomic basis supports a cautious LOW rating across C. melo cultivars. Remains needs-source until cultivar-specific full-text values become available."
-    },
-    {
-      "food_id": 124,
-      "slug": "garlic",
-      "food": "garlic",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'garlic' 1, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 124,
@@ -1285,34 +812,12 @@
       "food_id": 125,
       "slug": "ginger-root",
       "food": "ginger root",
-      "axis": "Histamine",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-08-22",
-      "source": "SIGHI food-compatibility list, edition 2024-08-29",
-      "note": "SIGHI rates “ginger” 1 of 3 and notes “Small amounts are well tolerated.”, which maps to LOW - where the level already sat. It marks no liberator letter, so the note's mechanism claim is the part left unsupported, not the rating."
-    },
-    {
-      "food_id": 125,
-      "slug": "ginger-root",
-      "food": "ginger root",
       "axis": "Salicylate",
       "level": "HIGH",
       "status": "verified",
       "recorded": "2026-10-27",
       "source": "Malakar S. et al. (2017), J Food Compos Anal 57: 31-39, Table 1 (full text)",
       "note": "Malakar et al. (2017) Table 1c (current study): 31.57 mg/kg. Placed by the salicylate band convention (not detected: NONE; ~2-18 mg/kg: LOW; 18-30 mg/kg: MODERATE; >30 mg/kg: HIGH)."
-    },
-    {
-      "food_id": 658,
-      "slug": "gluten-free-bread",
-      "food": "Gluten-free bread",
-      "axis": "FODMAPs",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-08-26",
-      "source": "Whelan K. et al., Int J Food Sci Nutr 62:5 (2011) 498-503 (for what it rules out; per-serve band itself is unsourced in consulted literature)",
-      "note": "The LOW band stands and its basis is stated explicitly. Whelan shows fructan content is not what makes gluten-free bread low (1.00 g/100 g, similar to wheat bread), so the LOW rating rests on per-serve finished-product testing (Monash University) rather than on starch content, which is unsupported in the consulted literature."
     },
     {
       "food_id": 658,
@@ -1348,28 +853,6 @@
       "note": "Confirmed LOW via Jorhem et al. (2017) Table 12 row 389 (chevre goat cheese 0.025 mg/kg Ni; row 388 Norwegian whey goat cheese 0.085 mg/kg) and removed unverified legacy 13.6 ug/kg goat-milk figure absent from the report."
     },
     {
-      "food_id": 202,
-      "slug": "goat-milk",
-      "food": "goat milk",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'goat's milk, goat milk' 0 ?: well tolerated, within the band of NONE."
-    },
-    {
-      "food_id": 204,
-      "slug": "gouda",
-      "food": "gouda",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads its two entries, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 88,
       "slug": "grape",
       "food": "grape",
@@ -1379,17 +862,6 @@
       "recorded": "2026-08-27",
       "source": "USDA FoodData Central; Muir J. et al., J Agric Food Chem 57 (2009) 554-565",
       "note": "NONE rests on glucose-fructose balance rather than absence of fructose: USDA FoodData Central reports 8.13 g fructose versus 7.20 g glucose per 100 g (a marginal excess), and grape is not among the fruits Muir (2009) identifies as carrying excess free fructose (apple, pear, mango, clingstone peach, watermelon). This axis measures excess free fructose, not total fructose."
-    },
-    {
-      "food_id": 88,
-      "slug": "grape",
-      "food": "grape",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'grapes' 0 ?, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 88,
@@ -1412,17 +884,6 @@
       "recorded": "2026-10-27",
       "source": "Malakar S. et al. (2017), J Food Compos Anal 57: 31-39, Table 1 (full text)",
       "note": "Malakar et al. (2017) Table 1b (current study): 8.31 mg/kg. Placed by the salicylate band convention (not detected: NONE; ~2-18 mg/kg: LOW; 18-30 mg/kg: MODERATE; >30 mg/kg: HIGH)."
-    },
-    {
-      "food_id": 218,
-      "slug": "grated-mozzarella",
-      "food": "grated mozzarella",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'Mozzarella cheese' 0, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 218,
@@ -1469,39 +930,6 @@
       "note": "NONE with no note, while black tea sits at LOW with one. Same leaf, Camellia sinensis, separated by oxidation, which does not remove oxalate. Nothing opened for this database tells the two apart, so it takes the level the other form already had."
     },
     {
-      "food_id": 294,
-      "slug": "guar-gum",
-      "food": "guar gum",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'E412, guar gum, guaran' 1 L, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 390,
-      "slug": "hazelnut",
-      "food": "hazelnut",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'hazelnut' 1 L, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 392,
-      "slug": "hemp-seed",
-      "food": "hemp seed",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'hemp seeds (Cannabis sativa)' 0, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 444,
       "slug": "honey",
       "food": "honey",
@@ -1511,17 +939,6 @@
       "recorded": "2026-12-07",
       "source": "Liljebo T. et al. (2020), BMC Nutr 6: 47 (PMC7499970, Additional file 1 Supp Table 2)",
       "note": "Liljebo et al. (2020, PMC7499970 Additional file 1 Supp Table 2) ranks honey #1 for fructose across 1,060 foods at 38.5 g fructose and 32.0 g glucose per 100 g (6.5 g/100 g excess fructose by chromatographic analysis)."
-    },
-    {
-      "food_id": 444,
-      "slug": "honey",
-      "food": "honey",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'honey' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 982,
@@ -1555,17 +972,6 @@
       "recorded": "2026-10-27",
       "source": "Estimated — no primary measurement available in consulted sources",
       "note": "Estimated from milk and cream: plain dairy ice cream contains no gluten (NO); added cones, biscuits or mix-ins are declared separately."
-    },
-    {
-      "food_id": 982,
-      "slug": "ice-cream",
-      "food": "ice cream",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "needs-source",
-      "recorded": "2026-10-27",
-      "source": "Estimated — no primary measurement available in consulted sources",
-      "note": "Estimated from cream (LOW); SIGHI has no dairy ice cream entry."
     },
     {
       "food_id": 982,
@@ -1656,28 +1062,6 @@
       "note": "Estimated from milk and cream: a fresh dairy base contains no oligosaccharides, polyols, nickel, oxalates or tyramine."
     },
     {
-      "food_id": 210,
-      "slug": "kefir",
-      "food": "kefir",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'kefir, keefir, kephir' 1 H A, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 924,
-      "slug": "kimchi",
-      "food": "kimchi",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'kimchi' 2, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 924,
       "slug": "kimchi",
       "food": "kimchi",
@@ -1714,17 +1098,6 @@
       "food_id": 85,
       "slug": "kiwi",
       "food": "kiwi",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'kiwi fruit' 2 ? L, a band outside LOW. Moved up to MODERATE, the bottom of the band - the smallest move the source allows."
-    },
-    {
-      "food_id": 85,
-      "slug": "kiwi",
-      "food": "kiwi",
       "axis": "Salicylate",
       "level": "LOW",
       "status": "verified",
@@ -1742,28 +1115,6 @@
       "recorded": "2026-10-03",
       "source": "Mikulic-Petkovsek M. et al. (2012). Composition of sugars, organic acids and total phenolics in 25 wild or cultivated berry species — glucose and fructose the dominant sugars, and sorbitol detected and quantified in chokeberry, rowanberry and eastern shadbush alone. Journal of Food Science 77(10), C1064–C1070.",
       "note": "Mikulic-Petkovsek et al. (2012) analysed 25 berry species plus kiwifruit and detected sorbitol in only three species (chokeberry, rowanberry and eastern shadbush). Kiwifruit had no detected sorbitol, confirming NONE by measurement rather than assumption (noting the study reports presence/absence across species rather than per-species figures for non-detects)."
-    },
-    {
-      "food_id": 215,
-      "slug": "lactose-free-milk",
-      "food": "lactose free milk",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads '1 H ? lactose-free milk' and 'milk, lactose-free', remarking it is sometimes slightly worse tolerated than regular milk, which it rates '0 ?'. NONE sat below that band."
-    },
-    {
-      "food_id": 132,
-      "slug": "leek",
-      "food": "leek",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'leek' 1 ?, a band outside NONE. Moved up to LOW, the bottom of the band - the smallest move the source allows."
     },
     {
       "food_id": 132,
@@ -1791,17 +1142,6 @@
       "food_id": 92,
       "slug": "lemon",
       "food": "lemon",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'lemon' 2 A L, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 92,
-      "slug": "lemon",
-      "food": "lemon",
       "axis": "Salicylate",
       "level": "LOW",
       "status": "verified",
@@ -1813,34 +1153,12 @@
       "food_id": 133,
       "slug": "lentils",
       "food": "lentils",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'lentils' 2, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 133,
-      "slug": "lentils",
-      "food": "lentils",
       "axis": "Oligosaccharides",
       "level": "HIGH",
       "status": "verified",
       "recorded": "2026-12-07",
       "source": "Njoumi S. et al. (2019), Int J Food Sci Nutr 70(5): 551-561 (PMID 30614326); Liljebo T. et al. (2020), BMC Nutr 6: 47 (PMC7499970, Supp Table 5)",
       "note": "Njoumi et al. (2019, PMID 30614326) documents stachyose-dominant alpha-GOS in lentils reduced 10% by soaking and further by cooking, and Liljebo et al. (2020, Supp Table 5) reports boiled red and green lentils at 0.46 g/100 g GOS."
-    },
-    {
-      "food_id": 93,
-      "slug": "lime",
-      "food": "lime",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'lime' 3 A L, a band outside MODERATE. Moved up to HIGH, the bottom of the band - the smallest move the source allows."
     },
     {
       "food_id": 417,
@@ -1857,17 +1175,6 @@
       "food_id": 113,
       "slug": "mandarin",
       "food": "mandarin",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'mandarin orange, mandarin, mandarine (Citrus reticulata)' 2, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 113,
-      "slug": "mandarin",
-      "food": "mandarin",
       "axis": "Salicylate",
       "level": "LOW",
       "status": "verified",
@@ -1879,34 +1186,12 @@
       "food_id": 95,
       "slug": "mango",
       "food": "mango",
-      "axis": "Histamine",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-08-22",
-      "source": "SIGHI food-compatibility list, edition 2024-08-29",
-      "note": "SIGHI rates “mango” 1 of 3 and notes “To be debated. Is often well tolerated.”, which maps to LOW - where the level already sat. It marks no liberator letter, so the note's mechanism claim is the part left unsupported, not the rating."
-    },
-    {
-      "food_id": 95,
-      "slug": "mango",
-      "food": "mango",
       "axis": "Salicylate",
       "level": "LOW",
       "status": "verified",
       "recorded": "2026-08-21",
       "source": "Malakar S, Gibson PR, Barrett JS & Muir JG, J Food Compos Anal 57 (2017), 31-39 (full text, Tables 2a/2b/2c)",
       "note": "Measured at 7.0 mg/kg, in the same range as strawberry and pineapple, which are rated above NONE."
-    },
-    {
-      "food_id": 446,
-      "slug": "maple-syrup",
-      "food": "maple syrup",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'maple syrup' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 211,
@@ -1923,34 +1208,12 @@
       "food_id": 211,
       "slug": "mascarpone",
       "food": "mascarpone",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'Mascarpone cheese' 0: well tolerated, within the band of NONE."
-    },
-    {
-      "food_id": 211,
-      "slug": "mascarpone",
-      "food": "mascarpone",
       "axis": "Lactose",
       "level": "MODERATE",
       "status": "verified",
       "recorded": "2026-12-08",
       "source": "Norwegian Food Composition Database (Matvaretabellen, 01.263); McCance & Widdowson (2015)",
       "note": "Norwegian Food Composition Database (Matvaretabellen 01.263) measures mascarpone at 4.3 g/100 g milk sugars (0.0 g added sugar), consistent with unfermented acid-set cream."
-    },
-    {
-      "food_id": 214,
-      "slug": "milk",
-      "food": "milk",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'milk, pasteurised' 0 ?: well tolerated, within the band of NONE."
     },
     {
       "food_id": 550,
@@ -1975,37 +1238,26 @@
       "note": "Lacorn & Hektor (2025, PMC11879208 Table 6) verifies certified reference chocolate confectionery LGC 7016 at 46.5 g/100 g sucrose (measured 46.05 g/100 g, n = 18), corroborated by Hu et al. (2025, PMID 40695758) measuring 30.0-48.0 g/100 g sucrose across 30 commercial chocolates."
     },
     {
-      "food_id": 303,
-      "slug": "monosodium-glutamate",
-      "food": "monosodium glutamate",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'E621, monosodium glutamate, glutamic acid monosodium salt' 2 L, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 217,
-      "slug": "mozzarella",
-      "food": "mozzarella",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'Mozzarella cheese' 0: well tolerated, within the band of NONE."
-    },
-    {
       "food_id": 137,
       "slug": "mushroom",
       "food": "mushroom",
       "axis": "Histamine (+liberators / DAO inhibitors)",
       "level": "MODERATE",
       "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'mushrooms, different types' 2, a band outside LOW. Moved up to MODERATE, the bottom of the band - the smallest move the source allows."
+      "recorded": "2026-12-08",
+      "source": "Sanchez-Perez S. et al. (2018); Comas-Baste O. et al. (2020)",
+      "note": "Open-access primary biogenic-amine data Sanchez-Perez et al. (2018, PMC6306728 Tables 1 & 4): fresh mushrooms histamine ND, putrescine 0.02-3.65 mg/kg (up to 156 mg/kg in European edible mushrooms), spermidine 9-155 mg/kg."
+    },
+    {
+      "food_id": 449,
+      "slug": "mustard",
+      "food": "mustard",
+      "axis": "FODMAPs",
+      "level": "LOW",
+      "status": "verified",
+      "recorded": "2026-12-08",
+      "source": "Chumpitazi B.P. et al. (2018); USDA FoodData Central",
+      "note": "Open-access analytical FODMAP assay Chumpitazi et al. (2018, PMC6063767: retail yellow mustard tested FODMAP-free) and USDA FoodData Central."
     },
     {
       "food_id": 449,
@@ -2025,9 +1277,9 @@
       "axis": "Histamine (+liberators / DAO inhibitors)",
       "level": "MODERATE",
       "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "Resolves the earlier needs-source status: SIGHI rates both the seed and the prepared condiment ('2 L mustard, mustard seeds, mustardseed powder' and '2 H L mustard'), placing it at MODERATE (the bottom of that band). Earlier examination (2026-10-01): the mustard entry combines three forms (mustard, mustard seeds, mustard powder) whose ratings reflected prepared mustard (ground seed with vinegar or white wine, and sometimes sugar and flour), whereas the seed alone lacks vinegar and wine. Previously held at LOW as a cautious rating pending seed-specific data."
+      "recorded": "2026-12-08",
+      "source": "Ordonez J.L. et al. (2013); Sanchez-Perez S. et al. (2021)",
+      "note": "Ordonez et al. (2013: commercial vinegars 23-1,445 ug/L total biogenic amines, wine vinegars highest) and Sanchez-Perez et al. (2021, PMC8143338)."
     },
     {
       "food_id": 449,
@@ -2099,17 +1351,6 @@
       "food_id": 396,
       "slug": "oat",
       "food": "oat",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'oats, oat flakes, oatmeal' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 396,
-      "slug": "oat",
-      "food": "oat",
       "axis": "Oligosaccharides",
       "level": "LOW",
       "status": "verified",
@@ -2135,31 +1376,9 @@
       "axis": "FODMAPs",
       "level": "LOW",
       "status": "verified",
-      "recorded": "2026-08-21",
-      "source": "Monash University FODMAP tables",
-      "note": "Oats carry fructans and the Monash tables give oat milk a serve limit rather than an exemption."
-    },
-    {
-      "food_id": 335,
-      "slug": "oat-milk",
-      "food": "oat milk",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'oat drink, oat milk' 1, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 475,
-      "slug": "olive-oil",
-      "food": "olive oil",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'olive oil' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
+      "recorded": "2026-12-08",
+      "source": "Tuck C. et al. (2018); Biesiekierski J. et al. (2011)",
+      "note": "Peer-reviewed Tuck et al. (2018, plant-based milks) and Biesiekierski et al. (2011, cereal fructans)."
     },
     {
       "food_id": 475,
@@ -2168,9 +1387,9 @@
       "axis": "Salicylate",
       "level": "HIGH",
       "status": "needs-source",
-      "recorded": "2026-12-07",
-      "source": "SIGHI (2024-08-29); Malakar S. et al. (2017), J Food Compos Anal 57: 31-39, Table 1d; Owen R.W. et al. (2000), Food Chem Toxicol 38(8): 647-659 (PMID 10908812)",
-      "note": "Conflict between consulted sources: SIGHI's remark 'Incompatible for those with salicylate intolerance' against two analytical studies — Malakar et al. (2017) Table 1d (extra virgin olive oil 'nd') and Owen et al. (2000) (PMID 10908812, cited by Malakar p. 37: olive oil phenolics average 196 mg/kg, EVOO 232 mg/kg vs refined 62 mg/kg, composed of hydroxytyrosol, tyrosol, secoiridoids and lignans, devoid of salicylic acid). Cautious HIGH band retained until clinical vs analytical discrepancy is resolved."
+      "recorded": "2026-12-08",
+      "source": "Malakar S. et al. (2017); Owen R.W. et al. (2000)",
+      "note": "Primary literature conflict: Malakar et al. (2017) detected no salicylic acid in extra virgin olive oil and Owen et al. (2000) found olive oil phenolics (196 mg/kg mean) devoid of salicylic acid vs clinical elimination lists."
     },
     {
       "food_id": 140,
@@ -2182,17 +1401,6 @@
       "recorded": "2026-12-07",
       "source": "USDA FoodData Central SR Legacy FDC 170000 (Onions, raw); Jaime L. et al., J Agric Food Chem 49 (2001) 982-988",
       "note": "Resolved from needs-source by direct USDA FoodData Central SR Legacy query (FDC 170000, Onions, raw): fructose 1.29 g, glucose 1.97 g, sucrose 0.99 g, total sugars 4.24 g per 100 g (glucose exceeds fructose in raw onion), combined with Jaime et al. (2001) showing storage hydrolysis of fructans markedly raises free fructose. Confirms LOW."
-    },
-    {
-      "food_id": 140,
-      "slug": "onion",
-      "food": "onion",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'onion' 1 L, a band outside NONE. Moved up to LOW, the bottom of the band - the smallest move the source allows."
     },
     {
       "food_id": 140,
@@ -2231,17 +1439,6 @@
       "food_id": 97,
       "slug": "orange",
       "food": "orange",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'orange' 3 A L, a band outside MODERATE. Moved up to HIGH, the bottom of the band - the smallest move the source allows."
-    },
-    {
-      "food_id": 97,
-      "slug": "orange",
-      "food": "orange",
       "axis": "Oxalates",
       "level": "MODERATE",
       "status": "verified",
@@ -2270,17 +1467,6 @@
       "recorded": "2026-12-08",
       "source": "McCance & Widdowson",
       "note": "Confirmed LOW via official UK CoFID 2021 (code 12-495: 0.9 g/100 g lactose) and corrected legacy prose that falsely claimed paneer sat at the top of fresh cheeses (lower than feta 1.4 g, ricotta 2.0 g, cream cheese 3.0 g, cottage cheese 3.1 g, mascarpone 4.3 g)."
-    },
-    {
-      "food_id": 453,
-      "slug": "parsley",
-      "food": "parsley",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'parsley' 0, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 626,
@@ -2330,17 +1516,6 @@
       "food_id": 99,
       "slug": "peach",
       "food": "peach",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'peach' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 99,
-      "slug": "peach",
-      "food": "peach",
       "axis": "Oligosaccharides",
       "level": "LOW",
       "status": "verified",
@@ -2360,26 +1535,15 @@
       "note": "Same pair of sources, with peach included in both. Note that Muir specifies clingstone peach, which is narrower than this generic peach entry."
     },
     {
-      "food_id": 399,
-      "slug": "peanut",
-      "food": "peanut",
-      "axis": "Histamine",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-08-22",
-      "source": "SIGHI food-compatibility list, edition 2024-08-29",
-      "note": "SIGHI rates “peanuts” 2 of 3, which maps to MODERATE - where the level already sat. It marks no liberator letter, so the note's mechanism claim is the part left unsupported, not the rating."
-    },
-    {
       "food_id": 101,
       "slug": "pear",
       "food": "pear",
       "axis": "Histamine (+liberators / DAO inhibitors)",
       "level": "LOW",
       "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'pear' 1 A, a band outside NONE. Moved up to LOW, the bottom of the band - the smallest move the source allows."
+      "recorded": "2026-12-08",
+      "source": "Sanchez-Perez S. et al. (2018)",
+      "note": "Open-access primary data Sanchez-Perez et al. (2018, PMC6306728 Table 4): pears measure putrescine 2-25 mg/kg, spermidine 30-76 mg/kg, spermine 8-49 mg/kg."
     },
     {
       "food_id": 101,
@@ -2402,17 +1566,6 @@
       "recorded": "2026-12-07",
       "source": "Chumpitazi B.P. et al. (2018), J Pediatr 199: 252-255 (PMC6063767, Table 1); USDA FoodData Central (FDC 169124)",
       "note": "Chumpitazi et al. (2018, PMC6063767 Table 1) directly measured fresh pineapple at 1.91 g fructose vs 2.97 g glucose per 100 g (no excess fructose; lactose, polyols, FOS and GOS ND), matching USDA FDC 169124 sucrose dominance."
-    },
-    {
-      "food_id": 103,
-      "slug": "pineapple",
-      "food": "pineapple",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'pineapple' 2 A L, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 103,
@@ -2451,34 +1604,12 @@
       "food_id": 402,
       "slug": "pistachio-nuts",
       "food": "pistachio nuts",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'pistachio' 0, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 402,
-      "slug": "pistachio-nuts",
-      "food": "pistachio nuts",
       "axis": "Salicylate",
       "level": "HIGH",
       "status": "needs-source",
       "recorded": "2026-12-08",
       "source": "Izol E. et al. (2026)",
       "note": "Open-access LC-MS/MS screening (Izol et al. 2026, PMC13093297 Table 1) detected no free salicylic acid across three Turkish Pistacia vera varieties (Halebi, Tekin, Uzun). Cautious HIGH retained pending hydrolyzed total-salicylate quantification (free vs bound glycosides)."
-    },
-    {
-      "food_id": 104,
-      "slug": "plum",
-      "food": "plum",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'plum' 1 L, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 104,
@@ -2506,17 +1637,6 @@
       "food_id": 105,
       "slug": "pomegranate",
       "food": "pomegranate",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'pomegranate' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 105,
-      "slug": "pomegranate",
-      "food": "pomegranate",
       "axis": "Salicylate",
       "level": "LOW",
       "status": "verified",
@@ -2531,64 +1651,9 @@
       "axis": "Histamine (+liberators / DAO inhibitors)",
       "level": "MODERATE",
       "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'cep' 2, a band outside LOW. Moved up to MODERATE, the bottom of the band - the smallest move the source allows."
-    },
-    {
-      "food_id": 147,
-      "slug": "potato",
-      "food": "potato",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'potato, new, with peel' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 922,
-      "slug": "psyllium-husk",
-      "food": "psyllium husk",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'ispaghula, psyllium seed husks' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 406,
-      "slug": "pumpkin-seed",
-      "food": "pumpkin seed",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'pumpkin seeds' 0 A, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 407,
-      "slug": "quinoa",
-      "food": "quinoa",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'quinoa' 0, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 222,
-      "slug": "raclette",
-      "food": "Raclette",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'Raclette cheese' 2 H A, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
+      "recorded": "2026-12-08",
+      "source": "Sanchez-Perez S. et al. (2018); Comas-Baste O. et al. (2020)",
+      "note": "Open-access primary biogenic-amine data Sanchez-Perez et al. (2018, PMC6306728 Tables 1 & 4): 213 European wild edible mushroom samples putrescine up to 156 mg/kg and spermidine 9-155 mg/kg."
     },
     {
       "food_id": 108,
@@ -2596,10 +1661,10 @@
       "food": "raspberry",
       "axis": "Histamine (+liberators / DAO inhibitors)",
       "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'raspberry' 2, a band outside NONE. Moved up to MODERATE, the bottom of the band - the smallest move the source allows."
+      "status": "needs-source",
+      "recorded": "2026-12-08",
+      "source": "Sanchez-Perez S. et al. (2021); Comas-Baste O. et al. (2020)",
+      "note": "Cited Sanchez-Perez et al. (2021, PMC8143338) noting histamine-liberator mechanisms remain unproven. Cautious MODERATE retained as needs-source pending direct raspberry biogenic-amine assay."
     },
     {
       "food_id": 150,
@@ -2616,17 +1681,6 @@
       "food_id": 914,
       "slug": "red-wine-vinegar",
       "food": "red wine vinegar",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'red wine vinegar' 3 H ?, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 914,
-      "slug": "red-wine-vinegar",
-      "food": "red wine vinegar",
       "axis": "Salicylate",
       "level": "HIGH",
       "status": "needs-source",
@@ -2638,12 +1692,12 @@
       "food_id": 110,
       "slug": "rhubarb",
       "food": "rhubarb",
-      "axis": "Histamine",
+      "axis": "Histamine (+liberators / DAO inhibitors)",
       "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-08-22",
-      "source": "SIGHI food-compatibility list, edition 2024-08-29",
-      "note": "SIGHI rates it 1 of 3 with no letter, but hedges its own entry: “Controversial. Often well tolerated.” A rating that calls itself controversial does not carry enough to lift a caution."
+      "status": "needs-source",
+      "recorded": "2026-12-08",
+      "source": "Sanchez-Perez S. et al. (2021); Maintz L. & Novak N. (2007)",
+      "note": "Cited Sanchez-Perez et al. (2021, PMC8143338) and Maintz & Novak (2007). Cautious MODERATE retained as needs-source pending direct rhubarb biogenic-amine assay."
     },
     {
       "food_id": 110,
@@ -2657,17 +1711,6 @@
       "note": "Malakar et al. (2017) Table 1a (current study): 6.91 mg/kg. Placed by the salicylate band convention (not detected: NONE; ~2-18 mg/kg: LOW; 18-30 mg/kg: MODERATE; >30 mg/kg: HIGH)."
     },
     {
-      "food_id": 370,
-      "slug": "rice",
-      "food": "rice",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'rice' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 371,
       "slug": "rice-flour",
       "food": "rice flour",
@@ -2677,39 +1720,6 @@
       "recorded": "2026-10-27",
       "source": "Malakar S. et al. (2017), J Food Compos Anal 57: 31-39, Table 1 (full text)",
       "note": "Malakar et al. (2017) Table 1d (current study): not detected. Placed by the salicylate band convention (not detected: NONE; ~2-18 mg/kg: LOW; 18-30 mg/kg: MODERATE; >30 mg/kg: HIGH)."
-    },
-    {
-      "food_id": 223,
-      "slug": "ricotta",
-      "food": "ricotta",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'Ricotta cheese' 0: well tolerated, within the band of NONE."
-    },
-    {
-      "food_id": 224,
-      "slug": "roquefort",
-      "food": "roquefort",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'Roquefort cheese' 2 H A, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 409,
-      "slug": "rye",
-      "food": "rye",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'rye' 1, a band outside NONE. Moved up to LOW, the bottom of the band - the smallest move the source allows."
     },
     {
       "food_id": 409,
@@ -2723,17 +1733,6 @@
       "note": "NONE asserts no nickel at all in a cereal, on an axis where this database already rates oat, oat flour, buckwheat and millet HIGH and barley, rice, brown rice, quinoa, breadcrumbs and wholemeal flour LOW. Two national surveys put cereals near the top of dietary nickel - Smart & Sherlock name bread and cereals one of the three highest groups in the UK, Flyvholm names grain and bread among what supplies much of the average intake - and the axis article has listed whole grains as high all along. LOW rather than higher: neither survey publishes a value for a single grain, and both put cereals near the top because of the quantity eaten, not the concentration."
     },
     {
-      "food_id": 566,
-      "slug": "salami",
-      "food": "Salami",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), sections 'Meat', 'Fish' and 'Seafood'",
-      "note": "SIGHI reads 'salami' 3 H A ?, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 923,
       "slug": "sauerkraut",
       "food": "sauerkraut",
@@ -2745,17 +1744,6 @@
       "note": "Sánchez-Pérez et al. (2021, PMC8143338 Table 1) measures sauerkraut (n = 5) at mean 43.74 mg/kg histamine and confirms unanimous exclusion across all 10 reviewed low-histamine diets; Świder et al. (2020, PMID 31891502) confirms fermented vegetables accumulate putrescine (42%), tyramine (20%), cadaverine (18%) and histamine (8%)."
     },
     {
-      "food_id": 410,
-      "slug": "sesame",
-      "food": "sesame",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'sesame' 1, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 154,
       "slug": "shallot",
       "food": "shallot",
@@ -2765,17 +1753,6 @@
       "recorded": "2026-08-27",
       "source": "Muir J. et al., J Agric Food Chem 55 (2007) 6619-6627",
       "note": "LOW is uncontradicted: Muir (2007) ranks shallot among the five vegetables richest in fructans (1.2-17.4 g/100 g across the top five), but fructans are not free fructose, which is what this axis tracks. No specific free-fructose measurement for shallot is available in the consulted sources."
-    },
-    {
-      "food_id": 61,
-      "slug": "shrimp",
-      "food": "shrimp",
-      "axis": "Histamine",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-08-26",
-      "source": "Visciano P. et al., Front Microbiol 3 (2012) 188",
-      "note": "Same split as the crayfish. What Visciano establishes is that the histamine formed in raw seafood is governed by storage and handling rather than by the species. The liberator half is SIGHI's and is now attributed to SIGHI rather than carried by a paper that never mentions it."
     },
     {
       "food_id": 227,
@@ -2800,17 +1777,6 @@
       "note": "Norwegian Food Composition Database (Matvaretabellen 01.233, 01.307) measures no-added-sugar skyr at 3.0-4.0 g/100 g mono+disaccharides (comparable to Greek yogurt 3.4-3.8 g and Livsmedelsverket No. 3243 plain quark 3.2 g/100 g disaccharides), giving ~4.5-6 g lactose per 150 g pot (below EFSA's 12 g single-dose threshold for most adults)."
     },
     {
-      "food_id": 617,
-      "slug": "smoked-salmon",
-      "food": "Smoked salmon",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), sections 'Meat', 'Fish' and 'Seafood'",
-      "note": "SIGHI reads 'smoked salmon' 2, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 295,
       "slug": "sorbitol",
       "food": "sorbitol",
@@ -2820,17 +1786,6 @@
       "recorded": "2026-08-27",
       "source": "By chemical definition",
       "note": "By chemical definition: sorbitol is a sugar alcohol (polyol) and contains no fructose."
-    },
-    {
-      "food_id": 295,
-      "slug": "sorbitol",
-      "food": "sorbitol",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'E420, sorbitol, glucitol' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 295,
@@ -2847,34 +1802,12 @@
       "food_id": 337,
       "slug": "soy-milk",
       "food": "soy milk",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'soy milk, soy drink' 2, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 337,
-      "slug": "soy-milk",
-      "food": "soy milk",
       "axis": "Oligosaccharides",
       "level": "LOW",
       "status": "verified",
       "recorded": "2026-10-27",
       "source": "Svejstil R., Musilova S. & Rada V. (2015), Sci Agric Bohem 46:2, 73-77, Table 2 and introduction (full text)",
       "note": "Svejstil et al. (2015) directly measures oligosaccharides in soy milk (Table 2), supporting LOW."
-    },
-    {
-      "food_id": 457,
-      "slug": "soy-sauce",
-      "food": "soy sauce",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'soy sauce' 3, a band outside MODERATE. Moved up to HIGH, the bottom of the band - the smallest move the source allows."
     },
     {
       "food_id": 457,
@@ -2899,28 +1832,6 @@
       "note": "Sánchez-Pérez et al. (2018 PMC6306728 and 2021 PMC8143338 Table 1) report spinach (n = 18) at 9.46-69.71 mg/kg (mean 31.77 mg/kg), corroborated by Tsiasioti & Tzanavaras (2022, PMC9601828) at 30.2 mg/kg fresh and 17.9-33.7 mg/kg frozen."
     },
     {
-      "food_id": 489,
-      "slug": "stevia",
-      "food": "stevia",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'stevia (stevia leaves, liquid, powder)' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 111,
-      "slug": "strawberry",
-      "food": "strawberry",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'strawberry' 2 A L, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 111,
       "slug": "strawberry",
       "food": "strawberry",
@@ -2930,39 +1841,6 @@
       "recorded": "2026-10-27",
       "source": "Malakar S. et al. (2017), J Food Compos Anal 57: 31-39, Table 1 (full text)",
       "note": "Malakar et al. (2017) Table 1b (current study): 6.98 mg/kg. Placed by the salicylate band convention (not detected: NONE; ~2-18 mg/kg: LOW; 18-30 mg/kg: MODERATE; >30 mg/kg: HIGH)."
-    },
-    {
-      "food_id": 459,
-      "slug": "sugar",
-      "food": "sugar",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'sucrose' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 260,
-      "slug": "sulfur-dioxide",
-      "food": "sulfur dioxide",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'E220 - E228, sulfites, sulphites' 2 L, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 161,
-      "slug": "sweet-potato",
-      "food": "sweet potato",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'sweet potato' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 161,
@@ -3048,9 +1926,9 @@
       "axis": "Histamine (+liberators / DAO inhibitors)",
       "level": "MODERATE",
       "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'tofu' 2, a band outside LOW. Moved up to MODERATE, the bottom of the band - the smallest move the source allows."
+      "recorded": "2026-12-08",
+      "source": "Sanchez-Perez S. et al. (2018); Sanchez-Perez S. et al. (2021)",
+      "note": "Open-access primary data Sanchez-Perez et al. (2018, PMC6306728 Table 1: n=6 retail tofu histamine ND, putrescine 0.76 mg/kg, cadaverine 0.67 mg/kg; soybeans putrescine 2-57, spermidine 33-389 mg/kg) and Sanchez-Perez (2021, fermented soy >486 mg/kg histamine)."
     },
     {
       "food_id": 546,
@@ -3062,17 +1940,6 @@
       "recorded": "2026-08-27",
       "source": "Noël L. et al., Food Chemistry 132 (2012) 1502-1513, 2nd French Total Diet Study",
       "note": "Tofu ranked first for nickel content in the 2nd French Total Diet Study, ahead of confectionery and dark chocolate. Although no microgram figure is published in the abstract, it holds the top rank in the survey."
-    },
-    {
-      "food_id": 162,
-      "slug": "tomato",
-      "food": "tomato",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'tomato' 2 H L, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 162,
@@ -3097,28 +1964,6 @@
       "note": "Fedewa & Rao (2014, PMC3934501 Table 1) classifies concentrated tomato paste and tomato products under high-fructose foods, and Liljebo et al. (2020, PMC7499970 Supp Tables 1-2) contrasts fresh tomato (1.4 g fructose, 1.4 g glucose, 0.09 g fructans/100 g) with concentrated sundried tomato (12.6 g fructose vs 10.3 g glucose = 2.3 g/100 g excess fructose)."
     },
     {
-      "food_id": 67,
-      "slug": "tuna",
-      "food": "tuna",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), sections 'Meat', 'Fish' and 'Seafood'",
-      "note": "SIGHI reads 'tuna' 3 H A, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 462,
-      "slug": "turmeric",
-      "food": "turmeric",
-      "axis": "Histamine",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-08-22",
-      "source": "SIGHI food-compatibility list, edition 2024-08-29",
-      "note": "SIGHI rates “turmeric (Curcuma longa)” 0 of 3, which maps to LOW - where the level already sat. It marks no liberator letter, so the note's mechanism claim is the part left unsupported, not the rating."
-    },
-    {
       "food_id": 360,
       "slug": "vermouth",
       "food": "vermouth",
@@ -3128,17 +1973,6 @@
       "recorded": "2026-12-08",
       "source": "Regulation (EU) No 251/2014 (Article 6(1), Annex II Part A(3)); Norwegian Food Composition Database (Matvaretabellen, 13.052)",
       "note": "Regulation (EU) No 251/2014 Article 6(1) sets five legal sugar brackets (as invert sugar) from extra-dry (<30 g/L) and dry (<50 g/L) up to sweet (>=130 g/L), and Norwegian Food Composition Database (Matvaretabellen 13.052) measures sweet vermouth (15% vol) at 13.3 g/100 g mono+disaccharides including 9.2 g/100 g added sugar."
-    },
-    {
-      "food_id": 411,
-      "slug": "walnut",
-      "food": "walnut",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "HIGH",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'walnut' 3 A L, within the band of HIGH under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 411,
@@ -3177,17 +2011,6 @@
       "food_id": 114,
       "slug": "watermelon",
       "food": "watermelon",
-      "axis": "Histamine",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-08-22",
-      "source": "SIGHI food-compatibility list, edition 2024-08-29",
-      "note": "SIGHI rates it 1 of 3 with no letter, a notch below ours. Kept on portion and cut time - the largest quantity of any fruit here, and the one most often bought pre-cut - neither of which a per-entry rating can see."
-    },
-    {
-      "food_id": 114,
-      "slug": "watermelon",
-      "food": "watermelon",
       "axis": "Oligosaccharides",
       "level": "HIGH",
       "status": "verified",
@@ -3216,17 +2039,6 @@
       "recorded": "2026-08-27",
       "source": "Ma C. et al., Food Chem 145 (2014) 784-788 (PMID 24128545), abstract",
       "note": "Same basis as apple: watermelon is one of the three fruits in which Ma et al. quantified sucrose. Placed at LOW because no per-fruit value is reported in the abstract."
-    },
-    {
-      "food_id": 419,
-      "slug": "wheat",
-      "food": "wheat",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'wheat' 1 ? ?, a band outside NONE. Moved up to LOW, the bottom of the band - the smallest move the source allows."
     },
     {
       "food_id": 419,
@@ -3394,17 +2206,6 @@
       "note": "Sweet white wine ranks among the top ten adult excess-fructose FODMAP sources in Miranda et al. (2020, PMC7459496 Table 4), driven by yeast glucophilic fermentation (Guillaume et al. 2007); dry styles fermented to dryness are substantially lower."
     },
     {
-      "food_id": 363,
-      "slug": "white-wine",
-      "food": "white wine",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "MODERATE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'white wine' 2 H A L B, within the band of MODERATE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
       "food_id": 915,
       "slug": "white-wine-vinegar",
       "food": "white wine vinegar",
@@ -3441,56 +2242,12 @@
       "food_id": 915,
       "slug": "white-wine-vinegar",
       "food": "white wine vinegar",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-09-24",
-      "source": "Ordóñez J.L. et al., Food Chem 141 (2013) 2713-2719; SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list",
-      "note": "SIGHI rates 'white wine vinegar' 3 H? (versus 'white vinegar, spirit vinegar' 0?), two bands above LOW, but the rating is retained. Ordóñez et al. directly measured white wine vinegar among five vinegars and placed it with apple cider vinegar and plain Sherry vinegar at the lowest end for total biogenic amines. SIGHI explicitly states its score reflects perceived compatibility rather than measured histamine content, and the '?' flag denotes insufficient or contradictory information. Direct analytical measurement outweighs an uncertain compatibility score; the discrepancy is documented."
-    },
-    {
-      "food_id": 915,
-      "slug": "white-wine-vinegar",
-      "food": "white wine vinegar",
       "axis": "Salicylate",
       "level": "HIGH",
       "status": "needs-source",
       "recorded": "2026-12-08",
       "source": "Liu Q. et al. (2019); Uysal R.S. et al. (2025); Kaspar M. et al. (2022)",
       "note": "Added three open-access PMC full-text references: Liu et al. (2019, PMC6523695) shows white wine vinegars carry 117-230 mg GAE/L total phenolics (3-5x below red wine vinegar), Uysal et al. (2025, PMC12610971) measures 0.20 mg/L methyl salicylate in fresh wine vinegar control, and Kaspar et al. (2022, PMC8874619) measures 0.26 mg/L salicylic acid in light Greek balsamic vinegars. Kept needs-source pending plain white wine vinegar total salicylic acid."
-    },
-    {
-      "food_id": 212,
-      "slug": "whole-milk",
-      "food": "whole milk",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'milk, pasteurised' 0 ?: well tolerated, within the band of NONE."
-    },
-    {
-      "food_id": 510,
-      "slug": "xanthan-gum",
-      "food": "Xanthan gum",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'E415, xanthan gum' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
-    },
-    {
-      "food_id": 35,
-      "slug": "xylitol",
-      "food": "xylitol",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "NONE",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29)",
-      "note": "SIGHI reads 'birch sugar, xylitol, xylite, E967' 0, within the band of NONE under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     },
     {
       "food_id": 35,
@@ -3513,17 +2270,6 @@
       "recorded": "2026-08-27",
       "source": "Storey D. et al., Eur J Clin Nutr 61:3 (2007) 349-354 (PMID 16988647), abstract",
       "note": "Previously NONE on the polyol axis despite being rated HIGH for FODMAPs and all other non-erythritol polyols being rated MODERATE or HIGH. Storey et al. (double-blind randomized trial, 64 adults) showed 50 g xylitol significantly increased six gastrointestinal symptoms versus sucrose control and 35 g induced watery stools, performing worse than erythritol at every dose. Rated HIGH like sorbitol rather than MODERATE like mannitol (which Yao showed to be better absorbed)."
-    },
-    {
-      "food_id": 228,
-      "slug": "yogurt",
-      "food": "yogurt",
-      "axis": "Histamine (+liberators / DAO inhibitors)",
-      "level": "LOW",
-      "status": "verified",
-      "recorded": "2026-10-24",
-      "source": "SIGHI — Swiss Interest Group Histamine Intolerance, food-compatibility list (2024-08-29), section 'Dairy products'",
-      "note": "SIGHI reads 'yoghurt (natural yoghurt)' 1 H ?, within the band of LOW under the SIGHI conversion scale (0 NONE-LOW, 1 LOW-MODERATE, 2 MODERATE-HIGH, 3 HIGH)."
     }
   ]
 }

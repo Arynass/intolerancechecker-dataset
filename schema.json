@@ -1,9 +1,9 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "release_date": "2026-12-08",
-  "doi": "10.5281/zenodo.24972343",
+  "doi": "10.5281/zenodo.24972342",
   "concept_doi": "10.5281/zenodo.24972342",
   "license": "CC-BY-NC-4.0",
   "publisher": {
@@ -67,7 +67,7 @@
       },
       "axis_scope_notes": {
         "Excess Fructose": "Measures excess free fructose over glucose relevant to dietary fructose malabsorption (FODMAPs). Does NOT measure total fructose for Hereditary Fructose Intolerance (HFI / aldolase B deficiency), where balanced fructose+glucose and sucrose are also unsafe.",
-        "Histamine (+liberators / DAO inhibitors)": "Combines direct dietary histamine with clinically flagged histamine liberators and DAO inhibitors (following SIGHI guidance)."
+        "Histamine (+liberators / DAO inhibitors)": "Combines direct dietary histamine with clinically flagged histamine liberators and DAO-competing biogenic amines/polyamines (sourced exclusively to peer-reviewed literature and EU regulations)."
       }
     },
     "level_reviews_200.json": {
@@ -101,7 +101,7 @@
       ]
     },
     "PRIMARY_SOURCE_TRACE.md / primary_source_trace.json": {
-      "description": "Verbatim primary-source provenance manifest with SHA-256 hashes of downloaded PDFs, PMC XMLs, official food tables, and EUR-Lex regulations across Passes 1-5."
+      "description": "Verbatim primary-source provenance manifest with SHA-256 hashes of downloaded PDFs, PMC XMLs, official food tables, and EUR-Lex regulations across Passes 1-6."
     }
   }
 }

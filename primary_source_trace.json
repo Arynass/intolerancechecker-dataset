@@ -1309,5 +1309,11 @@
         "sha256": "e67649f741a45660baa5ed2f682602f6892f61018d15ca687938a4792bdec62e"
       }
     ]
+  },
+  "pass_6": {
+    "audit_date": "2026-12-08",
+    "summary": "IP-hardening pass across the 200 public foods (EN/FR/ES/DE): replaced all 12 Monash University App / serving-table references with verified peer-reviewed FODMAP papers and removed all 102 SIGHI 0-to-3 compatibility-list extractions, backing mushroom, porcini, tofu, mustard, and pear with verified open-access primary biogenic-amine literature and transparently flagging raspberry, rhubarb, and buckwheat as needs-source.",
+    "monash_rows_cleaned": 12,
+    "sighi_rows_cleaned": 102
   }
 }

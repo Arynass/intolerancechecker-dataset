@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite IntoleranceChecker (https://intolerancechecker.com) published by Arynass (https://arynass.com) using the metadata below."
 type: dataset
 title: "IntoleranceChecker (Yllo) Public Food Intolerance Reference Dataset (200 Foods, 12 Axes, 4 Languages)"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-08"
-doi: "10.5281/zenodo.24972343"
+doi: "10.5281/zenodo.24972342"
 license: CC-BY-NC-4.0
 url: "https://intolerancechecker.com"
 repository-code: "https://github.com/arynass/intolerancechecker-dataset"
@@ -16,8 +16,8 @@ authors:
     country: "FR"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24972343"
-    description: "Zenodo DOI for version 1.0.0"
+    value: "10.5281/zenodo.24972342"
+    description: "Zenodo DOI for version 1.0.1"
   - type: doi
     value: "10.5281/zenodo.24972342"
     description: "Zenodo Concept DOI representing all versions (always resolves to latest)"
