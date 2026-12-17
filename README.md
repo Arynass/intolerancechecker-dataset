@@ -38,7 +38,7 @@ configs:
 
 [![DOI](https://zenodo.org/badge/github/1488312352.svg)](https://doi.org/10.5281/zenodo.24972342)
 
-**Interactive Web Explorer:** [intolerancechecker.com](https://intolerancechecker.com) · **Mobile App:** **Yllo** · **Publisher:** [Arynass](https://arynass.com) ([SIREN 991371543](https://www.societe.com/societe/arynass-991371543.html), France) · **DOI (v1.0.1):** [`10.5281/zenodo.24972342`](https://doi.org/10.5281/zenodo.24972342) · **License:** CC-BY-NC-4.0
+**Interactive Web Explorer:** [intolerancechecker.com](https://intolerancechecker.com) ([Dataset Page](https://intolerancechecker.com/en/dataset) · [Sources](https://intolerancechecker.com/en/sources) · [Methodology](https://intolerancechecker.com/en/method)) · **Mobile App:** Yllo · **Publisher:** [Arynass](https://arynass.com) (SIREN 991371543, France) · **DOI (v1.0.1):** [10.5281/zenodo.24972342](https://doi.org/10.5281/zenodo.24972342) · **License:** CC-BY-NC-4.0
 
 A source-audited, multilingual (**EN / FR / ES / DE**) scientific reference dataset covering **200 common foods** across **12 dietary intolerance axes** (**2,400 food–axis ratings**), curated and published by **[Arynass](https://arynass.com)** to power **[IntoleranceChecker](https://intolerancechecker.com)** and the **Yllo** app, with full primary-source provenance and SHA-256 verification hashes.
 
